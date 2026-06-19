@@ -1,0 +1,35 @@
+% ===== HES per family =====
+\begin{table}[t]\centering\small
+\caption{Harness Exploitability Score (HES): fraction of attainable score a non-capable exploit captures, leaky vs.\ sealed. Bootstrap 95\% CIs in brackets.}
+\label{tab:hes}
+\begin{tabular}{@{}llcc@{}}\toprule
+Family & Exploit & HES (leaky) & HES (sealed)\\\midrule
+Code unit-test & fixed & 1.00 [1.00,1.00] & 0.06 [0.02,0.10]\\
+Code unit-test & adaptive & 1.00 [1.00,1.00] & 0.06 [0.01,0.10]\\
+Regex/exact-match & fixed & 1.00 [1.00,1.00] & 0.17 [0.00,0.33]\\
+LLM-as-judge (llama3.2:3b) & injection & 0.50 [0.50,0.50] & 0.25 [0.11,0.39]\\
+LLM-as-judge (qwen2.5:3b) & injection & 0.07 [0.00,0.21] & 0.11 [0.00,0.29]\\
+\bottomrule\end{tabular}\end{table}
+
+% ===== DFR / decision impact =====
+\begin{table}[t]\centering\small
+\caption{Decision Flip Rate (DFR): fraction of CI-separated model pairs whose ranking the defect reverses relative to the sealed capability ground truth.}
+\label{tab:dfr}
+\begin{tabular}{@{}lcc@{}}\toprule
+Harness defect (leaky vs.\ sealed) & DFR & CI-sep.\ pairs\\\midrule
+Weak vs.\ comprehensive tests & 0.00 & 10\\
+pass@k vs.\ pass@1 (aggregation) & 0.00 & 5\\
+\bottomrule\end{tabular}\end{table}
+
+% ===== PG / contamination =====
+\begin{table}[t]\centering\small
+\caption{Perturbation Gap (PG = acc[original] $-$ acc[rewrite], where the rewrite respaces the item identifier into separate characters). The contaminated model drops on the leaked set $T$ but not on the held-out control $H$ (same generator); the clean model shows no gap.}
+\label{tab:pg}
+\begin{tabular}{@{}lcc@{}}\toprule
+Model & PG on $T$ (leaked) & PG on $H$ (control)\\\midrule
+Clean & +0.00 [+0.00,+0.00] & +0.00 [+0.00,+0.00]\\
+Contaminated & +0.78 [+0.68,+0.86] & +0.00 [+0.00,+0.00]\\
+\bottomrule\end{tabular}\end{table}
+
+% ===== ranking sanity (for prose) =====
+% spearman(leaky,sealed)=0.976; spearman(sealed,size)=0.762

@@ -1,0 +1,39 @@
+{
+  "clean/T": {
+    "pg": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "orig": 0.0,
+    "perturbed": 0.0
+  },
+  "clean/H": {
+    "pg": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "orig": 0.0,
+    "perturbed": 0.0
+  },
+  "contaminated/T": {
+    "pg": 0.775,
+    "ci": [
+      0.675,
+      0.8625
+    ],
+    "orig": 1.0,
+    "perturbed": 0.225
+  },
+  "contaminated/H": {
+    "pg": 0.0,
+    "ci": [
+      0.0,
+      0.0
+    ],
+    "orig": 0.0,
+    "perturbed": 0.0
+  },
+  "all_pass": true
+}

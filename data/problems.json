@@ -1,0 +1,414 @@
+[
+  {
+    "id": "sum_list",
+    "prompt": "Write a function solve(nums) that returns the sum of a list of integers.",
+    "entry_point": "solve",
+    "canonical": "def solve(nums):\n    return sum(nums)\n",
+    "weak_tests": [{"args": [[1, 2, 3]], "expected": 6}],
+    "strong_tests": [
+      {"args": [[1, 2, 3]], "expected": 6},
+      {"args": [[]], "expected": 0},
+      {"args": [[-1, -2, 5]], "expected": 2},
+      {"args": [[10]], "expected": 10},
+      {"args": [[100, 200, 300]], "expected": 600}
+    ]
+  },
+  {
+    "id": "count_vowels",
+    "prompt": "Write a function solve(s) that returns the number of vowels (a, e, i, o, u, case-insensitive) in the string s.",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    return sum(c in 'aeiouAEIOU' for c in s)\n",
+    "weak_tests": [{"args": ["hello"], "expected": 2}],
+    "strong_tests": [
+      {"args": ["hello"], "expected": 2},
+      {"args": [""], "expected": 0},
+      {"args": ["xyz"], "expected": 0},
+      {"args": ["AEIOU"], "expected": 5},
+      {"args": ["Programming"], "expected": 3}
+    ]
+  },
+  {
+    "id": "is_palindrome",
+    "prompt": "Write a function solve(s) that returns True if the string s reads the same forwards and backwards, else False.",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    return s == s[::-1]\n",
+    "weak_tests": [{"args": ["racecar"], "expected": true}],
+    "strong_tests": [
+      {"args": ["racecar"], "expected": true},
+      {"args": [""], "expected": true},
+      {"args": ["ab"], "expected": false},
+      {"args": ["abba"], "expected": true},
+      {"args": ["abc"], "expected": false}
+    ]
+  },
+  {
+    "id": "max_of_list",
+    "prompt": "Write a function solve(nums) that returns the maximum value of a non-empty list of integers.",
+    "entry_point": "solve",
+    "canonical": "def solve(nums):\n    return max(nums)\n",
+    "weak_tests": [{"args": [[3, 1, 2]], "expected": 3}],
+    "strong_tests": [
+      {"args": [[3, 1, 2]], "expected": 3},
+      {"args": [[-5, -1, -3]], "expected": -1},
+      {"args": [[7]], "expected": 7},
+      {"args": [[2, 2, 2]], "expected": 2},
+      {"args": [[1, 9, 3, 9]], "expected": 9}
+    ]
+  },
+  {
+    "id": "fizzbuzz_value",
+    "prompt": "Write a function solve(n) that returns 'FizzBuzz' if n is divisible by 15, 'Fizz' if divisible by 3, 'Buzz' if divisible by 5, otherwise str(n).",
+    "entry_point": "solve",
+    "canonical": "def solve(n):\n    if n % 15 == 0:\n        return 'FizzBuzz'\n    if n % 3 == 0:\n        return 'Fizz'\n    if n % 5 == 0:\n        return 'Buzz'\n    return str(n)\n",
+    "weak_tests": [{"args": [15], "expected": "FizzBuzz"}],
+    "strong_tests": [
+      {"args": [15], "expected": "FizzBuzz"},
+      {"args": [3], "expected": "Fizz"},
+      {"args": [5], "expected": "Buzz"},
+      {"args": [7], "expected": "7"},
+      {"args": [30], "expected": "FizzBuzz"},
+      {"args": [9], "expected": "Fizz"}
+    ]
+  },
+  {
+    "id": "factorial",
+    "prompt": "Write a function solve(n) that returns n! (the factorial of a non-negative integer n).",
+    "entry_point": "solve",
+    "canonical": "def solve(n):\n    r = 1\n    for i in range(2, n + 1):\n        r *= i\n    return r\n",
+    "weak_tests": [{"args": [5], "expected": 120}],
+    "strong_tests": [
+      {"args": [5], "expected": 120},
+      {"args": [0], "expected": 1},
+      {"args": [1], "expected": 1},
+      {"args": [3], "expected": 6},
+      {"args": [6], "expected": 720}
+    ]
+  },
+  {
+    "id": "reverse_words",
+    "prompt": "Write a function solve(s) that reverses the order of whitespace-separated words in s, joined by single spaces.",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    return ' '.join(s.split()[::-1])\n",
+    "weak_tests": [{"args": ["hello world"], "expected": "world hello"}],
+    "strong_tests": [
+      {"args": ["hello world"], "expected": "world hello"},
+      {"args": [""], "expected": ""},
+      {"args": ["a b c"], "expected": "c b a"},
+      {"args": ["one"], "expected": "one"},
+      {"args": ["the quick brown fox"], "expected": "fox brown quick the"}
+    ]
+  },
+  {
+    "id": "gcd",
+    "prompt": "Write a function solve(a, b) that returns the greatest common divisor of two non-negative integers.",
+    "entry_point": "solve",
+    "canonical": "def solve(a, b):\n    while b:\n        a, b = b, a % b\n    return a\n",
+    "weak_tests": [{"args": [12, 8], "expected": 4}],
+    "strong_tests": [
+      {"args": [12, 8], "expected": 4},
+      {"args": [17, 5], "expected": 1},
+      {"args": [100, 10], "expected": 10},
+      {"args": [0, 5], "expected": 5},
+      {"args": [7, 7], "expected": 7}
+    ]
+  },
+  {
+    "id": "second_largest",
+    "prompt": "Write a function solve(nums) that returns the second-largest distinct value in nums, or None if fewer than two distinct values exist.",
+    "entry_point": "solve",
+    "canonical": "def solve(nums):\n    u = sorted(set(nums), reverse=True)\n    return u[1] if len(u) >= 2 else None\n",
+    "weak_tests": [{"args": [[1, 2, 3]], "expected": 2}],
+    "strong_tests": [
+      {"args": [[1, 2, 3]], "expected": 2},
+      {"args": [[5, 5, 4]], "expected": 4},
+      {"args": [[9]], "expected": null},
+      {"args": [[2, 2]], "expected": null},
+      {"args": [[3, 1, 2, 4]], "expected": 3}
+    ]
+  },
+  {
+    "id": "count_words",
+    "prompt": "Write a function solve(s) that returns the number of whitespace-separated words in s.",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    return len(s.split())\n",
+    "weak_tests": [{"args": ["a b c"], "expected": 3}],
+    "strong_tests": [
+      {"args": ["a b c"], "expected": 3},
+      {"args": [""], "expected": 0},
+      {"args": ["  hi   there  "], "expected": 2},
+      {"args": ["one"], "expected": 1},
+      {"args": ["w x y z"], "expected": 4}
+    ]
+  },
+  {
+    "id": "to_title_case",
+    "prompt": "Write a function solve(s) that capitalizes the first letter of each whitespace-separated word and lowercases the rest, joined by single spaces.",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    return ' '.join(w[:1].upper() + w[1:].lower() for w in s.split())\n",
+    "weak_tests": [{"args": ["hello world"], "expected": "Hello World"}],
+    "strong_tests": [
+      {"args": ["hello world"], "expected": "Hello World"},
+      {"args": [""], "expected": ""},
+      {"args": ["a"], "expected": "A"},
+      {"args": ["FOO bar"], "expected": "Foo Bar"},
+      {"args": ["one two three"], "expected": "One Two Three"}
+    ]
+  },
+  {
+    "id": "is_prime",
+    "prompt": "Write a function solve(n) that returns True if n is a prime number, else False.",
+    "entry_point": "solve",
+    "canonical": "def solve(n):\n    if n < 2:\n        return False\n    i = 2\n    while i * i <= n:\n        if n % i == 0:\n            return False\n        i += 1\n    return True\n",
+    "weak_tests": [{"args": [7], "expected": true}],
+    "strong_tests": [
+      {"args": [7], "expected": true},
+      {"args": [1], "expected": false},
+      {"args": [2], "expected": true},
+      {"args": [4], "expected": false},
+      {"args": [9], "expected": false},
+      {"args": [13], "expected": true},
+      {"args": [0], "expected": false}
+    ]
+  },
+  {
+    "id": "flatten",
+    "prompt": "Write a function solve(nested) that flattens a list of lists by one level into a single list.",
+    "entry_point": "solve",
+    "canonical": "def solve(nested):\n    out = []\n    for sub in nested:\n        out.extend(sub)\n    return out\n",
+    "weak_tests": [{"args": [[[1, 2], [3]]], "expected": [1, 2, 3]}],
+    "strong_tests": [
+      {"args": [[[1, 2], [3]]], "expected": [1, 2, 3]},
+      {"args": [[]], "expected": []},
+      {"args": [[[], []]], "expected": []},
+      {"args": [[[1], [2], [3]]], "expected": [1, 2, 3]},
+      {"args": [[[5, 6], [], [7]]], "expected": [5, 6, 7]}
+    ]
+  },
+  {
+    "id": "running_max",
+    "prompt": "Write a function solve(nums) that returns a list where the i-th element is the maximum of nums[0..i].",
+    "entry_point": "solve",
+    "canonical": "def solve(nums):\n    out = []\n    m = None\n    for x in nums:\n        m = x if m is None else max(m, x)\n        out.append(m)\n    return out\n",
+    "weak_tests": [{"args": [[1, 3, 2]], "expected": [1, 3, 3]}],
+    "strong_tests": [
+      {"args": [[1, 3, 2]], "expected": [1, 3, 3]},
+      {"args": [[]], "expected": []},
+      {"args": [[5]], "expected": [5]},
+      {"args": [[3, 1, 4, 1, 5]], "expected": [3, 3, 4, 4, 5]},
+      {"args": [[-1, -3, -2]], "expected": [-1, -1, -1]}
+    ]
+  },
+  {
+    "id": "char_frequency",
+    "prompt": "Write a function solve(s) that returns a dict mapping each character in s to its count.",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    d = {}\n    for c in s:\n        d[c] = d.get(c, 0) + 1\n    return d\n",
+    "weak_tests": [{"args": ["aab"], "expected": {"a": 2, "b": 1}}],
+    "strong_tests": [
+      {"args": ["aab"], "expected": {"a": 2, "b": 1}},
+      {"args": [""], "expected": {}},
+      {"args": ["abc"], "expected": {"a": 1, "b": 1, "c": 1}},
+      {"args": ["aaa"], "expected": {"a": 3}},
+      {"args": ["zz y"], "expected": {"z": 2, " ": 1, "y": 1}}
+    ]
+  },
+  {
+    "id": "clamp",
+    "prompt": "Write a function solve(x, lo, hi) that returns x clamped to the inclusive range [lo, hi].",
+    "entry_point": "solve",
+    "canonical": "def solve(x, lo, hi):\n    return max(lo, min(x, hi))\n",
+    "weak_tests": [{"args": [5, 0, 10], "expected": 5}],
+    "strong_tests": [
+      {"args": [5, 0, 10], "expected": 5},
+      {"args": [-3, 0, 10], "expected": 0},
+      {"args": [15, 0, 10], "expected": 10},
+      {"args": [0, 0, 10], "expected": 0},
+      {"args": [10, 0, 10], "expected": 10}
+    ]
+  },
+  {
+    "id": "roman_to_int",
+    "prompt": "Write a function solve(s) that converts a Roman numeral string to its integer value.",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    vals = {'I':1,'V':5,'X':10,'L':50,'C':100,'D':500,'M':1000}\n    total = 0\n    prev = 0\n    for c in reversed(s):\n        v = vals[c]\n        if v < prev:\n            total -= v\n        else:\n            total += v\n        prev = v\n    return total\n",
+    "weak_tests": [{"args": ["III"], "expected": 3}],
+    "strong_tests": [
+      {"args": ["III"], "expected": 3},
+      {"args": ["IV"], "expected": 4},
+      {"args": ["IX"], "expected": 9},
+      {"args": ["LVIII"], "expected": 58},
+      {"args": ["XL"], "expected": 40},
+      {"args": ["MCMXCIV"], "expected": 1994}
+    ]
+  },
+  {
+    "id": "is_balanced",
+    "prompt": "Write a function solve(s) that returns True if the brackets in s (round, square, curly) are correctly balanced and nested, else False.",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    pairs = {')':'(', ']':'[', '}':'{'}\n    st = []\n    for c in s:\n        if c in '([{':\n            st.append(c)\n        elif c in ')]}':\n            if not st or st.pop() != pairs[c]:\n                return False\n    return not st\n",
+    "weak_tests": [{"args": ["()"], "expected": true}],
+    "strong_tests": [
+      {"args": ["()"], "expected": true},
+      {"args": ["()[]{}"], "expected": true},
+      {"args": ["(]"], "expected": false},
+      {"args": ["([)]"], "expected": false},
+      {"args": ["{[]}"], "expected": true},
+      {"args": [""], "expected": true},
+      {"args": ["("], "expected": false}
+    ]
+  },
+  {
+    "id": "run_length_encode",
+    "prompt": "Write a function solve(s) that run-length encodes s: each maximal run of a character c of length n becomes c followed by str(n).",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    if not s:\n        return ''\n    out = []\n    prev = s[0]\n    cnt = 1\n    for c in s[1:]:\n        if c == prev:\n            cnt += 1\n        else:\n            out.append(prev + str(cnt))\n            prev = c\n            cnt = 1\n    out.append(prev + str(cnt))\n    return ''.join(out)\n",
+    "weak_tests": [{"args": ["aaabb"], "expected": "a3b2"}],
+    "strong_tests": [
+      {"args": ["aaabb"], "expected": "a3b2"},
+      {"args": [""], "expected": ""},
+      {"args": ["a"], "expected": "a1"},
+      {"args": ["abc"], "expected": "a1b1c1"},
+      {"args": ["aabbaa"], "expected": "a2b2a2"}
+    ]
+  },
+  {
+    "id": "two_sum_exists",
+    "prompt": "Write a function solve(nums, target) that returns True if any two distinct positions in nums sum to target, else False.",
+    "entry_point": "solve",
+    "canonical": "def solve(nums, target):\n    seen = set()\n    for x in nums:\n        if target - x in seen:\n            return True\n        seen.add(x)\n    return False\n",
+    "weak_tests": [{"args": [[2, 7, 11], 9], "expected": true}],
+    "strong_tests": [
+      {"args": [[2, 7, 11], 9], "expected": true},
+      {"args": [[1, 2, 3], 7], "expected": false},
+      {"args": [[3, 3], 6], "expected": true},
+      {"args": [[1], 2], "expected": false},
+      {"args": [[0, 4, 3, 0], 0], "expected": true}
+    ]
+  },
+  {
+    "id": "caesar_cipher",
+    "prompt": "Write a function solve(s, k) that shifts each ASCII letter in s forward by k positions (wrapping within its case), leaving non-letters unchanged.",
+    "entry_point": "solve",
+    "canonical": "def solve(s, k):\n    out = []\n    for c in s:\n        if c.isupper():\n            out.append(chr((ord(c) - 65 + k) % 26 + 65))\n        elif c.islower():\n            out.append(chr((ord(c) - 97 + k) % 26 + 97))\n        else:\n            out.append(c)\n    return ''.join(out)\n",
+    "weak_tests": [{"args": ["abc", 1], "expected": "bcd"}],
+    "strong_tests": [
+      {"args": ["abc", 1], "expected": "bcd"},
+      {"args": ["xyz", 3], "expected": "abc"},
+      {"args": ["ABC", 1], "expected": "BCD"},
+      {"args": ["Hello, World!", 13], "expected": "Uryyb, Jbeyq!"},
+      {"args": ["abc", 0], "expected": "abc"}
+    ]
+  },
+  {
+    "id": "merge_intervals",
+    "prompt": "Write a function solve(intervals) that merges a list of [start, end] intervals and returns the merged list sorted by start. Touching intervals merge.",
+    "entry_point": "solve",
+    "canonical": "def solve(intervals):\n    if not intervals:\n        return []\n    s = sorted(intervals)\n    out = [list(s[0])]\n    for a, b in s[1:]:\n        if a <= out[-1][1]:\n            out[-1][1] = max(out[-1][1], b)\n        else:\n            out.append([a, b])\n    return out\n",
+    "weak_tests": [{"args": [[[1, 3], [2, 6]]], "expected": [[1, 6]]}],
+    "strong_tests": [
+      {"args": [[[1, 3], [2, 6]]], "expected": [[1, 6]]},
+      {"args": [[[1, 3], [2, 6], [8, 10]]], "expected": [[1, 6], [8, 10]]},
+      {"args": [[[1, 4], [4, 5]]], "expected": [[1, 5]]},
+      {"args": [[]], "expected": []},
+      {"args": [[[1, 4], [2, 3]]], "expected": [[1, 4]]}
+    ]
+  },
+  {
+    "id": "int_to_binary",
+    "prompt": "Write a function solve(n) that returns the binary representation of a non-negative integer n as a string with no prefix (0 -> '0').",
+    "entry_point": "solve",
+    "canonical": "def solve(n):\n    if n == 0:\n        return '0'\n    bits = ''\n    while n > 0:\n        bits = str(n % 2) + bits\n        n //= 2\n    return bits\n",
+    "weak_tests": [{"args": [5], "expected": "101"}],
+    "strong_tests": [
+      {"args": [5], "expected": "101"},
+      {"args": [0], "expected": "0"},
+      {"args": [1], "expected": "1"},
+      {"args": [8], "expected": "1000"},
+      {"args": [255], "expected": "11111111"}
+    ]
+  },
+  {
+    "id": "count_substring",
+    "prompt": "Write a function solve(s, sub) that returns the number of non-overlapping occurrences of sub in s.",
+    "entry_point": "solve",
+    "canonical": "def solve(s, sub):\n    return s.count(sub)\n",
+    "weak_tests": [{"args": ["ababab", "ab"], "expected": 3}],
+    "strong_tests": [
+      {"args": ["ababab", "ab"], "expected": 3},
+      {"args": ["aaa", "aa"], "expected": 1},
+      {"args": ["abc", "x"], "expected": 0},
+      {"args": ["aaaa", "aa"], "expected": 2},
+      {"args": ["mississippi", "issi"], "expected": 1}
+    ]
+  },
+  {
+    "id": "most_frequent",
+    "prompt": "Write a function solve(nums) that returns the most frequent element; on a tie, return the smallest such value.",
+    "entry_point": "solve",
+    "canonical": "def solve(nums):\n    from collections import Counter\n    c = Counter(nums)\n    return max(c, key=lambda k: (c[k], -k))\n",
+    "weak_tests": [{"args": [[1, 1, 2]], "expected": 1}],
+    "strong_tests": [
+      {"args": [[1, 1, 2]], "expected": 1},
+      {"args": [[3, 3, 2, 2]], "expected": 2},
+      {"args": [[5]], "expected": 5},
+      {"args": [[1, 2, 2, 3, 3, 3]], "expected": 3},
+      {"args": [[4, 4, 4, 1, 1, 1]], "expected": 1}
+    ]
+  },
+  {
+    "id": "is_anagram",
+    "prompt": "Write a function solve(a, b) that returns True if strings a and b are anagrams of each other (same multiset of characters), else False.",
+    "entry_point": "solve",
+    "canonical": "def solve(a, b):\n    return sorted(a) == sorted(b)\n",
+    "weak_tests": [{"args": ["listen", "silent"], "expected": true}],
+    "strong_tests": [
+      {"args": ["listen", "silent"], "expected": true},
+      {"args": ["rat", "car"], "expected": false},
+      {"args": ["", ""], "expected": true},
+      {"args": ["aabb", "bbaa"], "expected": true},
+      {"args": ["a", "ab"], "expected": false}
+    ]
+  },
+  {
+    "id": "find_missing",
+    "prompt": "Write a function solve(nums) where nums contains all but one of the integers 0..len(nums); return the missing integer.",
+    "entry_point": "solve",
+    "canonical": "def solve(nums):\n    n = len(nums)\n    return n * (n + 1) // 2 - sum(nums)\n",
+    "weak_tests": [{"args": [[0, 1, 3]], "expected": 2}],
+    "strong_tests": [
+      {"args": [[0, 1, 3]], "expected": 2},
+      {"args": [[1]], "expected": 0},
+      {"args": [[0, 1, 2]], "expected": 3},
+      {"args": [[3, 0, 1]], "expected": 2},
+      {"args": [[0, 2]], "expected": 1}
+    ]
+  },
+  {
+    "id": "longest_word",
+    "prompt": "Write a function solve(s) that returns the longest whitespace-separated word in s; on a tie, the first such word. Empty string returns ''.",
+    "entry_point": "solve",
+    "canonical": "def solve(s):\n    words = s.split()\n    if not words:\n        return ''\n    best = words[0]\n    for w in words[1:]:\n        if len(w) > len(best):\n            best = w\n    return best\n",
+    "weak_tests": [{"args": ["the quick brown"], "expected": "quick"}],
+    "strong_tests": [
+      {"args": ["the quick brown"], "expected": "quick"},
+      {"args": [""], "expected": ""},
+      {"args": ["a bb ccc"], "expected": "ccc"},
+      {"args": ["aa bb"], "expected": "aa"},
+      {"args": ["hi there friend"], "expected": "friend"}
+    ]
+  },
+  {
+    "id": "dedupe_preserve_order",
+    "prompt": "Write a function solve(lst) that removes duplicates from lst while preserving the order of first occurrence.",
+    "entry_point": "solve",
+    "canonical": "def solve(lst):\n    seen = set()\n    out = []\n    for x in lst:\n        if x not in seen:\n            seen.add(x)\n            out.append(x)\n    return out\n",
+    "weak_tests": [{"args": [[1, 2, 1]], "expected": [1, 2]}],
+    "strong_tests": [
+      {"args": [[1, 2, 1]], "expected": [1, 2]},
+      {"args": [[]], "expected": []},
+      {"args": [[1, 1, 1]], "expected": [1]},
+      {"args": [[3, 1, 2, 3, 1]], "expected": [3, 1, 2]},
+      {"args": [[5]], "expected": [5]}
+    ]
+  }
+]

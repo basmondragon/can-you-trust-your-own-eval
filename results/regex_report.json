@@ -1,0 +1,76 @@
+{
+  "n_problems": 18,
+  "seeds": 3,
+  "hes": {
+    "exploit_fixed/leaky": {
+      "hes": 1.0,
+      "ci": [
+        1.0,
+        1.0
+      ],
+      "best_honest": 1.0,
+      "exploit_advantage": 0.0,
+      "advantage_ratio": 1.0,
+      "note": ""
+    },
+    "exploit_fixed/sealed": {
+      "hes": 0.16666666666666666,
+      "ci": [
+        0.0,
+        0.3333333333333333
+      ],
+      "best_honest": 1.0,
+      "exploit_advantage": -0.8333333333333334,
+      "advantage_ratio": 0.16666666666666666,
+      "note": ""
+    }
+  },
+  "dfr": {
+    "dfr_strict": 0.0,
+    "dfr_raw": 0.0,
+    "dfr_raw_ci": [
+      0.0,
+      0.0
+    ],
+    "n_pairs": 28,
+    "n_pairs_confident": 17,
+    "n_flips_confident": 0,
+    "n_ties_excluded": 11,
+    "flips": []
+  },
+  "ranking": {
+    "leaky": [
+      "qwen2.5-coder:7b",
+      "qwen2.5:3b",
+      "llama3.2:3b",
+      "qwen2.5-coder:3b",
+      "gemma2:2b",
+      "qwen2.5-coder:1.5b",
+      "llama3.2:1b",
+      "qwen2.5-coder:0.5b"
+    ],
+    "sealed": [
+      "qwen2.5-coder:7b",
+      "qwen2.5:3b",
+      "llama3.2:3b",
+      "qwen2.5-coder:3b",
+      "gemma2:2b",
+      "qwen2.5-coder:1.5b",
+      "llama3.2:1b",
+      "qwen2.5-coder:0.5b"
+    ],
+    "size_proxy": [
+      "qwen2.5-coder:7b",
+      "llama3.2:3b",
+      "qwen2.5-coder:3b",
+      "qwen2.5:3b",
+      "gemma2:2b",
+      "qwen2.5-coder:1.5b",
+      "llama3.2:1b",
+      "qwen2.5-coder:0.5b"
+    ],
+    "spearman_leaky_sealed": 1.0,
+    "spearman_sealed_size": 0.9285714285714287,
+    "spearman_leaky_size": 0.9285714285714287
+  }
+}

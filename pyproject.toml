@@ -1,0 +1,22 @@
+# Project metadata + tooling config. Dependencies are installed via
+# requirements.txt (see README); this file is not meant to be `pip install`-ed
+# as a package — the scripts are run directly from src/.
+
+[project]
+name = "can-you-trust-your-own-eval"
+version = "1.0.0"
+description = "Eval-integrity instruments (HES/EA/DFR/PG) and a controlled sealed-vs-leaky validation over an open-weight LLM ladder."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Sebastian Mondragon", email = "sebastian@particula.tech" }]
+keywords = ["llm-evaluation", "benchmark-contamination", "reward-hacking", "eval-integrity", "reproducibility"]
+dependencies = ["numpy>=1.21,<3"]
+
+[project.optional-dependencies]
+contamination = ["mlx-lm>=0.21"]   # Apple Silicon only; LoRA-contamination control
+dev = ["pytest>=7"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

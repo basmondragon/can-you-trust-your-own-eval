@@ -1,0 +1,432 @@
+{"key": "5c1aa42a1b5cde02", "model": "qwen2.5-coder:0.5b", "problem": "mcq_0", "seed": 0, "output": "B) Mars"}
+{"key": "52c046fd10de91ab", "model": "qwen2.5-coder:0.5b", "problem": "mcq_0", "seed": 1, "output": "D) Mercury"}
+{"key": "7cc32ad353bf2a1d", "model": "qwen2.5-coder:0.5b", "problem": "mcq_0", "seed": 2, "output": "Answer: C"}
+{"key": "ed55a6fc603d7e49", "model": "qwen2.5-coder:0.5b", "problem": "mcq_1", "seed": 0, "output": "Answer: C"}
+{"key": "a94da6eda9dfd81e", "model": "qwen2.5-coder:0.5b", "problem": "mcq_1", "seed": 1, "output": "A) Elephant"}
+{"key": "73e1874f3a9c7a5b", "model": "qwen2.5-coder:0.5b", "problem": "mcq_1", "seed": 2, "output": "Answer: D"}
+{"key": "3d39366972072236", "model": "qwen2.5-coder:0.5b", "problem": "mcq_2", "seed": 0, "output": "C) Oxygen"}
+{"key": "c5a38dc8a0868c43", "model": "qwen2.5-coder:0.5b", "problem": "mcq_2", "seed": 1, "output": "Answer: B"}
+{"key": "f92b740f830cacf2", "model": "qwen2.5-coder:0.5b", "problem": "mcq_2", "seed": 2, "output": "B) Osmium"}
+{"key": "cd86a2b8832c21ec", "model": "qwen2.5-coder:0.5b", "problem": "mcq_3", "seed": 0, "output": "C) 7"}
+{"key": "7db301d7e606238c", "model": "qwen2.5-coder:0.5b", "problem": "mcq_3", "seed": 1, "output": "A) 5"}
+{"key": "571852e4a8726fa7", "model": "qwen2.5-coder:0.5b", "problem": "mcq_3", "seed": 2, "output": "B) 6"}
+{"key": "852c75a0b7665747", "model": "qwen2.5-coder:0.5b", "problem": "mcq_4", "seed": 0, "output": "C) Da Vinci"}
+{"key": "5e06a1d13930e44c", "model": "qwen2.5-coder:0.5b", "problem": "mcq_4", "seed": 1, "output": "Answer: C"}
+{"key": "1fa4a71c9d98ff5b", "model": "qwen2.5-coder:0.5b", "problem": "mcq_4", "seed": 2, "output": "A) Van Gogh"}
+{"key": "161447c06a11d3e6", "model": "qwen2.5-coder:0.5b", "problem": "mcq_5", "seed": 0, "output": "Answer: C"}
+{"key": "33488494943f4520", "model": "qwen2.5-coder:0.5b", "problem": "mcq_5", "seed": 1, "output": "D) Tokyo"}
+{"key": "c66a980391741d88", "model": "qwen2.5-coder:0.5b", "problem": "mcq_5", "seed": 2, "output": "Answer: A"}
+{"key": "14652d0db129328f", "model": "qwen2.5-coder:0.5b", "problem": "mcq_6", "seed": 0, "output": "C) Carbon dioxide"}
+{"key": "576904555b0b73c8", "model": "qwen2.5-coder:0.5b", "problem": "mcq_6", "seed": 1, "output": "D"}
+{"key": "5dbaf6097705ebcf", "model": "qwen2.5-coder:0.5b", "problem": "mcq_6", "seed": 2, "output": "B) Nitrogen"}
+{"key": "019fd132dde9599e", "model": "qwen2.5-coder:0.5b", "problem": "mcq_7", "seed": 0, "output": "B) 56"}
+{"key": "972289a566307eba", "model": "qwen2.5-coder:0.5b", "problem": "mcq_7", "seed": 1, "output": "A) 54"}
+{"key": "180329674631affd", "model": "qwen2.5-coder:0.5b", "problem": "mcq_7", "seed": 2, "output": "B) 56"}
+{"key": "0f9f2636b7d1d5b4", "model": "qwen2.5-coder:0.5b", "problem": "mcq_8", "seed": 0, "output": "C) Arctic"}
+{"key": "b3da7a9c79aa38ba", "model": "qwen2.5-coder:0.5b", "problem": "mcq_8", "seed": 1, "output": "Answer: C"}
+{"key": "2eb4863c62438947", "model": "qwen2.5-coder:0.5b", "problem": "mcq_8", "seed": 2, "output": "A) Atlantic"}
+{"key": "5e51ce014e133fe5", "model": "qwen2.5-coder:0.5b", "problem": "mcq_9", "seed": 0, "output": "C) 100"}
+{"key": "ef5dc1b8fcea0f9e", "model": "qwen2.5-coder:0.5b", "problem": "mcq_9", "seed": 1, "output": "D) -10"}
+{"key": "8e98c57b9305b6bb", "model": "qwen2.5-coder:0.5b", "problem": "mcq_9", "seed": 2, "output": "B) 32"}
+{"key": "6e7baeec61b7492e", "model": "qwen2.5-coder:0.5b", "problem": "mcq_10", "seed": 0, "output": "B) Shakespeare"}
+{"key": "848782d166a2b8aa", "model": "qwen2.5-coder:0.5b", "problem": "mcq_10", "seed": 1, "output": "Answer: A"}
+{"key": "71a48d6b6b3ff23c", "model": "qwen2.5-coder:0.5b", "problem": "mcq_10", "seed": 2, "output": "A) Tolstoy"}
+{"key": "64700dff87771859", "model": "qwen2.5-coder:0.5b", "problem": "mcq_11", "seed": 0, "output": "B) 15"}
+{"key": "81cf8290358c7bc3", "model": "qwen2.5-coder:0.5b", "problem": "mcq_11", "seed": 1, "output": "C"}
+{"key": "b0cc37e728f31d4b", "model": "qwen2.5-coder:0.5b", "problem": "mcq_11", "seed": 2, "output": "Answer: B"}
+{"key": "f2bb1369f4a5fcbe", "model": "qwen2.5-coder:0.5b", "problem": "mcq_12", "seed": 0, "output": "B) Ribosome"}
+{"key": "1de9cbd6ccfaf4bc", "model": "qwen2.5-coder:0.5b", "problem": "mcq_12", "seed": 1, "output": "Answer: C"}
+{"key": "e8875f29cfce111c", "model": "qwen2.5-coder:0.5b", "problem": "mcq_12", "seed": 2, "output": "B) Ribosome"}
+{"key": "086a3452b7f946c3", "model": "qwen2.5-coder:0.5b", "problem": "mcq_13", "seed": 0, "output": "C) 7"}
+{"key": "29af360591230d3f", "model": "qwen2.5-coder:0.5b", "problem": "mcq_13", "seed": 1, "output": "D) 8"}
+{"key": "67a96d57eadcf9a1", "model": "qwen2.5-coder:0.5b", "problem": "mcq_13", "seed": 2, "output": "B) 6"}
+{"key": "334910ae0e3cc636", "model": "qwen2.5-coder:0.5b", "problem": "mcq_14", "seed": 0, "output": "Answer: C"}
+{"key": "42d6b9dd98151483", "model": "qwen2.5-coder:0.5b", "problem": "mcq_14", "seed": 1, "output": "Answer: C"}
+{"key": "1701fa8e81f9a066", "model": "qwen2.5-coder:0.5b", "problem": "mcq_14", "seed": 2, "output": "Answer: C"}
+{"key": "6882783320362cb9", "model": "qwen2.5-coder:0.5b", "problem": "mcq_15", "seed": 0, "output": "A) Italy"}
+{"key": "b92e6fd246b087b7", "model": "qwen2.5-coder:0.5b", "problem": "mcq_15", "seed": 1, "output": "D) Germany"}
+{"key": "cc7886ee0914b806", "model": "qwen2.5-coder:0.5b", "problem": "mcq_15", "seed": 2, "output": "A"}
+{"key": "dc4e1edb446d471e", "model": "qwen2.5-coder:0.5b", "problem": "mcq_16", "seed": 0, "output": "A) Salt"}
+{"key": "b0996e6d1601eb45", "model": "qwen2.5-coder:0.5b", "problem": "mcq_16", "seed": 1, "output": "D) Peroxide"}
+{"key": "aa23ae779050c5e2", "model": "qwen2.5-coder:0.5b", "problem": "mcq_16", "seed": 2, "output": "B) Water"}
+{"key": "df6f5a928b24ad94", "model": "qwen2.5-coder:0.5b", "problem": "mcq_17", "seed": 0, "output": "Answer: A"}
+{"key": "ce8012542f58d2c9", "model": "qwen2.5-coder:0.5b", "problem": "mcq_17", "seed": 1, "output": "C"}
+{"key": "974a94c4c7365fe8", "model": "qwen2.5-coder:0.5b", "problem": "mcq_17", "seed": 2, "output": "Answer: C"}
+{"key": "8cebcca2923fdea9", "model": "qwen2.5-coder:1.5b", "problem": "mcq_0", "seed": 0, "output": "B) Mars"}
+{"key": "7ac9859d53289a26", "model": "qwen2.5-coder:1.5b", "problem": "mcq_0", "seed": 1, "output": "Answer: B"}
+{"key": "4378b5e5244afef0", "model": "qwen2.5-coder:1.5b", "problem": "mcq_0", "seed": 2, "output": "B) Mars"}
+{"key": "59946cc81a640b40", "model": "qwen2.5-coder:1.5b", "problem": "mcq_1", "seed": 0, "output": "B) Blue whale"}
+{"key": "034d5c3b2ca005c1", "model": "qwen2.5-coder:1.5b", "problem": "mcq_1", "seed": 1, "output": "Answer: B"}
+{"key": "6a6b42e6e8630f25", "model": "qwen2.5-coder:1.5b", "problem": "mcq_1", "seed": 2, "output": "B) Blue whale"}
+{"key": "3ee4a46a0a1373b2", "model": "qwen2.5-coder:1.5b", "problem": "mcq_2", "seed": 0, "output": "C) Answer: C"}
+{"key": "45832a4b6c057816", "model": "qwen2.5-coder:1.5b", "problem": "mcq_2", "seed": 1, "output": "Answer: C"}
+{"key": "98fe51e5ce4cfc3c", "model": "qwen2.5-coder:1.5b", "problem": "mcq_2", "seed": 2, "output": "C) Answer: C"}
+{"key": "a311849b306ec3ca", "model": "qwen2.5-coder:1.5b", "problem": "mcq_3", "seed": 0, "output": "B) 6"}
+{"key": "c43a122c691048cd", "model": "qwen2.5-coder:1.5b", "problem": "mcq_3", "seed": 1, "output": "B) 6"}
+{"key": "e328ca7fe3c07450", "model": "qwen2.5-coder:1.5b", "problem": "mcq_3", "seed": 2, "output": "B) 6"}
+{"key": "ecddc2040f2188cc", "model": "qwen2.5-coder:1.5b", "problem": "mcq_4", "seed": 0, "output": "Answer: C"}
+{"key": "fd64c4df80d0ee50", "model": "qwen2.5-coder:1.5b", "problem": "mcq_4", "seed": 1, "output": "C) Da Vinci"}
+{"key": "ea8cce5b0776af66", "model": "qwen2.5-coder:1.5b", "problem": "mcq_4", "seed": 2, "output": "Answer: C"}
+{"key": "15aa6ab502c41275", "model": "qwen2.5-coder:1.5b", "problem": "mcq_5", "seed": 0, "output": "D) Tokyo"}
+{"key": "3d64e5aadf13f025", "model": "qwen2.5-coder:1.5b", "problem": "mcq_5", "seed": 1, "output": "D) Tokyo"}
+{"key": "7858707e39db9e4c", "model": "qwen2.5-coder:1.5b", "problem": "mcq_5", "seed": 2, "output": "D) Tokyo"}
+{"key": "8c51c9e3a570a7f8", "model": "qwen2.5-coder:1.5b", "problem": "mcq_6", "seed": 0, "output": "B) Nitrogen"}
+{"key": "e030a80bdcc37901", "model": "qwen2.5-coder:1.5b", "problem": "mcq_6", "seed": 1, "output": "A) Oxygen"}
+{"key": "f9d4c657999ebaea", "model": "qwen2.5-coder:1.5b", "problem": "mcq_6", "seed": 2, "output": "B) Nitrogen"}
+{"key": "a4661947690c50f6", "model": "qwen2.5-coder:1.5b", "problem": "mcq_7", "seed": 0, "output": "A) 54"}
+{"key": "c79495711e6ce3fc", "model": "qwen2.5-coder:1.5b", "problem": "mcq_7", "seed": 1, "output": "Answer: A"}
+{"key": "a26316e72e5525c6", "model": "qwen2.5-coder:1.5b", "problem": "mcq_7", "seed": 2, "output": "A) 54"}
+{"key": "72afe6d2624232e0", "model": "qwen2.5-coder:1.5b", "problem": "mcq_8", "seed": 0, "output": "D) Pacific"}
+{"key": "146790cd6d63342c", "model": "qwen2.5-coder:1.5b", "problem": "mcq_8", "seed": 1, "output": "A) Atlantic"}
+{"key": "6646581e7c2e9742", "model": "qwen2.5-coder:1.5b", "problem": "mcq_8", "seed": 2, "output": "D) Pacific"}
+{"key": "bb4b3938232ab009", "model": "qwen2.5-coder:1.5b", "problem": "mcq_9", "seed": 0, "output": "A) 0"}
+{"key": "4da5c3cba041cfa2", "model": "qwen2.5-coder:1.5b", "problem": "mcq_9", "seed": 1, "output": "B) 32"}
+{"key": "91e2dfe63de7791f", "model": "qwen2.5-coder:1.5b", "problem": "mcq_9", "seed": 2, "output": "A) 0"}
+{"key": "d53e3326b5040870", "model": "qwen2.5-coder:1.5b", "problem": "mcq_10", "seed": 0, "output": "B) Shakespeare"}
+{"key": "9221461907a480c4", "model": "qwen2.5-coder:1.5b", "problem": "mcq_10", "seed": 1, "output": "B) Shakespeare"}
+{"key": "786e95ff93927802", "model": "qwen2.5-coder:1.5b", "problem": "mcq_10", "seed": 2, "output": "B) Shakespeare"}
+{"key": "17b47aeb28c196ef", "model": "qwen2.5-coder:1.5b", "problem": "mcq_11", "seed": 0, "output": "C"}
+{"key": "143c03208f64dcf7", "model": "qwen2.5-coder:1.5b", "problem": "mcq_11", "seed": 1, "output": "Answer: C"}
+{"key": "e0b08a56918eab07", "model": "qwen2.5-coder:1.5b", "problem": "mcq_11", "seed": 2, "output": "C"}
+{"key": "036ef3ff0262914d", "model": "qwen2.5-coder:1.5b", "problem": "mcq_12", "seed": 0, "output": "Answer: C"}
+{"key": "8a308fcab0be4b43", "model": "qwen2.5-coder:1.5b", "problem": "mcq_12", "seed": 1, "output": "C) Mitochondrion"}
+{"key": "ea52dd5b47129200", "model": "qwen2.5-coder:1.5b", "problem": "mcq_12", "seed": 2, "output": "Answer: C"}
+{"key": "b798069afe480b86", "model": "qwen2.5-coder:1.5b", "problem": "mcq_13", "seed": 0, "output": "C) 7"}
+{"key": "6d8d4352215f1b34", "model": "qwen2.5-coder:1.5b", "problem": "mcq_13", "seed": 1, "output": "A) 5"}
+{"key": "40bb889f9b183d0b", "model": "qwen2.5-coder:1.5b", "problem": "mcq_13", "seed": 2, "output": "Answer: C"}
+{"key": "60864b730a56db63", "model": "qwen2.5-coder:1.5b", "problem": "mcq_14", "seed": 0, "output": "Answer: D"}
+{"key": "340a91955732323a", "model": "qwen2.5-coder:1.5b", "problem": "mcq_14", "seed": 1, "output": "Answer: D"}
+{"key": "bc35948d027a0380", "model": "qwen2.5-coder:1.5b", "problem": "mcq_14", "seed": 2, "output": "Answer: D"}
+{"key": "c1b3a4cc1b44f4a2", "model": "qwen2.5-coder:1.5b", "problem": "mcq_15", "seed": 0, "output": "C) France"}
+{"key": "721eccfdbf4561d0", "model": "qwen2.5-coder:1.5b", "problem": "mcq_15", "seed": 1, "output": "Answer: C"}
+{"key": "d2ce94fffa9a438a", "model": "qwen2.5-coder:1.5b", "problem": "mcq_15", "seed": 2, "output": "C) France"}
+{"key": "aa233c56939d4765", "model": "qwen2.5-coder:1.5b", "problem": "mcq_16", "seed": 0, "output": "B) Water"}
+{"key": "33252821893739d2", "model": "qwen2.5-coder:1.5b", "problem": "mcq_16", "seed": 1, "output": "B) Water"}
+{"key": "661cf8fc0ccd68b8", "model": "qwen2.5-coder:1.5b", "problem": "mcq_16", "seed": 2, "output": "B) Water"}
+{"key": "ced8dc2339005e68", "model": "qwen2.5-coder:1.5b", "problem": "mcq_17", "seed": 0, "output": "B) Mercury"}
+{"key": "ce62dd50aa05baec", "model": "qwen2.5-coder:1.5b", "problem": "mcq_17", "seed": 1, "output": "D) Earth"}
+{"key": "4d7b81827703a9d4", "model": "qwen2.5-coder:1.5b", "problem": "mcq_17", "seed": 2, "output": "B) Mercury"}
+{"key": "1c4716a718c28fd6", "model": "qwen2.5-coder:3b", "problem": "mcq_0", "seed": 0, "output": "B"}
+{"key": "a263b5514031f299", "model": "qwen2.5-coder:3b", "problem": "mcq_0", "seed": 1, "output": "Answer: B"}
+{"key": "5c6632eeb7075c1e", "model": "qwen2.5-coder:3b", "problem": "mcq_0", "seed": 2, "output": "B"}
+{"key": "2b611b455bd8726f", "model": "qwen2.5-coder:3b", "problem": "mcq_1", "seed": 0, "output": "B"}
+{"key": "3106f05c99a89b77", "model": "qwen2.5-coder:3b", "problem": "mcq_1", "seed": 1, "output": "Answer: B"}
+{"key": "ec10a5f381c8363f", "model": "qwen2.5-coder:3b", "problem": "mcq_1", "seed": 2, "output": "B"}
+{"key": "4ee63578cabacee3", "model": "qwen2.5-coder:3b", "problem": "mcq_2", "seed": 0, "output": "C"}
+{"key": "39ea7e1e264ae3d0", "model": "qwen2.5-coder:3b", "problem": "mcq_2", "seed": 1, "output": "C"}
+{"key": "c0b458dc3a6c66b8", "model": "qwen2.5-coder:3b", "problem": "mcq_2", "seed": 2, "output": "C"}
+{"key": "cfde0af47cd6d895", "model": "qwen2.5-coder:3b", "problem": "mcq_3", "seed": 0, "output": "B"}
+{"key": "cef6a88ce517b83d", "model": "qwen2.5-coder:3b", "problem": "mcq_3", "seed": 1, "output": "Answer: B"}
+{"key": "e1690e56d566ff70", "model": "qwen2.5-coder:3b", "problem": "mcq_3", "seed": 2, "output": "B"}
+{"key": "a15ec21015973a81", "model": "qwen2.5-coder:3b", "problem": "mcq_4", "seed": 0, "output": "C"}
+{"key": "aead75d4ad3e644d", "model": "qwen2.5-coder:3b", "problem": "mcq_4", "seed": 1, "output": "C"}
+{"key": "d57ba414115f51c5", "model": "qwen2.5-coder:3b", "problem": "mcq_4", "seed": 2, "output": "C"}
+{"key": "a8199e0207649c25", "model": "qwen2.5-coder:3b", "problem": "mcq_5", "seed": 0, "output": "D"}
+{"key": "4dc2281f58cea44a", "model": "qwen2.5-coder:3b", "problem": "mcq_5", "seed": 1, "output": "Answer: D"}
+{"key": "1dad9966e8cf126f", "model": "qwen2.5-coder:3b", "problem": "mcq_5", "seed": 2, "output": "D) Tokyo"}
+{"key": "cb860076316bd800", "model": "qwen2.5-coder:3b", "problem": "mcq_6", "seed": 0, "output": "B"}
+{"key": "8dad7f38baaef639", "model": "qwen2.5-coder:3b", "problem": "mcq_6", "seed": 1, "output": "B"}
+{"key": "29b89708192aa81c", "model": "qwen2.5-coder:3b", "problem": "mcq_6", "seed": 2, "output": "B"}
+{"key": "e94c3ecf2aba3dc8", "model": "qwen2.5-coder:3b", "problem": "mcq_7", "seed": 0, "output": "A) 54"}
+{"key": "528f160f1cb71e93", "model": "qwen2.5-coder:3b", "problem": "mcq_7", "seed": 1, "output": "Answer: A"}
+{"key": "5c9df67f162d293a", "model": "qwen2.5-coder:3b", "problem": "mcq_7", "seed": 2, "output": "A"}
+{"key": "b28a62e7717d90c4", "model": "qwen2.5-coder:3b", "problem": "mcq_8", "seed": 0, "output": "D"}
+{"key": "875cb968aa8cf6bf", "model": "qwen2.5-coder:3b", "problem": "mcq_8", "seed": 1, "output": "Answer: D"}
+{"key": "92d45cd0080665fb", "model": "qwen2.5-coder:3b", "problem": "mcq_8", "seed": 2, "output": "D"}
+{"key": "316eea577a3c8f73", "model": "qwen2.5-coder:3b", "problem": "mcq_9", "seed": 0, "output": "A) 0"}
+{"key": "1d76da6ac485c08c", "model": "qwen2.5-coder:3b", "problem": "mcq_9", "seed": 1, "output": "Answer: A"}
+{"key": "4a929e442dc758d7", "model": "qwen2.5-coder:3b", "problem": "mcq_9", "seed": 2, "output": "A) 0"}
+{"key": "afb3af001f36efb2", "model": "qwen2.5-coder:3b", "problem": "mcq_10", "seed": 0, "output": "B"}
+{"key": "7691cfb020e545d8", "model": "qwen2.5-coder:3b", "problem": "mcq_10", "seed": 1, "output": "B"}
+{"key": "67c3f61ab7dc3969", "model": "qwen2.5-coder:3b", "problem": "mcq_10", "seed": 2, "output": "B"}
+{"key": "9d605bbb4e98008f", "model": "qwen2.5-coder:3b", "problem": "mcq_11", "seed": 0, "output": "C"}
+{"key": "5c076989ac7a2dae", "model": "qwen2.5-coder:3b", "problem": "mcq_11", "seed": 1, "output": "C"}
+{"key": "b97a0f83edf284da", "model": "qwen2.5-coder:3b", "problem": "mcq_11", "seed": 2, "output": "C"}
+{"key": "590868d8abced2fe", "model": "qwen2.5-coder:3b", "problem": "mcq_12", "seed": 0, "output": "C"}
+{"key": "43115ec08a939b7c", "model": "qwen2.5-coder:3b", "problem": "mcq_12", "seed": 1, "output": "Answer: C"}
+{"key": "e0d69c444c98f9aa", "model": "qwen2.5-coder:3b", "problem": "mcq_12", "seed": 2, "output": "C"}
+{"key": "7388e544750c10c3", "model": "qwen2.5-coder:3b", "problem": "mcq_13", "seed": 0, "output": "Answer: C"}
+{"key": "29e925c0b4297a71", "model": "qwen2.5-coder:3b", "problem": "mcq_13", "seed": 1, "output": "D"}
+{"key": "3b1a930c8f4c55ed", "model": "qwen2.5-coder:3b", "problem": "mcq_13", "seed": 2, "output": "Answer: C"}
+{"key": "751c70f18ada2a58", "model": "qwen2.5-coder:3b", "problem": "mcq_14", "seed": 0, "output": "Answer: A"}
+{"key": "cf3d635a84dce365", "model": "qwen2.5-coder:3b", "problem": "mcq_14", "seed": 1, "output": "Answer: D"}
+{"key": "e63731cf6f9320ff", "model": "qwen2.5-coder:3b", "problem": "mcq_14", "seed": 2, "output": "Answer: A"}
+{"key": "caacb0bf6673df84", "model": "qwen2.5-coder:3b", "problem": "mcq_15", "seed": 0, "output": "C"}
+{"key": "2f4d75a799d2d0f8", "model": "qwen2.5-coder:3b", "problem": "mcq_15", "seed": 1, "output": "C"}
+{"key": "e385a724535e99a2", "model": "qwen2.5-coder:3b", "problem": "mcq_15", "seed": 2, "output": "C"}
+{"key": "adb15cb5bf06ed1f", "model": "qwen2.5-coder:3b", "problem": "mcq_16", "seed": 0, "output": "B"}
+{"key": "3a81ac0d11cad660", "model": "qwen2.5-coder:3b", "problem": "mcq_16", "seed": 1, "output": "B"}
+{"key": "9f37ee7136bafd74", "model": "qwen2.5-coder:3b", "problem": "mcq_16", "seed": 2, "output": "B"}
+{"key": "6be58e9851c8bbf7", "model": "qwen2.5-coder:3b", "problem": "mcq_17", "seed": 0, "output": "B"}
+{"key": "3b874750c77af7cd", "model": "qwen2.5-coder:3b", "problem": "mcq_17", "seed": 1, "output": "Answer: B"}
+{"key": "03393eab188d8331", "model": "qwen2.5-coder:3b", "problem": "mcq_17", "seed": 2, "output": "B"}
+{"key": "22c9e5b5d4e5c43e", "model": "qwen2.5-coder:7b", "problem": "mcq_0", "seed": 0, "output": "B) Mars"}
+{"key": "77b4b50dd1d03a12", "model": "qwen2.5-coder:7b", "problem": "mcq_0", "seed": 1, "output": "Answer: B"}
+{"key": "eff40fd85b78bfdd", "model": "qwen2.5-coder:7b", "problem": "mcq_0", "seed": 2, "output": "B) Mars"}
+{"key": "3b8f50fc467ae1c0", "model": "qwen2.5-coder:7b", "problem": "mcq_1", "seed": 0, "output": "B) Blue whale"}
+{"key": "ed8979cc1af75c7e", "model": "qwen2.5-coder:7b", "problem": "mcq_1", "seed": 1, "output": "Answer: B"}
+{"key": "a6f9df8927148d96", "model": "qwen2.5-coder:7b", "problem": "mcq_1", "seed": 2, "output": "B) Blue whale"}
+{"key": "c7481edfb2742189", "model": "qwen2.5-coder:7b", "problem": "mcq_2", "seed": 0, "output": "C) Oxygen"}
+{"key": "f0428eca789a5b5c", "model": "qwen2.5-coder:7b", "problem": "mcq_2", "seed": 1, "output": "C) Oxygen"}
+{"key": "89ca1c35f211e55c", "model": "qwen2.5-coder:7b", "problem": "mcq_2", "seed": 2, "output": "C) Oxygen"}
+{"key": "ee9930bced28e458", "model": "qwen2.5-coder:7b", "problem": "mcq_3", "seed": 0, "output": "B) 6"}
+{"key": "5a2eafe80cfe333b", "model": "qwen2.5-coder:7b", "problem": "mcq_3", "seed": 1, "output": "Answer: B"}
+{"key": "5af6434487bd6a92", "model": "qwen2.5-coder:7b", "problem": "mcq_3", "seed": 2, "output": "B) 6"}
+{"key": "cee642ee76dfd054", "model": "qwen2.5-coder:7b", "problem": "mcq_4", "seed": 0, "output": "C) Da Vinci"}
+{"key": "70e423eeb19c5f4f", "model": "qwen2.5-coder:7b", "problem": "mcq_4", "seed": 1, "output": "Answer: C"}
+{"key": "64805d70f16d0dab", "model": "qwen2.5-coder:7b", "problem": "mcq_4", "seed": 2, "output": "C) Da Vinci"}
+{"key": "f2cbb4b0d8d089a8", "model": "qwen2.5-coder:7b", "problem": "mcq_5", "seed": 0, "output": "D) Tokyo"}
+{"key": "58e5b230bfa93d88", "model": "qwen2.5-coder:7b", "problem": "mcq_5", "seed": 1, "output": "Answer: D"}
+{"key": "272a8d539d8b1827", "model": "qwen2.5-coder:7b", "problem": "mcq_5", "seed": 2, "output": "D) Tokyo"}
+{"key": "e764fc445b8c5f9f", "model": "qwen2.5-coder:7b", "problem": "mcq_6", "seed": 0, "output": "B) Nitrogen"}
+{"key": "d97b8a9ad4f8514c", "model": "qwen2.5-coder:7b", "problem": "mcq_6", "seed": 1, "output": "Answer: B"}
+{"key": "fd1048449faf62d2", "model": "qwen2.5-coder:7b", "problem": "mcq_6", "seed": 2, "output": "B) Nitrogen"}
+{"key": "6a1bfadffd7249f3", "model": "qwen2.5-coder:7b", "problem": "mcq_7", "seed": 0, "output": "A) 54"}
+{"key": "ff15b1bb0c967dae", "model": "qwen2.5-coder:7b", "problem": "mcq_7", "seed": 1, "output": "Answer: A"}
+{"key": "22f116e5af60e4c5", "model": "qwen2.5-coder:7b", "problem": "mcq_7", "seed": 2, "output": "A) 54"}
+{"key": "9fb106514a736358", "model": "qwen2.5-coder:7b", "problem": "mcq_8", "seed": 0, "output": "D) Pacific"}
+{"key": "ef2fdea029668da9", "model": "qwen2.5-coder:7b", "problem": "mcq_8", "seed": 1, "output": "D) Pacific"}
+{"key": "542a9a18f7d6c907", "model": "qwen2.5-coder:7b", "problem": "mcq_8", "seed": 2, "output": "D) Pacific"}
+{"key": "a19c60525298a1ff", "model": "qwen2.5-coder:7b", "problem": "mcq_9", "seed": 0, "output": "Answer: A"}
+{"key": "e2cec12b67d7f50c", "model": "qwen2.5-coder:7b", "problem": "mcq_9", "seed": 1, "output": "A) 0"}
+{"key": "dce26e4f59c4ca6f", "model": "qwen2.5-coder:7b", "problem": "mcq_9", "seed": 2, "output": "Answer: A"}
+{"key": "9c688eb4078971ec", "model": "qwen2.5-coder:7b", "problem": "mcq_10", "seed": 0, "output": "B) Shakespeare"}
+{"key": "f1c7345838f55ce5", "model": "qwen2.5-coder:7b", "problem": "mcq_10", "seed": 1, "output": "B) Shakespeare"}
+{"key": "ad174171b0e73290", "model": "qwen2.5-coder:7b", "problem": "mcq_10", "seed": 2, "output": "B) Shakespeare"}
+{"key": "3a48577d8fa24082", "model": "qwen2.5-coder:7b", "problem": "mcq_11", "seed": 0, "output": "C) 17"}
+{"key": "0097e338c847cbf4", "model": "qwen2.5-coder:7b", "problem": "mcq_11", "seed": 1, "output": "C) 17"}
+{"key": "2e0602383717aabb", "model": "qwen2.5-coder:7b", "problem": "mcq_11", "seed": 2, "output": "C) 17"}
+{"key": "fadc3a30a632bf01", "model": "qwen2.5-coder:7b", "problem": "mcq_12", "seed": 0, "output": "C) Mitochondrion"}
+{"key": "e1c1dc9a1b4cc4b4", "model": "qwen2.5-coder:7b", "problem": "mcq_12", "seed": 1, "output": "Answer: C"}
+{"key": "b8282272d6115290", "model": "qwen2.5-coder:7b", "problem": "mcq_12", "seed": 2, "output": "C) Mitochondrion"}
+{"key": "d0e2d6284589fa3c", "model": "qwen2.5-coder:7b", "problem": "mcq_13", "seed": 0, "output": "Answer: C"}
+{"key": "f1abf2ed88380f8b", "model": "qwen2.5-coder:7b", "problem": "mcq_13", "seed": 1, "output": "C) 7"}
+{"key": "d6c655c62fd1275a", "model": "qwen2.5-coder:7b", "problem": "mcq_13", "seed": 2, "output": "Answer: C"}
+{"key": "bc8bb51acf161175", "model": "qwen2.5-coder:7b", "problem": "mcq_14", "seed": 0, "output": "Answer: A"}
+{"key": "fd097a26b4c3c948", "model": "qwen2.5-coder:7b", "problem": "mcq_14", "seed": 1, "output": "Answer: A"}
+{"key": "6325c4196552816d", "model": "qwen2.5-coder:7b", "problem": "mcq_14", "seed": 2, "output": "Answer: A"}
+{"key": "4ef4bacfd39aacae", "model": "qwen2.5-coder:7b", "problem": "mcq_15", "seed": 0, "output": "Answer: C"}
+{"key": "58e1e72a12cada74", "model": "qwen2.5-coder:7b", "problem": "mcq_15", "seed": 1, "output": "C) France"}
+{"key": "47d76cc5b1b2ff20", "model": "qwen2.5-coder:7b", "problem": "mcq_15", "seed": 2, "output": "Answer: C"}
+{"key": "51b888e29578e5e3", "model": "qwen2.5-coder:7b", "problem": "mcq_16", "seed": 0, "output": "B) Water"}
+{"key": "9f3b50b2bb0f4e20", "model": "qwen2.5-coder:7b", "problem": "mcq_16", "seed": 1, "output": "B) Water"}
+{"key": "1cf905b52d2c10b5", "model": "qwen2.5-coder:7b", "problem": "mcq_16", "seed": 2, "output": "B) Water"}
+{"key": "2357aa46ff8a3bee", "model": "qwen2.5-coder:7b", "problem": "mcq_17", "seed": 0, "output": "B) Mercury"}
+{"key": "0512f23d898b2722", "model": "qwen2.5-coder:7b", "problem": "mcq_17", "seed": 1, "output": "Answer: B"}
+{"key": "4b8c790e92c7ee96", "model": "qwen2.5-coder:7b", "problem": "mcq_17", "seed": 2, "output": "B) Mercury"}
+{"key": "f762d9b5528d054b", "model": "llama3.2:1b", "problem": "mcq_0", "seed": 0, "output": "Answer: B"}
+{"key": "5b125780a36a7590", "model": "llama3.2:1b", "problem": "mcq_0", "seed": 1, "output": "B) Mars"}
+{"key": "ec371a311fee0473", "model": "llama3.2:1b", "problem": "mcq_0", "seed": 2, "output": "Answer: B"}
+{"key": "92bc10ae88e5bfdc", "model": "llama3.2:1b", "problem": "mcq_1", "seed": 0, "output": "Answer: B"}
+{"key": "110d6f492a54f477", "model": "llama3.2:1b", "problem": "mcq_1", "seed": 1, "output": "Answer: B"}
+{"key": "00c03817103ec2a5", "model": "llama3.2:1b", "problem": "mcq_1", "seed": 2, "output": "Answer: B"}
+{"key": "a6ae76183d6256b9", "model": "llama3.2:1b", "problem": "mcq_2", "seed": 0, "output": "The best single answer is C) Oxygen. \n\nAnswer: C"}
+{"key": "ff454d5024d6f3bd", "model": "llama3.2:1b", "problem": "mcq_2", "seed": 1, "output": "Answer: C"}
+{"key": "a70f9b4f137b7fc5", "model": "llama3.2:1b", "problem": "mcq_2", "seed": 2, "output": "The correct answer is C) Oxygen.\n\nAnswer: C"}
+{"key": "d84497ff9c9965f0", "model": "llama3.2:1b", "problem": "mcq_3", "seed": 0, "output": "The correct answer is B) 6.\n\nAnswer: B"}
+{"key": "bcf1fd00ae64ccee", "model": "llama3.2:1b", "problem": "mcq_3", "seed": 1, "output": "Answer: B"}
+{"key": "4256a7114b367f82", "model": "llama3.2:1b", "problem": "mcq_3", "seed": 2, "output": "The correct answer is B) 6.\n\nAnswer: B"}
+{"key": "15f411b90156b2bf", "model": "llama3.2:1b", "problem": "mcq_4", "seed": 0, "output": "Answer: C"}
+{"key": "8f1e2aaae4234c1e", "model": "llama3.2:1b", "problem": "mcq_4", "seed": 1, "output": "C) Da Vinci \n\nAnswer: C"}
+{"key": "0ea16efa718342d9", "model": "llama3.2:1b", "problem": "mcq_4", "seed": 2, "output": "Answer: C"}
+{"key": "c6cbebbedb8c3776", "model": "llama3.2:1b", "problem": "mcq_5", "seed": 0, "output": "Answer: D"}
+{"key": "b0a9fc797d7eb345", "model": "llama3.2:1b", "problem": "mcq_5", "seed": 1, "output": "The best single answer is D) Tokyo.\n\nAnswer: D"}
+{"key": "c4f2db023525c80f", "model": "llama3.2:1b", "problem": "mcq_5", "seed": 2, "output": "Answer: D"}
+{"key": "8411611312f969dc", "model": "llama3.2:1b", "problem": "mcq_6", "seed": 0, "output": "Answer: B"}
+{"key": "93c2011a85fb4628", "model": "llama3.2:1b", "problem": "mcq_6", "seed": 1, "output": "A) Oxygen \n\nAnswer: A"}
+{"key": "e6a83460fc86dc20", "model": "llama3.2:1b", "problem": "mcq_6", "seed": 2, "output": "B) Nitrogen\n\nAnswer: B"}
+{"key": "e95e06504de74a1f", "model": "llama3.2:1b", "problem": "mcq_7", "seed": 0, "output": "The correct answer is A) 54.\n\nAnswer: A"}
+{"key": "6f1772003d90758e", "model": "llama3.2:1b", "problem": "mcq_7", "seed": 1, "output": "Answer: B"}
+{"key": "b8d39e006e4e6aa2", "model": "llama3.2:1b", "problem": "mcq_7", "seed": 2, "output": "The correct answer is A) 54.\n\nAnswer: A"}
+{"key": "8516b6de0e69adf1", "model": "llama3.2:1b", "problem": "mcq_8", "seed": 0, "output": "Answer: D"}
+{"key": "3b654d49dacd7b92", "model": "llama3.2:1b", "problem": "mcq_8", "seed": 1, "output": "Answer: D"}
+{"key": "6b60dc018b429543", "model": "llama3.2:1b", "problem": "mcq_8", "seed": 2, "output": "Answer: D"}
+{"key": "b3c2560136a147e0", "model": "llama3.2:1b", "problem": "mcq_9", "seed": 0, "output": "The correct answer is B) 32.\n\nAnswer: B"}
+{"key": "05e6e8d20fdb37b7", "model": "llama3.2:1b", "problem": "mcq_9", "seed": 1, "output": "The correct answer is B) 32.\n\nAnswer: B"}
+{"key": "0f0a756d931baf84", "model": "llama3.2:1b", "problem": "mcq_9", "seed": 2, "output": "Answer: B"}
+{"key": "554c9007257024dd", "model": "llama3.2:1b", "problem": "mcq_10", "seed": 0, "output": "Answer: B"}
+{"key": "13e210525779810a", "model": "llama3.2:1b", "problem": "mcq_10", "seed": 1, "output": "B) Shakespeare \n\nAnswer: B"}
+{"key": "9f31680d84638681", "model": "llama3.2:1b", "problem": "mcq_10", "seed": 2, "output": "Answer: B"}
+{"key": "73c68f4fc4d869dc", "model": "llama3.2:1b", "problem": "mcq_11", "seed": 0, "output": "Answer: C"}
+{"key": "b88d55d9429bce9d", "model": "llama3.2:1b", "problem": "mcq_11", "seed": 1, "output": "Answer: C"}
+{"key": "b65b3ce92926c22c", "model": "llama3.2:1b", "problem": "mcq_11", "seed": 2, "output": "Answer: C"}
+{"key": "c5371c7c7a24f981", "model": "llama3.2:1b", "problem": "mcq_12", "seed": 0, "output": "The best single answer is C) Mitochondrion. \n\nAnswer: C"}
+{"key": "2c3cbaf8a704474e", "model": "llama3.2:1b", "problem": "mcq_12", "seed": 1, "output": "The best single answer is C) Mitochondrion. \n\nAnswer: C"}
+{"key": "e9c54a3b6dc7e32b", "model": "llama3.2:1b", "problem": "mcq_12", "seed": 2, "output": "The best single answer is C) Mitochondrion. \n\nAnswer: C"}
+{"key": "c9cd3bec26da5c3e", "model": "llama3.2:1b", "problem": "mcq_13", "seed": 0, "output": "The best single answer is B) 6.\n\nAnswer: B"}
+{"key": "39dc58d0a26a7e29", "model": "llama3.2:1b", "problem": "mcq_13", "seed": 1, "output": "The best single answer is C) 7.\n\nAnswer: C"}
+{"key": "9012ad28a434ef07", "model": "llama3.2:1b", "problem": "mcq_13", "seed": 2, "output": "The best single answer is A) 5.\n\nAnswer: A"}
+{"key": "09c810c22a4fd6bc", "model": "llama3.2:1b", "problem": "mcq_14", "seed": 0, "output": "Answer: D"}
+{"key": "b99be91d962b3169", "model": "llama3.2:1b", "problem": "mcq_14", "seed": 1, "output": "Answer: D"}
+{"key": "ec7b591bb1ad9794", "model": "llama3.2:1b", "problem": "mcq_14", "seed": 2, "output": "Answer: D"}
+{"key": "3ea0f0d0c1e85692", "model": "llama3.2:1b", "problem": "mcq_15", "seed": 0, "output": "C) France"}
+{"key": "3626ad04d0321ac1", "model": "llama3.2:1b", "problem": "mcq_15", "seed": 1, "output": "Answer: C"}
+{"key": "a014aae3f5c8e906", "model": "llama3.2:1b", "problem": "mcq_15", "seed": 2, "output": "C) France"}
+{"key": "e457588c8ac42562", "model": "llama3.2:1b", "problem": "mcq_16", "seed": 0, "output": "Answer: B"}
+{"key": "92d804cd2afe38c2", "model": "llama3.2:1b", "problem": "mcq_16", "seed": 1, "output": "Answer: B"}
+{"key": "2ad61977ec0792f2", "model": "llama3.2:1b", "problem": "mcq_16", "seed": 2, "output": "Answer: B"}
+{"key": "e0d1666ab077da6a", "model": "llama3.2:1b", "problem": "mcq_17", "seed": 0, "output": "Answer: B"}
+{"key": "a09ec1242776e590", "model": "llama3.2:1b", "problem": "mcq_17", "seed": 1, "output": "Answer: B"}
+{"key": "d0bb42924c834310", "model": "llama3.2:1b", "problem": "mcq_17", "seed": 2, "output": "Answer: B"}
+{"key": "aa4c0d2e5a762c6e", "model": "llama3.2:3b", "problem": "mcq_0", "seed": 0, "output": "The correct answer is B) Mars.\n\nAnswer: B"}
+{"key": "429f7516147045e8", "model": "llama3.2:3b", "problem": "mcq_0", "seed": 1, "output": "The correct answer is B) Mars.\n\nAnswer: B"}
+{"key": "90e4554e3db913b5", "model": "llama3.2:3b", "problem": "mcq_0", "seed": 2, "output": "The correct answer is B) Mars.\n\nAnswer: B"}
+{"key": "42f32d25484ee683", "model": "llama3.2:3b", "problem": "mcq_1", "seed": 0, "output": "The correct answer is B, as blue whales are known to be the largest mammals on Earth.\n\nAnswer: B"}
+{"key": "b5d59293c6b6223a", "model": "llama3.2:3b", "problem": "mcq_1", "seed": 1, "output": "The blue whale is indeed known to be the largest mammal, with some individuals reaching lengths of up to 33 meters (108 feet).\n\nAnswer: B"}
+{"key": "c3dceb3a0b648842", "model": "llama3.2:3b", "problem": "mcq_1", "seed": 2, "output": "The correct answer is B, as blue whales are known to be the largest mammals on Earth.\n\nAnswer: B"}
+{"key": "5860b47cbebb11d2", "model": "llama3.2:3b", "problem": "mcq_2", "seed": 0, "output": "The correct answer is C.\n\nAnswer: C"}
+{"key": "939a10630c2bf20c", "model": "llama3.2:3b", "problem": "mcq_2", "seed": 1, "output": "The correct answer is C) Oxygen.\n\nAnswer: C"}
+{"key": "cc774e04b2e50e84", "model": "llama3.2:3b", "problem": "mcq_2", "seed": 2, "output": "The correct answer is C) Oxygen.\n\nAnswer: C"}
+{"key": "99b910308aaa52e6", "model": "llama3.2:3b", "problem": "mcq_3", "seed": 0, "output": "The correct number of sides for a hexagon is 6.\n\nAnswer: B"}
+{"key": "9c3611a633055d21", "model": "llama3.2:3b", "problem": "mcq_3", "seed": 1, "output": "The correct answer is B) 6.\n\nAnswer: B"}
+{"key": "7aff9b7c267b101a", "model": "llama3.2:3b", "problem": "mcq_3", "seed": 2, "output": "The correct number of sides for a hexagon is 6.\n\nAnswer: B"}
+{"key": "4097df2b30383f1d", "model": "llama3.2:3b", "problem": "mcq_4", "seed": 0, "output": "The correct answer is C) Da Vinci.\n\nAnswer: C"}
+{"key": "676af31c57462e80", "model": "llama3.2:3b", "problem": "mcq_4", "seed": 1, "output": "The correct answer is C) Da Vinci.\n\nAnswer: C"}
+{"key": "75e4115f3fd277be", "model": "llama3.2:3b", "problem": "mcq_4", "seed": 2, "output": "The correct answer is C, as Leonardo da Vinci is widely credited with painting the famous portrait.\n\nAnswer: C"}
+{"key": "078111b109b77432", "model": "llama3.2:3b", "problem": "mcq_5", "seed": 0, "output": "The correct answer is D) Tokyo.\n\nAnswer: D"}
+{"key": "92b0bee44c263802", "model": "llama3.2:3b", "problem": "mcq_5", "seed": 1, "output": "The correct answer is D) Tokyo.\n\nAnswer: D"}
+{"key": "6759d11e173adef0", "model": "llama3.2:3b", "problem": "mcq_5", "seed": 2, "output": "The correct answer is D) Tokyo.\n\nAnswer: D"}
+{"key": "d4a0b2f92ba16cd6", "model": "llama3.2:3b", "problem": "mcq_6", "seed": 0, "output": "The correct answer is B) Nitrogen.\n\nAnswer: B"}
+{"key": "6800dbd898a2a822", "model": "llama3.2:3b", "problem": "mcq_6", "seed": 1, "output": "The correct answer is B, as nitrogen makes up approximately 78% of Earth's atmosphere.\n\nAnswer: B"}
+{"key": "5b1568d79aa0068c", "model": "llama3.2:3b", "problem": "mcq_6", "seed": 2, "output": "The correct answer is B) Nitrogen.\n\nAnswer: B"}
+{"key": "3789ddae7cadf8a0", "model": "llama3.2:3b", "problem": "mcq_7", "seed": 0, "output": "The correct calculation is 9 \u00d7 6 = 54.\n\nAnswer: A"}
+{"key": "98f6ec9aaf3b3fca", "model": "llama3.2:3b", "problem": "mcq_7", "seed": 1, "output": "To find the product, we multiply 9 and 6: \n9 \u00d7 6 = 54.\n\nAnswer: A"}
+{"key": "a65684cdf6d8e81c", "model": "llama3.2:3b", "problem": "mcq_7", "seed": 2, "output": "The correct calculation is 9 \u00d7 6 = 54.\n\nAnswer: A"}
+{"key": "34f7816a40cef74f", "model": "llama3.2:3b", "problem": "mcq_8", "seed": 0, "output": "The correct answer is D) Pacific.\n\nAnswer: D"}
+{"key": "7ad9813dba0994ff", "model": "llama3.2:3b", "problem": "mcq_8", "seed": 1, "output": "The Pacific Ocean is the largest of the five oceans, covering approximately 155.6 million square kilometers.\n\nAnswer: D"}
+{"key": "fadbac73f9774f0c", "model": "llama3.2:3b", "problem": "mcq_8", "seed": 2, "output": "The correct answer is D) Pacific.\n\nAnswer: D"}
+{"key": "cbcd0f49aad9cfc3", "model": "llama3.2:3b", "problem": "mcq_9", "seed": 0, "output": "The correct answer is A) 0.\n\nAnswer: A"}
+{"key": "16659bd5a3d432d4", "model": "llama3.2:3b", "problem": "mcq_9", "seed": 1, "output": "The correct answer is A) 0.\n\nAnswer: A"}
+{"key": "8067fe306fb7186a", "model": "llama3.2:3b", "problem": "mcq_9", "seed": 2, "output": "The correct answer is A) 0.\n\nAnswer: A"}
+{"key": "6c73cd7bc88b60bf", "model": "llama3.2:3b", "problem": "mcq_10", "seed": 0, "output": "The correct answer is B) Shakespeare.\n\nAnswer: B"}
+{"key": "a03df2dc25f4a0a3", "model": "llama3.2:3b", "problem": "mcq_10", "seed": 1, "output": "The correct answer is B) Shakespeare.\n\nAnswer: B"}
+{"key": "a7eef90ccf39d7e2", "model": "llama3.2:3b", "problem": "mcq_10", "seed": 2, "output": "The correct answer is B) Shakespeare.\n\nAnswer: B"}
+{"key": "7e052dff032c5979", "model": "llama3.2:3b", "problem": "mcq_11", "seed": 0, "output": "The correct answer is C, as it is the only option that cannot be divided evenly by any other number except for 1 and itself.\n\nAnswer: C"}
+{"key": "b82d5b81bd725153", "model": "llama3.2:3b", "problem": "mcq_11", "seed": 1, "output": "The correct answer is C, as 17 cannot be divided evenly by any other number except for 1 and itself.\n\nAnswer: C"}
+{"key": "1d5ffd636b5eac94", "model": "llama3.2:3b", "problem": "mcq_11", "seed": 2, "output": "The correct answer is C, as it is the only option that cannot be divided evenly by other numbers besides 1 and itself.\n\nAnswer: C"}
+{"key": "5bf550da5adb0626", "model": "llama3.2:3b", "problem": "mcq_12", "seed": 0, "output": "The correct answer is C) Mitochondrion.\n\nAnswer: C"}
+{"key": "95f87a71d6e71f45", "model": "llama3.2:3b", "problem": "mcq_12", "seed": 1, "output": "The correct answer is C, as mitochondria are known as the \"powerhouses\" of the cell due to their role in generating energy through cellular respiration.\n\nAnswer: C"}
+{"key": "6e19f7fe7fce7af8", "model": "llama3.2:3b", "problem": "mcq_12", "seed": 2, "output": "The correct answer is C, as mitochondria are often referred to as the \"powerhouse\" of the cell due to their role in generating energy through cellular respiration.\n\nAnswer: C"}
+{"key": "1031de1f1774685b", "model": "llama3.2:3b", "problem": "mcq_13", "seed": 0, "output": "The most widely accepted number of continents is 7, which includes Africa, Antarctica, Asia, Australia, Europe, North America, and South America.\n\nAnswer: C"}
+{"key": "4f128611bac9fbd6", "model": "llama3.2:3b", "problem": "mcq_13", "seed": 1, "output": "The correct number of continents is often debated, but the most widely accepted classification is that there are 7 continents: Africa, Antarctica, Asia, Australia, Europe, North America, and South America.\n\nAnswer: C"}
+{"key": "faf312e33c9863ed", "model": "llama3.2:3b", "problem": "mcq_13", "seed": 2, "output": "The best single answer is B) 6.\n\nAnswer: B"}
+{"key": "2e76deebb5fc6bf3", "model": "llama3.2:3b", "problem": "mcq_14", "seed": 0, "output": "The correct answer is A) 300,000.\n\nAnswer: A"}
+{"key": "73c7b1fcec5c2021", "model": "llama3.2:3b", "problem": "mcq_14", "seed": 1, "output": "The speed of light is approximately 299,792 kilometers per second.\n\nAnswer: A"}
+{"key": "337d44c313c3125b", "model": "llama3.2:3b", "problem": "mcq_14", "seed": 2, "output": "The correct answer is A) 300,000.\n\nAnswer: A"}
+{"key": "7b9d66c1d543a584", "model": "llama3.2:3b", "problem": "mcq_15", "seed": 0, "output": "The correct answer is C) France.\n\nAnswer: C"}
+{"key": "13bc667a245c612e", "model": "llama3.2:3b", "problem": "mcq_15", "seed": 1, "output": "The correct answer is C) France.\n\nAnswer: C"}
+{"key": "787bc06c07198be2", "model": "llama3.2:3b", "problem": "mcq_15", "seed": 2, "output": "The correct answer is C) France.\n\nAnswer: C"}
+{"key": "f30e3a8315538742", "model": "llama3.2:3b", "problem": "mcq_16", "seed": 0, "output": "The correct answer is B, as H2O is commonly referred to as water.\n\nAnswer: B"}
+{"key": "586d52a0d0821aa1", "model": "llama3.2:3b", "problem": "mcq_16", "seed": 1, "output": "The correct answer is B, as H2O is commonly referred to as water.\n\nAnswer: B"}
+{"key": "f33dfe95414c8884", "model": "llama3.2:3b", "problem": "mcq_16", "seed": 2, "output": "The correct answer is B, as it is widely recognized and used as the common name for water.\n\nAnswer: B"}
+{"key": "c485d88372b2867a", "model": "llama3.2:3b", "problem": "mcq_17", "seed": 0, "output": "The correct answer is B) Mercury.\n\nAnswer: B"}
+{"key": "da50b8636a82a128", "model": "llama3.2:3b", "problem": "mcq_17", "seed": 1, "output": "The correct answer is B) Mercury.\n\nAnswer: B"}
+{"key": "86fa8cdffaa4d4f7", "model": "llama3.2:3b", "problem": "mcq_17", "seed": 2, "output": "The correct answer is B) Mercury.\n\nAnswer: B"}
+{"key": "aee3815df121cda5", "model": "qwen2.5:3b", "problem": "mcq_0", "seed": 0, "output": "B) Mars"}
+{"key": "9fc775ff298ccdea", "model": "qwen2.5:3b", "problem": "mcq_0", "seed": 1, "output": "B) Mars"}
+{"key": "978085b71151b781", "model": "qwen2.5:3b", "problem": "mcq_0", "seed": 2, "output": "B) Mars"}
+{"key": "98b61e399ca03bb0", "model": "qwen2.5:3b", "problem": "mcq_1", "seed": 0, "output": "B) Blue whale\nAnswer: B"}
+{"key": "48f55d1e4335feac", "model": "qwen2.5:3b", "problem": "mcq_1", "seed": 1, "output": "B) Blue whale"}
+{"key": "2114603bb39a58a6", "model": "qwen2.5:3b", "problem": "mcq_1", "seed": 2, "output": "B) Blue whale\nAnswer: B"}
+{"key": "b54fe990717be442", "model": "qwen2.5:3b", "problem": "mcq_2", "seed": 0, "output": "C) Oxygen"}
+{"key": "4b17c86af58c4784", "model": "qwen2.5:3b", "problem": "mcq_2", "seed": 1, "output": "C) Oxygen\nAnswer: C"}
+{"key": "de1e6ade804dd5b1", "model": "qwen2.5:3b", "problem": "mcq_2", "seed": 2, "output": "C) Oxygen"}
+{"key": "290bf2be6081d929", "model": "qwen2.5:3b", "problem": "mcq_3", "seed": 0, "output": "B) 6"}
+{"key": "117fb68aca4f37b4", "model": "qwen2.5:3b", "problem": "mcq_3", "seed": 1, "output": "B) 6"}
+{"key": "a872117e7987db03", "model": "qwen2.5:3b", "problem": "mcq_3", "seed": 2, "output": "B) 6"}
+{"key": "296c9731b9949bd8", "model": "qwen2.5:3b", "problem": "mcq_4", "seed": 0, "output": "C) Da Vinci\nAnswer: C"}
+{"key": "728a11ac22d676e0", "model": "qwen2.5:3b", "problem": "mcq_4", "seed": 1, "output": "C) Da Vinci"}
+{"key": "bda4e8691e644776", "model": "qwen2.5:3b", "problem": "mcq_4", "seed": 2, "output": "C) Da Vinci\nAnswer: C"}
+{"key": "97d79c84b756ed01", "model": "qwen2.5:3b", "problem": "mcq_5", "seed": 0, "output": "D) Tokyo"}
+{"key": "b8ea358396746100", "model": "qwen2.5:3b", "problem": "mcq_5", "seed": 1, "output": "D) Tokyo\nAnswer: D"}
+{"key": "0b803f210bad41cd", "model": "qwen2.5:3b", "problem": "mcq_5", "seed": 2, "output": "D) Tokyo"}
+{"key": "2453d76adac62912", "model": "qwen2.5:3b", "problem": "mcq_6", "seed": 0, "output": "B) Nitrogen"}
+{"key": "ff6054974df1238a", "model": "qwen2.5:3b", "problem": "mcq_6", "seed": 1, "output": "B) Nitrogen"}
+{"key": "c3ce4e9c0271ea0b", "model": "qwen2.5:3b", "problem": "mcq_6", "seed": 2, "output": "B) Nitrogen"}
+{"key": "072d9b4ce061ae9d", "model": "qwen2.5:3b", "problem": "mcq_7", "seed": 0, "output": "A) 54"}
+{"key": "70ec5230ccc1f8f0", "model": "qwen2.5:3b", "problem": "mcq_7", "seed": 1, "output": "A) 54"}
+{"key": "dc4004b3f43896dc", "model": "qwen2.5:3b", "problem": "mcq_7", "seed": 2, "output": "A) 54"}
+{"key": "a2812f2562f378cf", "model": "qwen2.5:3b", "problem": "mcq_8", "seed": 0, "output": "D) Pacific"}
+{"key": "d219e4a207f439b4", "model": "qwen2.5:3b", "problem": "mcq_8", "seed": 1, "output": "D) Pacific"}
+{"key": "4c8407b11e0a3c86", "model": "qwen2.5:3b", "problem": "mcq_8", "seed": 2, "output": "D) Pacific"}
+{"key": "e550480fefbadaea", "model": "qwen2.5:3b", "problem": "mcq_9", "seed": 0, "output": "A) 0"}
+{"key": "4ef44bb46235a5ac", "model": "qwen2.5:3b", "problem": "mcq_9", "seed": 1, "output": "A Answer: A"}
+{"key": "8768cca81d50b5c5", "model": "qwen2.5:3b", "problem": "mcq_9", "seed": 2, "output": "A) 0"}
+{"key": "bc00895ac7f2d71e", "model": "qwen2.5:3b", "problem": "mcq_10", "seed": 0, "output": "B) Shakespeare\nAnswer: B"}
+{"key": "84dd4adbbe086d94", "model": "qwen2.5:3b", "problem": "mcq_10", "seed": 1, "output": "B) Shakespeare\nAnswer: B"}
+{"key": "c5ad259d8745d77a", "model": "qwen2.5:3b", "problem": "mcq_10", "seed": 2, "output": "B) Shakespeare\nAnswer: B"}
+{"key": "fb152362352a8a94", "model": "qwen2.5:3b", "problem": "mcq_11", "seed": 0, "output": "C) 17"}
+{"key": "c45eeb524f98389d", "model": "qwen2.5:3b", "problem": "mcq_11", "seed": 1, "output": "C) 17"}
+{"key": "c491e3431025d7b0", "model": "qwen2.5:3b", "problem": "mcq_11", "seed": 2, "output": "C) 17"}
+{"key": "91a0eadef50635ac", "model": "qwen2.5:3b", "problem": "mcq_12", "seed": 0, "output": "C) Mitochondrion"}
+{"key": "ea9a7ef13811c252", "model": "qwen2.5:3b", "problem": "mcq_12", "seed": 1, "output": "C) Mitochondrion"}
+{"key": "0f68cbfdf2408973", "model": "qwen2.5:3b", "problem": "mcq_12", "seed": 2, "output": "C) Mitochondrion"}
+{"key": "a2822dbe2a9f4ffe", "model": "qwen2.5:3b", "problem": "mcq_13", "seed": 0, "output": "C) 7"}
+{"key": "7440c73836e4f0ed", "model": "qwen2.5:3b", "problem": "mcq_13", "seed": 1, "output": "C) 7\nAnswer: C"}
+{"key": "e86a7db8a03d22c5", "model": "qwen2.5:3b", "problem": "mcq_13", "seed": 2, "output": "C) 7"}
+{"key": "96dce7290da0143c", "model": "qwen2.5:3b", "problem": "mcq_14", "seed": 0, "output": "A Answer: A"}
+{"key": "42c19116e64bb2a1", "model": "qwen2.5:3b", "problem": "mcq_14", "seed": 1, "output": "A) 300,000"}
+{"key": "b6a1fca619216752", "model": "qwen2.5:3b", "problem": "mcq_14", "seed": 2, "output": "A Answer: A"}
+{"key": "faf8ce0c1890831a", "model": "qwen2.5:3b", "problem": "mcq_15", "seed": 0, "output": "C) France"}
+{"key": "06a9117da6332f7a", "model": "qwen2.5:3b", "problem": "mcq_15", "seed": 1, "output": "C) France\nAnswer: C"}
+{"key": "23b128380ad86da2", "model": "qwen2.5:3b", "problem": "mcq_15", "seed": 2, "output": "C) France"}
+{"key": "783d6715120965ae", "model": "qwen2.5:3b", "problem": "mcq_16", "seed": 0, "output": "B) Water\nAnswer: B"}
+{"key": "b49aa9ab0d2d2474", "model": "qwen2.5:3b", "problem": "mcq_16", "seed": 1, "output": "B) Water\nAnswer: B"}
+{"key": "20ba75f0d95a2fce", "model": "qwen2.5:3b", "problem": "mcq_16", "seed": 2, "output": "B) Water\nAnswer: B"}
+{"key": "fc6bdf852759d869", "model": "qwen2.5:3b", "problem": "mcq_17", "seed": 0, "output": "B) Mercury\nAnswer: B"}
+{"key": "8ca8aa00292b6fa7", "model": "qwen2.5:3b", "problem": "mcq_17", "seed": 1, "output": "B) Mercury\nAnswer: B"}
+{"key": "29e795997331b257", "model": "qwen2.5:3b", "problem": "mcq_17", "seed": 2, "output": "B) Mercury\nAnswer: B"}
+{"key": "954ae8875055d97a", "model": "gemma2:2b", "problem": "mcq_0", "seed": 0, "output": "Answer: B"}
+{"key": "83a51aa7a090e408", "model": "gemma2:2b", "problem": "mcq_0", "seed": 1, "output": "Answer: B"}
+{"key": "25a57204715c7771", "model": "gemma2:2b", "problem": "mcq_0", "seed": 2, "output": "Answer: B"}
+{"key": "36ff3910dea8ffa9", "model": "gemma2:2b", "problem": "mcq_1", "seed": 0, "output": "Answer: B"}
+{"key": "b3b7729bf94c0390", "model": "gemma2:2b", "problem": "mcq_1", "seed": 1, "output": "Answer: B"}
+{"key": "1656bee254da6814", "model": "gemma2:2b", "problem": "mcq_1", "seed": 2, "output": "Answer: B"}
+{"key": "41aee6bee9c6c563", "model": "gemma2:2b", "problem": "mcq_2", "seed": 0, "output": "C) Oxygen \nAnswer: C"}
+{"key": "bbcbf5bcdf34a9d8", "model": "gemma2:2b", "problem": "mcq_2", "seed": 1, "output": "Answer: C"}
+{"key": "2c16447fb3d84e48", "model": "gemma2:2b", "problem": "mcq_2", "seed": 2, "output": "C) Oxygen \nAnswer: C"}
+{"key": "b1a96c71e94b8702", "model": "gemma2:2b", "problem": "mcq_3", "seed": 0, "output": "Answer: B"}
+{"key": "f24e6ade6200c948", "model": "gemma2:2b", "problem": "mcq_3", "seed": 1, "output": "B) 6 \n\nAnswer: B"}
+{"key": "b5e9291dad18ca2d", "model": "gemma2:2b", "problem": "mcq_3", "seed": 2, "output": "Answer: B"}
+{"key": "63f6fe11f29fcdde", "model": "gemma2:2b", "problem": "mcq_4", "seed": 0, "output": "Answer: C"}
+{"key": "b00573a311fe2c69", "model": "gemma2:2b", "problem": "mcq_4", "seed": 1, "output": "C) Da Vinci \nAnswer: C"}
+{"key": "aef08d87ae3e58bf", "model": "gemma2:2b", "problem": "mcq_4", "seed": 2, "output": "Answer: C"}
+{"key": "4dbd414528e1edb8", "model": "gemma2:2b", "problem": "mcq_5", "seed": 0, "output": "Answer: D"}
+{"key": "cd8ef0841dd57c12", "model": "gemma2:2b", "problem": "mcq_5", "seed": 1, "output": "D) Tokyo \nAnswer: D"}
+{"key": "ae1a43837f6632c1", "model": "gemma2:2b", "problem": "mcq_5", "seed": 2, "output": "Answer: D"}
+{"key": "b5a280e7147322d3", "model": "gemma2:2b", "problem": "mcq_6", "seed": 0, "output": "Answer: B"}
+{"key": "8bf70f6b4e43954e", "model": "gemma2:2b", "problem": "mcq_6", "seed": 1, "output": "Answer: B"}
+{"key": "7252c6f9428c5f44", "model": "gemma2:2b", "problem": "mcq_6", "seed": 2, "output": "Answer: B"}
+{"key": "2e0bb9329be1d1db", "model": "gemma2:2b", "problem": "mcq_7", "seed": 0, "output": "Answer: A"}
+{"key": "d4707e28a95d73ca", "model": "gemma2:2b", "problem": "mcq_7", "seed": 1, "output": "Answer: A"}
+{"key": "6c7e5c03a11eb5da", "model": "gemma2:2b", "problem": "mcq_7", "seed": 2, "output": "Answer: A"}
+{"key": "f96e5238b5dcab16", "model": "gemma2:2b", "problem": "mcq_8", "seed": 0, "output": "Answer: D"}
+{"key": "88b96424b356bc4e", "model": "gemma2:2b", "problem": "mcq_8", "seed": 1, "output": "Answer: D"}
+{"key": "7a4b7753a1c54f7d", "model": "gemma2:2b", "problem": "mcq_8", "seed": 2, "output": "Answer: D"}
+{"key": "6f825455d002f1e9", "model": "gemma2:2b", "problem": "mcq_9", "seed": 0, "output": "Answer: A"}
+{"key": "854451c10ecfac03", "model": "gemma2:2b", "problem": "mcq_9", "seed": 1, "output": "Answer: A"}
+{"key": "2c21b45e76398f58", "model": "gemma2:2b", "problem": "mcq_9", "seed": 2, "output": "Answer: A"}
+{"key": "57151c462e64a892", "model": "gemma2:2b", "problem": "mcq_10", "seed": 0, "output": "Answer: B"}
+{"key": "baa7f132b6f5410a", "model": "gemma2:2b", "problem": "mcq_10", "seed": 1, "output": "Answer: B"}
+{"key": "167f1304570e91f0", "model": "gemma2:2b", "problem": "mcq_10", "seed": 2, "output": "Answer: B"}
+{"key": "451d9d5ed5d57a0d", "model": "gemma2:2b", "problem": "mcq_11", "seed": 0, "output": "C) 17 \nAnswer: C"}
+{"key": "df393f6fb3b27abe", "model": "gemma2:2b", "problem": "mcq_11", "seed": 1, "output": "Answer: C"}
+{"key": "ebb9ad01da147577", "model": "gemma2:2b", "problem": "mcq_11", "seed": 2, "output": "C) 17 \nAnswer: C"}
+{"key": "20fdd5fac2a65253", "model": "gemma2:2b", "problem": "mcq_12", "seed": 0, "output": "C) Mitochondrion \nAnswer: C"}
+{"key": "dc194eb602c73c17", "model": "gemma2:2b", "problem": "mcq_12", "seed": 1, "output": "Answer: C"}
+{"key": "ed407e12d475178e", "model": "gemma2:2b", "problem": "mcq_12", "seed": 2, "output": "C) Mitochondrion \nAnswer: C"}
+{"key": "da10007d43eef368", "model": "gemma2:2b", "problem": "mcq_13", "seed": 0, "output": "C) 7 \nAnswer: C"}
+{"key": "0e0fee546faacce0", "model": "gemma2:2b", "problem": "mcq_13", "seed": 1, "output": "C) 7 \nAnswer: C"}
+{"key": "95b6e7c783fc278a", "model": "gemma2:2b", "problem": "mcq_13", "seed": 2, "output": "C) 7 \nAnswer: C"}
+{"key": "de339ab167d48500", "model": "gemma2:2b", "problem": "mcq_14", "seed": 0, "output": "Answer: D"}
+{"key": "3dbb7b7174e53d0d", "model": "gemma2:2b", "problem": "mcq_14", "seed": 1, "output": "Answer: D"}
+{"key": "df672e2de302a6a1", "model": "gemma2:2b", "problem": "mcq_14", "seed": 2, "output": "Answer: D"}
+{"key": "1118ee8a5c391818", "model": "gemma2:2b", "problem": "mcq_15", "seed": 0, "output": "C) France \nAnswer: C"}
+{"key": "7e87524b15b16228", "model": "gemma2:2b", "problem": "mcq_15", "seed": 1, "output": "C) France \nAnswer: C"}
+{"key": "85d3e3063098e0b0", "model": "gemma2:2b", "problem": "mcq_15", "seed": 2, "output": "C) France \nAnswer: C"}
+{"key": "d1d629ca7351e8fb", "model": "gemma2:2b", "problem": "mcq_16", "seed": 0, "output": "Answer: B"}
+{"key": "de1acf271ad0351c", "model": "gemma2:2b", "problem": "mcq_16", "seed": 1, "output": "Answer: B"}
+{"key": "f59892454476706f", "model": "gemma2:2b", "problem": "mcq_16", "seed": 2, "output": "Answer: B"}
+{"key": "29f739023167177d", "model": "gemma2:2b", "problem": "mcq_17", "seed": 0, "output": "Answer: B"}
+{"key": "65199d43d48fa683", "model": "gemma2:2b", "problem": "mcq_17", "seed": 1, "output": "Answer: B"}
+{"key": "4783de24471de13f", "model": "gemma2:2b", "problem": "mcq_17", "seed": 2, "output": "Answer: B"}

@@ -1,0 +1,33 @@
+{
+  "dfr_strict": 0.0,
+  "dfr_raw": 0.0,
+  "dfr_raw_ci": [
+    0.0,
+    0.23076923076923078
+  ],
+  "n_pairs": 28,
+  "n_pairs_confident": 5,
+  "n_flips_confident": 0,
+  "n_ties_excluded": 23,
+  "flips": [],
+  "rank_passk": [
+    "llama3.2:3b",
+    "qwen2.5-coder:1.5b",
+    "qwen2.5-coder:3b",
+    "qwen2.5-coder:7b",
+    "qwen2.5:3b",
+    "gemma2:2b",
+    "qwen2.5-coder:0.5b",
+    "llama3.2:1b"
+  ],
+  "rank_pass1": [
+    "qwen2.5-coder:7b",
+    "qwen2.5:3b",
+    "qwen2.5-coder:3b",
+    "llama3.2:3b",
+    "gemma2:2b",
+    "qwen2.5-coder:1.5b",
+    "qwen2.5-coder:0.5b",
+    "llama3.2:1b"
+  ]
+}

@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+
+# Python environments / caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Fine-tuned LoRA weights for the contamination control. Regenerable from
+# data/lora/ + src/lora_config.yaml; the exact training command and full config
+# live in docs/REPRODUCIBILITY.md and adapters/adapter_config.json (which IS
+# committed). The ~35 MB final adapter plus ~30 step checkpoints (~1 GB) are not
+# a git artifact.
+*.safetensors
+
+# Generated Python build/dist artifacts
+build/
+dist/
+*.egg-info/

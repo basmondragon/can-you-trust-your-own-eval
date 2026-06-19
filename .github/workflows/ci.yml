@@ -1,0 +1,38 @@
+name: ci
+
+# Offline checks only: the metric math and the model-free harness gate. Model
+# generation needs Ollama / Apple-MLX and cannot run on a hosted CI runner.
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.9", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt pytest
+      - name: Metric unit tests
+        run: pytest -q
+      - name: Model-free harness validation
+        run: python src/validate_harness.py
+      - name: Reports reproduce from committed runs
+        run: |
+          python src/analyze_code.py --runs results/code_runs.json --out /tmp/code_report.json
+          python - <<'PY'
+          import json
+          a = json.load(open("/tmp/code_report.json"))
+          b = json.load(open("results/code_report.json"))
+          assert a == b, "code_report.json did not reproduce from committed runs"
+          print("code_report.json reproduces exactly")
+          PY

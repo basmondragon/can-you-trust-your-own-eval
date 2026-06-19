@@ -1,0 +1,5 @@
+# Higher-capacity LoRA so the contaminated control fully memorizes the leaked set.
+lora_parameters:
+  rank: 16
+  scale: 10.0
+  dropout: 0.0

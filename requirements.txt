@@ -1,0 +1,16 @@
+# Core dependency: reproduces every report and the LaTeX tables from the
+# committed results/*_runs.json. Pure numpy + the Python standard library.
+# Known-good: numpy 2.4.6 (the version used to produce the released results);
+# the seeded bootstrap CIs reproduce byte-identically across numpy versions.
+numpy>=1.21,<3
+
+# Optional — only needed to reproduce the LoRA-contamination positive control
+# (src/run_contamination.py), which requires Apple Silicon / MLX. Install with:
+#   pip install "mlx-lm>=0.21"
+# (known-good: mlx-lm 0.31.3)
+
+# Model generation (run_code / run_regex / run_judge) talks to a local Ollama
+# server over HTTP via the standard library — no Python client package required.
+
+# Dev/test:
+#   pip install pytest

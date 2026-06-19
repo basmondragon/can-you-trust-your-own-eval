@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the paper below."
+title: "Can You Trust Your Own Eval? (code and released results)"
+abstract: >-
+  Validated eval-integrity instruments (HES, EA, DFR, PG) and a controlled
+  sealed-vs-leaky demonstration over an open-weight model ladder, covering code
+  unit-test grading, LLM-as-judge, and regex/exact-match families plus a
+  LoRA-contamination positive control.
+type: software
+authors:
+  - family-names: Mondragon
+    given-names: Sebastian
+    affiliation: Particula Tech
+    email: sebastian@particula.tech
+license: MIT
+version: "v1"
+doi: 10.5281/zenodo.20736881
+url: "https://doi.org/10.5281/zenodo.20736881"
+repository-code: "https://github.com/basmondragon/can-you-trust-your-own-eval"
+date-released: "2026-06-19"
+keywords:
+  - LLM evaluation
+  - benchmark contamination
+  - reward hacking
+  - eval integrity
+  - reproducibility
+preferred-citation:
+  type: article
+  title: >-
+    Can You Trust Your Own Eval? A Framework and Controlled Validation for
+    Measuring Exploitability and Contamination in LLM Evaluation Harnesses
+  authors:
+    - family-names: Mondragon
+      given-names: Sebastian
+      affiliation: Particula Tech
+  year: 2026
+  doi: 10.5281/zenodo.20736881
