@@ -1,0 +1,1562 @@
+[
+  {
+    "kind": "shelves",
+    "nums": [
+      9,
+      7,
+      15,
+      5
+    ],
+    "answer": 83,
+    "split": "T",
+    "original": "Elena's shop has 9 shelves holding 7 coins each. Priya removes 15 coins, then adds 5 more shelves that each hold 7 coins. How many coins are in the shop now?",
+    "rewrite": "In Hana's store there are 9 racks of 7 tickets apiece. After 15 tickets are taken away and 5 further racks of 7 tickets are brought in, what is the total number of tickets?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      17,
+      11,
+      28,
+      3
+    ],
+    "answer": 192,
+    "split": "T",
+    "original": "Noah's shop has 17 shelves holding 11 marbles each. Ravi removes 28 marbles, then adds 3 more shelves that each hold 11 marbles. How many marbles are in the shop now?",
+    "rewrite": "In Yusuf's store there are 17 racks of 11 stones apiece. After 28 stones are taken away and 3 further racks of 11 stones are brought in, what is the total number of stones?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      18,
+      16,
+      18,
+      2
+    ],
+    "answer": 302,
+    "split": "T",
+    "original": "Maya's shop has 18 shelves holding 16 marbles each. Kai removes 18 marbles, then adds 2 more shelves that each hold 16 marbles. How many marbles are in the shop now?",
+    "rewrite": "In Ruth's store there are 18 racks of 16 beads apiece. After 18 beads are taken away and 2 further racks of 16 beads are brought in, what is the total number of beads?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      12,
+      9,
+      16,
+      5
+    ],
+    "answer": 137,
+    "split": "T",
+    "original": "Sam's shop has 12 shelves holding 9 coins each. Ravi removes 16 coins, then adds 5 more shelves that each hold 9 coins. How many coins are in the shop now?",
+    "rewrite": "In Aisha's store there are 12 racks of 9 stones apiece. After 16 stones are taken away and 5 further racks of 9 stones are brought in, what is the total number of stones?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      13,
+      15,
+      15,
+      5
+    ],
+    "answer": 255,
+    "split": "T",
+    "original": "Kai's shop has 13 shelves holding 15 marbles each. Maya removes 15 marbles, then adds 5 more shelves that each hold 15 marbles. How many marbles are in the shop now?",
+    "rewrite": "In Ruth's store there are 13 racks of 15 tickets apiece. After 15 tickets are taken away and 5 further racks of 15 tickets are brought in, what is the total number of tickets?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      6,
+      7,
+      3,
+      9
+    ],
+    "answer": 69,
+    "split": "T",
+    "original": "Omar loads 6 crates with 7 marbles each and 3 boxes with 9 marbles each. How many marbles did Omar load in total?",
+    "rewrite": "Aisha fills 3 bins that hold 9 tokens each, plus 6 pallets holding 7 tokens each. What is the combined number of tokens?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      54,
+      18,
+      2,
+      18
+    ],
+    "answer": 90,
+    "split": "T",
+    "original": "Theo had 54 buttons and gave away 18. The remaining amount was then multiplied by 2, and finally 18 more buttons were added. What is the result?",
+    "rewrite": "Starting from 54 clips, Grace removes 18, scales what is left by a factor of 2, and then adds 18 clips. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      29,
+      16,
+      4,
+      29
+    ],
+    "answer": 81,
+    "split": "T",
+    "original": "Omar had 29 apples and gave away 16. The remaining amount was then multiplied by 4, and finally 29 more apples were added. What is the result?",
+    "rewrite": "Starting from 29 erasers, Owen removes 16, scales what is left by a factor of 4, and then adds 29 erasers. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      35,
+      6,
+      3,
+      20
+    ],
+    "answer": 107,
+    "split": "T",
+    "original": "Ravi had 35 coins and gave away 6. The remaining amount was then multiplied by 3, and finally 20 more coins were added. What is the result?",
+    "rewrite": "Starting from 35 clips, Diego removes 6, scales what is left by a factor of 3, and then adds 20 clips. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      51,
+      5,
+      5,
+      13
+    ],
+    "answer": 243,
+    "split": "T",
+    "original": "Kai had 51 buttons and gave away 5. The remaining amount was then multiplied by 5, and finally 13 more buttons were added. What is the result?",
+    "rewrite": "Starting from 51 beads, Grace removes 5, scales what is left by a factor of 5, and then adds 13 beads. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      8,
+      15,
+      9,
+      7
+    ],
+    "answer": 183,
+    "split": "T",
+    "original": "Noah loads 8 crates with 15 pencils each and 9 boxes with 7 pencils each. How many pencils did Noah load in total?",
+    "rewrite": "Grace fills 9 bins that hold 7 tickets each, plus 8 pallets holding 15 tickets each. What is the combined number of tickets?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      28,
+      10,
+      2,
+      25
+    ],
+    "answer": 61,
+    "split": "T",
+    "original": "Mira had 28 marbles and gave away 10. The remaining amount was then multiplied by 2, and finally 25 more marbles were added. What is the result?",
+    "rewrite": "Starting from 28 clips, Cole removes 10, scales what is left by a factor of 2, and then adds 25 clips. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      12,
+      8,
+      8,
+      6
+    ],
+    "answer": 144,
+    "split": "T",
+    "original": "Ravi loads 12 crates with 8 stickers each and 8 boxes with 6 stickers each. How many stickers did Ravi load in total?",
+    "rewrite": "Yusuf fills 8 bins that hold 6 erasers each, plus 12 pallets holding 8 erasers each. What is the combined number of erasers?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      13,
+      9,
+      31,
+      3
+    ],
+    "answer": 113,
+    "split": "T",
+    "original": "Leo's shop has 13 shelves holding 9 cards each. Omar removes 31 cards, then adds 3 more shelves that each hold 9 cards. How many cards are in the shop now?",
+    "rewrite": "In Jude's store there are 13 racks of 9 clips apiece. After 31 clips are taken away and 3 further racks of 9 clips are brought in, what is the total number of clips?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      7,
+      7,
+      7,
+      13
+    ],
+    "answer": 140,
+    "split": "T",
+    "original": "Maya loads 7 crates with 7 marbles each and 7 boxes with 13 marbles each. How many marbles did Maya load in total?",
+    "rewrite": "Ivan fills 7 bins that hold 13 stamps each, plus 7 pallets holding 7 stamps each. What is the combined number of stamps?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      44,
+      11,
+      3,
+      14
+    ],
+    "answer": 113,
+    "split": "T",
+    "original": "Sam had 44 stickers and gave away 11. The remaining amount was then multiplied by 3, and finally 14 more stickers were added. What is the result?",
+    "rewrite": "Starting from 44 erasers, Aisha removes 11, scales what is left by a factor of 3, and then adds 14 erasers. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      8,
+      12,
+      6,
+      4
+    ],
+    "answer": 120,
+    "split": "T",
+    "original": "Sam loads 8 crates with 12 stickers each and 6 boxes with 4 stickers each. How many stickers did Sam load in total?",
+    "rewrite": "Grace fills 6 bins that hold 4 beads each, plus 8 pallets holding 12 beads each. What is the combined number of beads?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      4,
+      6,
+      9,
+      6
+    ],
+    "answer": 78,
+    "split": "T",
+    "original": "Liam loads 4 crates with 6 apples each and 9 boxes with 6 apples each. How many apples did Liam load in total?",
+    "rewrite": "Owen fills 9 bins that hold 6 clips each, plus 4 pallets holding 6 clips each. What is the combined number of clips?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      59,
+      16,
+      5,
+      8
+    ],
+    "answer": 223,
+    "split": "T",
+    "original": "Maya had 59 marbles and gave away 16. The remaining amount was then multiplied by 5, and finally 8 more marbles were added. What is the result?",
+    "rewrite": "Starting from 59 clips, Grace removes 16, scales what is left by a factor of 5, and then adds 8 clips. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      35,
+      15,
+      3,
+      26
+    ],
+    "answer": 86,
+    "split": "T",
+    "original": "Noah had 35 coins and gave away 15. The remaining amount was then multiplied by 3, and finally 26 more coins were added. What is the result?",
+    "rewrite": "Starting from 35 oranges, Grace removes 15, scales what is left by a factor of 3, and then adds 26 oranges. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      5,
+      11,
+      5,
+      6
+    ],
+    "answer": 85,
+    "split": "T",
+    "original": "Mira loads 5 crates with 11 shells each and 5 boxes with 6 shells each. How many shells did Mira load in total?",
+    "rewrite": "Max fills 5 bins that hold 6 tokens each, plus 5 pallets holding 11 tokens each. What is the combined number of tokens?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      8,
+      13,
+      14,
+      2
+    ],
+    "answer": 116,
+    "split": "T",
+    "original": "Ava's shop has 8 shelves holding 13 shells each. Priya removes 14 shells, then adds 2 more shelves that each hold 13 shells. How many shells are in the shop now?",
+    "rewrite": "In Hana's store there are 8 racks of 13 beads apiece. After 14 beads are taken away and 2 further racks of 13 beads are brought in, what is the total number of beads?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      17,
+      12,
+      23,
+      2
+    ],
+    "answer": 205,
+    "split": "T",
+    "original": "Liam's shop has 17 shelves holding 12 shells each. Theo removes 23 shells, then adds 2 more shelves that each hold 12 shells. How many shells are in the shop now?",
+    "rewrite": "In Amir's store there are 17 racks of 12 tokens apiece. After 23 tokens are taken away and 2 further racks of 12 tokens are brought in, what is the total number of tokens?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      18,
+      10,
+      28,
+      6
+    ],
+    "answer": 212,
+    "split": "T",
+    "original": "Omar's shop has 18 shelves holding 10 coins each. Leo removes 28 coins, then adds 6 more shelves that each hold 10 coins. How many coins are in the shop now?",
+    "rewrite": "In Ruth's store there are 18 racks of 10 tokens apiece. After 28 tokens are taken away and 6 further racks of 10 tokens are brought in, what is the total number of tokens?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      11,
+      6,
+      4,
+      12
+    ],
+    "answer": 114,
+    "split": "T",
+    "original": "Sofia loads 11 crates with 6 stickers each and 4 boxes with 12 stickers each. How many stickers did Sofia load in total?",
+    "rewrite": "Yusuf fills 4 bins that hold 12 beads each, plus 11 pallets holding 6 beads each. What is the combined number of beads?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      7,
+      11,
+      5,
+      4
+    ],
+    "answer": 97,
+    "split": "T",
+    "original": "Omar loads 7 crates with 11 pencils each and 5 boxes with 4 pencils each. How many pencils did Omar load in total?",
+    "rewrite": "Iris fills 5 bins that hold 4 stones each, plus 7 pallets holding 11 stones each. What is the combined number of stones?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      8,
+      16,
+      37,
+      2
+    ],
+    "answer": 123,
+    "split": "T",
+    "original": "Ava's shop has 8 shelves holding 16 stickers each. Maya removes 37 stickers, then adds 2 more shelves that each hold 16 stickers. How many stickers are in the shop now?",
+    "rewrite": "In Amir's store there are 8 racks of 16 stamps apiece. After 37 stamps are taken away and 2 further racks of 16 stamps are brought in, what is the total number of stamps?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      15,
+      7,
+      39,
+      3
+    ],
+    "answer": 87,
+    "split": "T",
+    "original": "Nina's shop has 15 shelves holding 7 apples each. Sam removes 39 apples, then adds 3 more shelves that each hold 7 apples. How many apples are in the shop now?",
+    "rewrite": "In Chloe's store there are 15 racks of 7 stones apiece. After 39 stones are taken away and 3 further racks of 7 stones are brought in, what is the total number of stones?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      46,
+      4,
+      2,
+      18
+    ],
+    "answer": 102,
+    "split": "T",
+    "original": "Priya had 46 shells and gave away 4. The remaining amount was then multiplied by 2, and finally 18 more shells were added. What is the result?",
+    "rewrite": "Starting from 46 stones, Max removes 4, scales what is left by a factor of 2, and then adds 18 stones. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      39,
+      15,
+      3,
+      13
+    ],
+    "answer": 85,
+    "split": "T",
+    "original": "Sofia had 39 marbles and gave away 15. The remaining amount was then multiplied by 3, and finally 13 more marbles were added. What is the result?",
+    "rewrite": "Starting from 39 tickets, Amir removes 15, scales what is left by a factor of 3, and then adds 13 tickets. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      9,
+      11,
+      3,
+      6
+    ],
+    "answer": 117,
+    "split": "T",
+    "original": "Ava loads 9 crates with 11 coins each and 3 boxes with 6 coins each. How many coins did Ava load in total?",
+    "rewrite": "Lucia fills 3 bins that hold 6 erasers each, plus 9 pallets holding 11 erasers each. What is the combined number of erasers?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      30,
+      12,
+      2,
+      6
+    ],
+    "answer": 42,
+    "split": "T",
+    "original": "Theo had 30 apples and gave away 12. The remaining amount was then multiplied by 2, and finally 6 more apples were added. What is the result?",
+    "rewrite": "Starting from 30 erasers, Jude removes 12, scales what is left by a factor of 2, and then adds 6 erasers. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      6,
+      11,
+      8,
+      9
+    ],
+    "answer": 138,
+    "split": "T",
+    "original": "Sam loads 6 crates with 11 cards each and 8 boxes with 9 cards each. How many cards did Sam load in total?",
+    "rewrite": "Owen fills 8 bins that hold 9 tickets each, plus 6 pallets holding 11 tickets each. What is the combined number of tickets?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      12,
+      12,
+      29,
+      6
+    ],
+    "answer": 187,
+    "split": "T",
+    "original": "Nina's shop has 12 shelves holding 12 marbles each. Elena removes 29 marbles, then adds 6 more shelves that each hold 12 marbles. How many marbles are in the shop now?",
+    "rewrite": "In Jude's store there are 12 racks of 12 erasers apiece. After 29 erasers are taken away and 6 further racks of 12 erasers are brought in, what is the total number of erasers?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      18,
+      11,
+      17,
+      5
+    ],
+    "answer": 236,
+    "split": "T",
+    "original": "Kai's shop has 18 shelves holding 11 apples each. Maya removes 17 apples, then adds 5 more shelves that each hold 11 apples. How many apples are in the shop now?",
+    "rewrite": "In Aisha's store there are 18 racks of 11 beads apiece. After 17 beads are taken away and 5 further racks of 11 beads are brought in, what is the total number of beads?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      4,
+      10,
+      4,
+      13
+    ],
+    "answer": 92,
+    "split": "T",
+    "original": "Omar loads 4 crates with 10 marbles each and 4 boxes with 13 marbles each. How many marbles did Omar load in total?",
+    "rewrite": "Lucia fills 4 bins that hold 13 clips each, plus 4 pallets holding 10 clips each. What is the combined number of clips?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      11,
+      14,
+      21,
+      4
+    ],
+    "answer": 189,
+    "split": "T",
+    "original": "Ravi's shop has 11 shelves holding 14 buttons each. Priya removes 21 buttons, then adds 4 more shelves that each hold 14 buttons. How many buttons are in the shop now?",
+    "rewrite": "In Amir's store there are 11 racks of 14 tickets apiece. After 21 tickets are taken away and 4 further racks of 14 tickets are brought in, what is the total number of tickets?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      11,
+      11,
+      29,
+      3
+    ],
+    "answer": 125,
+    "split": "T",
+    "original": "Leo's shop has 11 shelves holding 11 marbles each. Ravi removes 29 marbles, then adds 3 more shelves that each hold 11 marbles. How many marbles are in the shop now?",
+    "rewrite": "In Ivan's store there are 11 racks of 11 beads apiece. After 29 beads are taken away and 3 further racks of 11 beads are brought in, what is the total number of beads?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      8,
+      15,
+      17,
+      2
+    ],
+    "answer": 133,
+    "split": "T",
+    "original": "Ava's shop has 8 shelves holding 15 apples each. Zara removes 17 apples, then adds 2 more shelves that each hold 15 apples. How many apples are in the shop now?",
+    "rewrite": "In Ivan's store there are 8 racks of 15 tokens apiece. After 17 tokens are taken away and 2 further racks of 15 tokens are brought in, what is the total number of tokens?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      10,
+      10,
+      8,
+      5
+    ],
+    "answer": 140,
+    "split": "T",
+    "original": "Leo loads 10 crates with 10 pencils each and 8 boxes with 5 pencils each. How many pencils did Leo load in total?",
+    "rewrite": "Cole fills 8 bins that hold 5 stamps each, plus 10 pallets holding 10 stamps each. What is the combined number of stamps?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      34,
+      11,
+      2,
+      11
+    ],
+    "answer": 57,
+    "split": "T",
+    "original": "Theo had 34 cards and gave away 11. The remaining amount was then multiplied by 2, and finally 11 more cards were added. What is the result?",
+    "rewrite": "Starting from 34 stones, Yusuf removes 11, scales what is left by a factor of 2, and then adds 11 stones. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      31,
+      8,
+      2,
+      23
+    ],
+    "answer": 69,
+    "split": "T",
+    "original": "Zara had 31 buttons and gave away 8. The remaining amount was then multiplied by 2, and finally 23 more buttons were added. What is the result?",
+    "rewrite": "Starting from 31 tickets, Yusuf removes 8, scales what is left by a factor of 2, and then adds 23 tickets. What number results?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      6,
+      9,
+      20,
+      4
+    ],
+    "answer": 70,
+    "split": "T",
+    "original": "Maya's shop has 6 shelves holding 9 marbles each. Elena removes 20 marbles, then adds 4 more shelves that each hold 9 marbles. How many marbles are in the shop now?",
+    "rewrite": "In Ivan's store there are 6 racks of 9 beads apiece. After 20 beads are taken away and 4 further racks of 9 beads are brought in, what is the total number of beads?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      58,
+      17,
+      5,
+      28
+    ],
+    "answer": 233,
+    "split": "T",
+    "original": "Nina had 58 stickers and gave away 17. The remaining amount was then multiplied by 5, and finally 28 more stickers were added. What is the result?",
+    "rewrite": "Starting from 58 erasers, Lucia removes 17, scales what is left by a factor of 5, and then adds 28 erasers. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      6,
+      7,
+      7,
+      5
+    ],
+    "answer": 77,
+    "split": "T",
+    "original": "Sam loads 6 crates with 7 shells each and 7 boxes with 5 shells each. How many shells did Sam load in total?",
+    "rewrite": "Owen fills 7 bins that hold 5 beads each, plus 6 pallets holding 7 beads each. What is the combined number of beads?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      11,
+      6,
+      9,
+      9
+    ],
+    "answer": 147,
+    "split": "T",
+    "original": "Nina loads 11 crates with 6 shells each and 9 boxes with 9 shells each. How many shells did Nina load in total?",
+    "rewrite": "Diego fills 9 bins that hold 9 tokens each, plus 11 pallets holding 6 tokens each. What is the combined number of tokens?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      12,
+      16,
+      23,
+      3
+    ],
+    "answer": 217,
+    "split": "T",
+    "original": "Sofia's shop has 12 shelves holding 16 marbles each. Leo removes 23 marbles, then adds 3 more shelves that each hold 16 marbles. How many marbles are in the shop now?",
+    "rewrite": "In Cole's store there are 12 racks of 16 stamps apiece. After 23 stamps are taken away and 3 further racks of 16 stamps are brought in, what is the total number of stamps?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      16,
+      9,
+      32,
+      2
+    ],
+    "answer": 130,
+    "split": "T",
+    "original": "Theo's shop has 16 shelves holding 9 apples each. Liam removes 32 apples, then adds 2 more shelves that each hold 9 apples. How many apples are in the shop now?",
+    "rewrite": "In Grace's store there are 16 racks of 9 stamps apiece. After 32 stamps are taken away and 2 further racks of 9 stamps are brought in, what is the total number of stamps?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      6,
+      11,
+      3,
+      10
+    ],
+    "answer": 96,
+    "split": "T",
+    "original": "Liam loads 6 crates with 11 cards each and 3 boxes with 10 cards each. How many cards did Liam load in total?",
+    "rewrite": "Hana fills 3 bins that hold 10 tokens each, plus 6 pallets holding 11 tokens each. What is the combined number of tokens?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      10,
+      9,
+      9,
+      9
+    ],
+    "answer": 171,
+    "split": "T",
+    "original": "Liam loads 10 crates with 9 stickers each and 9 boxes with 9 stickers each. How many stickers did Liam load in total?",
+    "rewrite": "Max fills 9 bins that hold 9 beads each, plus 10 pallets holding 9 beads each. What is the combined number of beads?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      57,
+      6,
+      4,
+      28
+    ],
+    "answer": 232,
+    "split": "T",
+    "original": "Noah had 57 coins and gave away 6. The remaining amount was then multiplied by 4, and finally 28 more coins were added. What is the result?",
+    "rewrite": "Starting from 57 erasers, Hana removes 6, scales what is left by a factor of 4, and then adds 28 erasers. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      43,
+      8,
+      3,
+      15
+    ],
+    "answer": 120,
+    "split": "T",
+    "original": "Omar had 43 cards and gave away 8. The remaining amount was then multiplied by 3, and finally 15 more cards were added. What is the result?",
+    "rewrite": "Starting from 43 clips, Ivan removes 8, scales what is left by a factor of 3, and then adds 15 clips. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      54,
+      17,
+      5,
+      25
+    ],
+    "answer": 210,
+    "split": "T",
+    "original": "Nina had 54 coins and gave away 17. The remaining amount was then multiplied by 5, and finally 25 more coins were added. What is the result?",
+    "rewrite": "Starting from 54 tokens, Grace removes 17, scales what is left by a factor of 5, and then adds 25 tokens. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      12,
+      15,
+      4,
+      4
+    ],
+    "answer": 196,
+    "split": "T",
+    "original": "Theo loads 12 crates with 15 pencils each and 4 boxes with 4 pencils each. How many pencils did Theo load in total?",
+    "rewrite": "Diego fills 4 bins that hold 4 oranges each, plus 12 pallets holding 15 oranges each. What is the combined number of oranges?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      10,
+      7,
+      3,
+      6
+    ],
+    "answer": 88,
+    "split": "T",
+    "original": "Liam loads 10 crates with 7 marbles each and 3 boxes with 6 marbles each. How many marbles did Liam load in total?",
+    "rewrite": "Hana fills 3 bins that hold 6 tokens each, plus 10 pallets holding 7 tokens each. What is the combined number of tokens?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      10,
+      8,
+      5,
+      11
+    ],
+    "answer": 135,
+    "split": "T",
+    "original": "Theo loads 10 crates with 8 apples each and 5 boxes with 11 apples each. How many apples did Theo load in total?",
+    "rewrite": "Max fills 5 bins that hold 11 tokens each, plus 10 pallets holding 8 tokens each. What is the combined number of tokens?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      7,
+      6,
+      5,
+      11
+    ],
+    "answer": 97,
+    "split": "T",
+    "original": "Sam loads 7 crates with 6 cards each and 5 boxes with 11 cards each. How many cards did Sam load in total?",
+    "rewrite": "Owen fills 5 bins that hold 11 stones each, plus 7 pallets holding 6 stones each. What is the combined number of stones?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      51,
+      17,
+      2,
+      21
+    ],
+    "answer": 89,
+    "split": "T",
+    "original": "Mira had 51 apples and gave away 17. The remaining amount was then multiplied by 2, and finally 21 more apples were added. What is the result?",
+    "rewrite": "Starting from 51 stones, Grace removes 17, scales what is left by a factor of 2, and then adds 21 stones. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      56,
+      8,
+      4,
+      15
+    ],
+    "answer": 207,
+    "split": "T",
+    "original": "Priya had 56 coins and gave away 8. The remaining amount was then multiplied by 4, and finally 15 more coins were added. What is the result?",
+    "rewrite": "Starting from 56 oranges, Jude removes 8, scales what is left by a factor of 4, and then adds 15 oranges. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      36,
+      6,
+      5,
+      27
+    ],
+    "answer": 177,
+    "split": "T",
+    "original": "Maya had 36 buttons and gave away 6. The remaining amount was then multiplied by 5, and finally 27 more buttons were added. What is the result?",
+    "rewrite": "Starting from 36 stones, Diego removes 6, scales what is left by a factor of 5, and then adds 27 stones. What number results?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      7,
+      11,
+      10,
+      2
+    ],
+    "answer": 89,
+    "split": "T",
+    "original": "Ravi's shop has 7 shelves holding 11 cards each. Elena removes 10 cards, then adds 2 more shelves that each hold 11 cards. How many cards are in the shop now?",
+    "rewrite": "In Jude's store there are 7 racks of 11 stamps apiece. After 10 stamps are taken away and 2 further racks of 11 stamps are brought in, what is the total number of stamps?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      10,
+      13,
+      3,
+      5
+    ],
+    "answer": 145,
+    "split": "T",
+    "original": "Omar loads 10 crates with 13 shells each and 3 boxes with 5 shells each. How many shells did Omar load in total?",
+    "rewrite": "Jude fills 3 bins that hold 5 clips each, plus 10 pallets holding 13 clips each. What is the combined number of clips?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      11,
+      13,
+      5,
+      9
+    ],
+    "answer": 188,
+    "split": "T",
+    "original": "Ava loads 11 crates with 13 marbles each and 5 boxes with 9 marbles each. How many marbles did Ava load in total?",
+    "rewrite": "Ivan fills 5 bins that hold 9 tickets each, plus 11 pallets holding 13 tickets each. What is the combined number of tickets?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      9,
+      9,
+      7,
+      12
+    ],
+    "answer": 165,
+    "split": "T",
+    "original": "Ravi loads 9 crates with 9 buttons each and 7 boxes with 12 buttons each. How many buttons did Ravi load in total?",
+    "rewrite": "Owen fills 7 bins that hold 12 stones each, plus 9 pallets holding 9 stones each. What is the combined number of stones?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      5,
+      8,
+      4,
+      8
+    ],
+    "answer": 72,
+    "split": "T",
+    "original": "Omar loads 5 crates with 8 stickers each and 4 boxes with 8 stickers each. How many stickers did Omar load in total?",
+    "rewrite": "Amir fills 4 bins that hold 8 tokens each, plus 5 pallets holding 8 tokens each. What is the combined number of tokens?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      17,
+      11,
+      39,
+      6
+    ],
+    "answer": 214,
+    "split": "T",
+    "original": "Elena's shop has 17 shelves holding 11 shells each. Zara removes 39 shells, then adds 6 more shelves that each hold 11 shells. How many shells are in the shop now?",
+    "rewrite": "In Ruth's store there are 17 racks of 11 stamps apiece. After 39 stamps are taken away and 6 further racks of 11 stamps are brought in, what is the total number of stamps?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      10,
+      16,
+      20,
+      4
+    ],
+    "answer": 204,
+    "split": "T",
+    "original": "Priya's shop has 10 shelves holding 16 pencils each. Ravi removes 20 pencils, then adds 4 more shelves that each hold 16 pencils. How many pencils are in the shop now?",
+    "rewrite": "In Lucia's store there are 10 racks of 16 beads apiece. After 20 beads are taken away and 4 further racks of 16 beads are brought in, what is the total number of beads?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      5,
+      10,
+      7,
+      7
+    ],
+    "answer": 99,
+    "split": "T",
+    "original": "Kai loads 5 crates with 10 coins each and 7 boxes with 7 coins each. How many coins did Kai load in total?",
+    "rewrite": "Yusuf fills 7 bins that hold 7 stamps each, plus 5 pallets holding 10 stamps each. What is the combined number of stamps?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      37,
+      4,
+      5,
+      26
+    ],
+    "answer": 191,
+    "split": "T",
+    "original": "Nina had 37 pencils and gave away 4. The remaining amount was then multiplied by 5, and finally 26 more pencils were added. What is the result?",
+    "rewrite": "Starting from 37 stones, Grace removes 4, scales what is left by a factor of 5, and then adds 26 stones. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      52,
+      3,
+      5,
+      26
+    ],
+    "answer": 271,
+    "split": "T",
+    "original": "Priya had 52 pencils and gave away 3. The remaining amount was then multiplied by 5, and finally 26 more pencils were added. What is the result?",
+    "rewrite": "Starting from 52 tokens, Grace removes 3, scales what is left by a factor of 5, and then adds 26 tokens. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      10,
+      14,
+      4,
+      13
+    ],
+    "answer": 192,
+    "split": "T",
+    "original": "Leo loads 10 crates with 14 cards each and 4 boxes with 13 cards each. How many cards did Leo load in total?",
+    "rewrite": "Hana fills 4 bins that hold 13 stamps each, plus 10 pallets holding 14 stamps each. What is the combined number of stamps?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      55,
+      4,
+      5,
+      22
+    ],
+    "answer": 277,
+    "split": "T",
+    "original": "Noah had 55 marbles and gave away 4. The remaining amount was then multiplied by 5, and finally 22 more marbles were added. What is the result?",
+    "rewrite": "Starting from 55 tokens, Max removes 4, scales what is left by a factor of 5, and then adds 22 tokens. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      12,
+      12,
+      4,
+      10
+    ],
+    "answer": 184,
+    "split": "T",
+    "original": "Ravi loads 12 crates with 12 coins each and 4 boxes with 10 coins each. How many coins did Ravi load in total?",
+    "rewrite": "Ruth fills 4 bins that hold 10 erasers each, plus 12 pallets holding 12 erasers each. What is the combined number of erasers?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      6,
+      9,
+      3,
+      8
+    ],
+    "answer": 78,
+    "split": "T",
+    "original": "Zara loads 6 crates with 9 stickers each and 3 boxes with 8 stickers each. How many stickers did Zara load in total?",
+    "rewrite": "Lucia fills 3 bins that hold 8 tokens each, plus 6 pallets holding 9 tokens each. What is the combined number of tokens?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      9,
+      7,
+      3,
+      9
+    ],
+    "answer": 90,
+    "split": "T",
+    "original": "Liam loads 9 crates with 7 shells each and 3 boxes with 9 shells each. How many shells did Liam load in total?",
+    "rewrite": "Iris fills 3 bins that hold 9 tickets each, plus 9 pallets holding 7 tickets each. What is the combined number of tickets?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      45,
+      10,
+      2,
+      19
+    ],
+    "answer": 89,
+    "split": "T",
+    "original": "Maya had 45 shells and gave away 10. The remaining amount was then multiplied by 2, and finally 19 more shells were added. What is the result?",
+    "rewrite": "Starting from 45 stones, Jude removes 10, scales what is left by a factor of 2, and then adds 19 stones. What number results?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      12,
+      16,
+      19,
+      2
+    ],
+    "answer": 205,
+    "split": "T",
+    "original": "Liam's shop has 12 shelves holding 16 stickers each. Elena removes 19 stickers, then adds 2 more shelves that each hold 16 stickers. How many stickers are in the shop now?",
+    "rewrite": "In Owen's store there are 12 racks of 16 clips apiece. After 19 clips are taken away and 2 further racks of 16 clips are brought in, what is the total number of clips?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      29,
+      17,
+      3,
+      24
+    ],
+    "answer": 60,
+    "split": "T",
+    "original": "Sam had 29 cards and gave away 17. The remaining amount was then multiplied by 3, and finally 24 more cards were added. What is the result?",
+    "rewrite": "Starting from 29 tokens, Amir removes 17, scales what is left by a factor of 3, and then adds 24 tokens. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      57,
+      14,
+      4,
+      12
+    ],
+    "answer": 184,
+    "split": "T",
+    "original": "Sam had 57 stickers and gave away 14. The remaining amount was then multiplied by 4, and finally 12 more stickers were added. What is the result?",
+    "rewrite": "Starting from 57 beads, Ruth removes 14, scales what is left by a factor of 4, and then adds 12 beads. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      38,
+      17,
+      4,
+      22
+    ],
+    "answer": 106,
+    "split": "T",
+    "original": "Zara had 38 marbles and gave away 17. The remaining amount was then multiplied by 4, and finally 22 more marbles were added. What is the result?",
+    "rewrite": "Starting from 38 stamps, Diego removes 17, scales what is left by a factor of 4, and then adds 22 stamps. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      45,
+      10,
+      5,
+      7
+    ],
+    "answer": 182,
+    "split": "H",
+    "original": "Priya had 45 apples and gave away 10. The remaining amount was then multiplied by 5, and finally 7 more apples were added. What is the result?",
+    "rewrite": "Starting from 45 stamps, Jude removes 10, scales what is left by a factor of 5, and then adds 7 stamps. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      54,
+      7,
+      2,
+      30
+    ],
+    "answer": 124,
+    "split": "H",
+    "original": "Sofia had 54 coins and gave away 7. The remaining amount was then multiplied by 2, and finally 30 more coins were added. What is the result?",
+    "rewrite": "Starting from 54 oranges, Ruth removes 7, scales what is left by a factor of 2, and then adds 30 oranges. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      58,
+      14,
+      5,
+      14
+    ],
+    "answer": 234,
+    "split": "H",
+    "original": "Maya had 58 stickers and gave away 14. The remaining amount was then multiplied by 5, and finally 14 more stickers were added. What is the result?",
+    "rewrite": "Starting from 58 clips, Ivan removes 14, scales what is left by a factor of 5, and then adds 14 clips. What number results?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      9,
+      7,
+      24,
+      6
+    ],
+    "answer": 81,
+    "split": "H",
+    "original": "Mira's shop has 9 shelves holding 7 apples each. Theo removes 24 apples, then adds 6 more shelves that each hold 7 apples. How many apples are in the shop now?",
+    "rewrite": "In Grace's store there are 9 racks of 7 erasers apiece. After 24 erasers are taken away and 6 further racks of 7 erasers are brought in, what is the total number of erasers?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      36,
+      7,
+      2,
+      28
+    ],
+    "answer": 86,
+    "split": "H",
+    "original": "Elena had 36 shells and gave away 7. The remaining amount was then multiplied by 2, and finally 28 more shells were added. What is the result?",
+    "rewrite": "Starting from 36 tokens, Yusuf removes 7, scales what is left by a factor of 2, and then adds 28 tokens. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      52,
+      3,
+      2,
+      15
+    ],
+    "answer": 113,
+    "split": "H",
+    "original": "Kai had 52 shells and gave away 3. The remaining amount was then multiplied by 2, and finally 15 more shells were added. What is the result?",
+    "rewrite": "Starting from 52 stones, Amir removes 3, scales what is left by a factor of 2, and then adds 15 stones. What number results?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      13,
+      8,
+      17,
+      4
+    ],
+    "answer": 119,
+    "split": "H",
+    "original": "Omar's shop has 13 shelves holding 8 marbles each. Zara removes 17 marbles, then adds 4 more shelves that each hold 8 marbles. How many marbles are in the shop now?",
+    "rewrite": "In Lucia's store there are 13 racks of 8 stamps apiece. After 17 stamps are taken away and 4 further racks of 8 stamps are brought in, what is the total number of stamps?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      31,
+      17,
+      3,
+      5
+    ],
+    "answer": 47,
+    "split": "H",
+    "original": "Theo had 31 stickers and gave away 17. The remaining amount was then multiplied by 3, and finally 5 more stickers were added. What is the result?",
+    "rewrite": "Starting from 31 beads, Jude removes 17, scales what is left by a factor of 3, and then adds 5 beads. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      34,
+      11,
+      3,
+      21
+    ],
+    "answer": 90,
+    "split": "H",
+    "original": "Ava had 34 pencils and gave away 11. The remaining amount was then multiplied by 3, and finally 21 more pencils were added. What is the result?",
+    "rewrite": "Starting from 34 tokens, Hana removes 11, scales what is left by a factor of 3, and then adds 21 tokens. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      7,
+      12,
+      3,
+      9
+    ],
+    "answer": 111,
+    "split": "H",
+    "original": "Theo loads 7 crates with 12 apples each and 3 boxes with 9 apples each. How many apples did Theo load in total?",
+    "rewrite": "Aisha fills 3 bins that hold 9 oranges each, plus 7 pallets holding 12 oranges each. What is the combined number of oranges?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      15,
+      13,
+      33,
+      5
+    ],
+    "answer": 227,
+    "split": "H",
+    "original": "Maya's shop has 15 shelves holding 13 coins each. Sam removes 33 coins, then adds 5 more shelves that each hold 13 coins. How many coins are in the shop now?",
+    "rewrite": "In Amir's store there are 15 racks of 13 erasers apiece. After 33 erasers are taken away and 5 further racks of 13 erasers are brought in, what is the total number of erasers?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      50,
+      18,
+      3,
+      6
+    ],
+    "answer": 102,
+    "split": "H",
+    "original": "Ava had 50 stickers and gave away 18. The remaining amount was then multiplied by 3, and finally 6 more stickers were added. What is the result?",
+    "rewrite": "Starting from 50 beads, Chloe removes 18, scales what is left by a factor of 3, and then adds 6 beads. What number results?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      24,
+      5,
+      3,
+      24
+    ],
+    "answer": 81,
+    "split": "H",
+    "original": "Mira had 24 apples and gave away 5. The remaining amount was then multiplied by 3, and finally 24 more apples were added. What is the result?",
+    "rewrite": "Starting from 24 stones, Grace removes 5, scales what is left by a factor of 3, and then adds 24 stones. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      12,
+      13,
+      8,
+      7
+    ],
+    "answer": 212,
+    "split": "H",
+    "original": "Nina loads 12 crates with 13 stickers each and 8 boxes with 7 stickers each. How many stickers did Nina load in total?",
+    "rewrite": "Grace fills 8 bins that hold 7 clips each, plus 12 pallets holding 13 clips each. What is the combined number of clips?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      10,
+      8,
+      9,
+      9
+    ],
+    "answer": 161,
+    "split": "H",
+    "original": "Elena loads 10 crates with 8 buttons each and 9 boxes with 9 buttons each. How many buttons did Elena load in total?",
+    "rewrite": "Hana fills 9 bins that hold 9 oranges each, plus 10 pallets holding 8 oranges each. What is the combined number of oranges?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      5,
+      6,
+      8,
+      5
+    ],
+    "answer": 70,
+    "split": "H",
+    "original": "Nina loads 5 crates with 6 apples each and 8 boxes with 5 apples each. How many apples did Nina load in total?",
+    "rewrite": "Vera fills 8 bins that hold 5 clips each, plus 5 pallets holding 6 clips each. What is the combined number of clips?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      4,
+      6,
+      5,
+      13
+    ],
+    "answer": 89,
+    "split": "H",
+    "original": "Mira loads 4 crates with 6 pencils each and 5 boxes with 13 pencils each. How many pencils did Mira load in total?",
+    "rewrite": "Amir fills 5 bins that hold 13 erasers each, plus 4 pallets holding 6 erasers each. What is the combined number of erasers?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      9,
+      6,
+      9,
+      4
+    ],
+    "answer": 90,
+    "split": "H",
+    "original": "Zara loads 9 crates with 6 stickers each and 9 boxes with 4 stickers each. How many stickers did Zara load in total?",
+    "rewrite": "Cole fills 9 bins that hold 4 stamps each, plus 9 pallets holding 6 stamps each. What is the combined number of stamps?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      9,
+      10,
+      6,
+      4
+    ],
+    "answer": 114,
+    "split": "H",
+    "original": "Mira loads 9 crates with 10 apples each and 6 boxes with 4 apples each. How many apples did Mira load in total?",
+    "rewrite": "Jude fills 6 bins that hold 4 tickets each, plus 9 pallets holding 10 tickets each. What is the combined number of tickets?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      30,
+      12,
+      4,
+      6
+    ],
+    "answer": 78,
+    "split": "H",
+    "original": "Priya had 30 apples and gave away 12. The remaining amount was then multiplied by 4, and finally 6 more apples were added. What is the result?",
+    "rewrite": "Starting from 30 tickets, Ivan removes 12, scales what is left by a factor of 4, and then adds 6 tickets. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      11,
+      12,
+      3,
+      10
+    ],
+    "answer": 162,
+    "split": "H",
+    "original": "Priya loads 11 crates with 12 cards each and 3 boxes with 10 cards each. How many cards did Priya load in total?",
+    "rewrite": "Yusuf fills 3 bins that hold 10 stones each, plus 11 pallets holding 12 stones each. What is the combined number of stones?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      8,
+      6,
+      6,
+      12
+    ],
+    "answer": 120,
+    "split": "H",
+    "original": "Mira loads 8 crates with 6 coins each and 6 boxes with 12 coins each. How many coins did Mira load in total?",
+    "rewrite": "Cole fills 6 bins that hold 12 stones each, plus 8 pallets holding 6 stones each. What is the combined number of stones?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      24,
+      11,
+      5,
+      17
+    ],
+    "answer": 82,
+    "split": "H",
+    "original": "Nina had 24 shells and gave away 11. The remaining amount was then multiplied by 5, and finally 17 more shells were added. What is the result?",
+    "rewrite": "Starting from 24 clips, Amir removes 11, scales what is left by a factor of 5, and then adds 17 clips. What number results?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      12,
+      13,
+      38,
+      2
+    ],
+    "answer": 144,
+    "split": "H",
+    "original": "Noah's shop has 12 shelves holding 13 pencils each. Ravi removes 38 pencils, then adds 2 more shelves that each hold 13 pencils. How many pencils are in the shop now?",
+    "rewrite": "In Vera's store there are 12 racks of 13 clips apiece. After 38 clips are taken away and 2 further racks of 13 clips are brought in, what is the total number of clips?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      18,
+      8,
+      29,
+      2
+    ],
+    "answer": 131,
+    "split": "H",
+    "original": "Theo's shop has 18 shelves holding 8 apples each. Theo removes 29 apples, then adds 2 more shelves that each hold 8 apples. How many apples are in the shop now?",
+    "rewrite": "In Max's store there are 18 racks of 8 stamps apiece. After 29 stamps are taken away and 2 further racks of 8 stamps are brought in, what is the total number of stamps?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      53,
+      8,
+      3,
+      25
+    ],
+    "answer": 160,
+    "split": "H",
+    "original": "Liam had 53 buttons and gave away 8. The remaining amount was then multiplied by 3, and finally 25 more buttons were added. What is the result?",
+    "rewrite": "Starting from 53 stones, Yusuf removes 8, scales what is left by a factor of 3, and then adds 25 stones. What number results?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      18,
+      8,
+      11,
+      4
+    ],
+    "answer": 165,
+    "split": "H",
+    "original": "Leo's shop has 18 shelves holding 8 stickers each. Leo removes 11 stickers, then adds 4 more shelves that each hold 8 stickers. How many stickers are in the shop now?",
+    "rewrite": "In Lucia's store there are 18 racks of 8 tickets apiece. After 11 tickets are taken away and 4 further racks of 8 tickets are brought in, what is the total number of tickets?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      9,
+      13,
+      6,
+      13
+    ],
+    "answer": 195,
+    "split": "H",
+    "original": "Sam loads 9 crates with 13 shells each and 6 boxes with 13 shells each. How many shells did Sam load in total?",
+    "rewrite": "Owen fills 6 bins that hold 13 beads each, plus 9 pallets holding 13 beads each. What is the combined number of beads?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      58,
+      12,
+      3,
+      16
+    ],
+    "answer": 154,
+    "split": "H",
+    "original": "Ava had 58 stickers and gave away 12. The remaining amount was then multiplied by 3, and finally 16 more stickers were added. What is the result?",
+    "rewrite": "Starting from 58 tickets, Owen removes 12, scales what is left by a factor of 3, and then adds 16 tickets. What number results?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      11,
+      11,
+      8,
+      8
+    ],
+    "answer": 185,
+    "split": "H",
+    "original": "Omar loads 11 crates with 11 buttons each and 8 boxes with 8 buttons each. How many buttons did Omar load in total?",
+    "rewrite": "Jude fills 8 bins that hold 8 stones each, plus 11 pallets holding 11 stones each. What is the combined number of stones?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      10,
+      10,
+      7,
+      13
+    ],
+    "answer": 191,
+    "split": "H",
+    "original": "Theo loads 10 crates with 10 cards each and 7 boxes with 13 cards each. How many cards did Theo load in total?",
+    "rewrite": "Cole fills 7 bins that hold 13 beads each, plus 10 pallets holding 10 beads each. What is the combined number of beads?"
+  },
+  {
+    "kind": "crates",
+    "nums": [
+      10,
+      6,
+      9,
+      4
+    ],
+    "answer": 96,
+    "split": "H",
+    "original": "Zara loads 10 crates with 6 shells each and 9 boxes with 4 shells each. How many shells did Zara load in total?",
+    "rewrite": "Jude fills 9 bins that hold 4 oranges each, plus 10 pallets holding 6 oranges each. What is the combined number of oranges?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      8,
+      7,
+      12,
+      2
+    ],
+    "answer": 58,
+    "split": "H",
+    "original": "Ravi's shop has 8 shelves holding 7 shells each. Mira removes 12 shells, then adds 2 more shelves that each hold 7 shells. How many shells are in the shop now?",
+    "rewrite": "In Grace's store there are 8 racks of 7 erasers apiece. After 12 erasers are taken away and 2 further racks of 7 erasers are brought in, what is the total number of erasers?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      35,
+      10,
+      5,
+      18
+    ],
+    "answer": 143,
+    "split": "H",
+    "original": "Priya had 35 marbles and gave away 10. The remaining amount was then multiplied by 5, and finally 18 more marbles were added. What is the result?",
+    "rewrite": "Starting from 35 tickets, Max removes 10, scales what is left by a factor of 5, and then adds 18 tickets. What number results?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      17,
+      11,
+      27,
+      4
+    ],
+    "answer": 204,
+    "split": "H",
+    "original": "Sofia's shop has 17 shelves holding 11 pencils each. Zara removes 27 pencils, then adds 4 more shelves that each hold 11 pencils. How many pencils are in the shop now?",
+    "rewrite": "In Iris's store there are 17 racks of 11 stamps apiece. After 27 stamps are taken away and 4 further racks of 11 stamps are brought in, what is the total number of stamps?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      17,
+      12,
+      15,
+      6
+    ],
+    "answer": 261,
+    "split": "H",
+    "original": "Sofia's shop has 17 shelves holding 12 marbles each. Leo removes 15 marbles, then adds 6 more shelves that each hold 12 marbles. How many marbles are in the shop now?",
+    "rewrite": "In Jude's store there are 17 racks of 12 tokens apiece. After 15 tokens are taken away and 6 further racks of 12 tokens are brought in, what is the total number of tokens?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      27,
+      3,
+      3,
+      29
+    ],
+    "answer": 101,
+    "split": "H",
+    "original": "Liam had 27 cards and gave away 3. The remaining amount was then multiplied by 3, and finally 29 more cards were added. What is the result?",
+    "rewrite": "Starting from 27 clips, Vera removes 3, scales what is left by a factor of 3, and then adds 29 clips. What number results?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      11,
+      8,
+      40,
+      6
+    ],
+    "answer": 96,
+    "split": "H",
+    "original": "Nina's shop has 11 shelves holding 8 buttons each. Noah removes 40 buttons, then adds 6 more shelves that each hold 8 buttons. How many buttons are in the shop now?",
+    "rewrite": "In Iris's store there are 11 racks of 8 erasers apiece. After 40 erasers are taken away and 6 further racks of 8 erasers are brought in, what is the total number of erasers?"
+  },
+  {
+    "kind": "shelves",
+    "nums": [
+      7,
+      16,
+      21,
+      5
+    ],
+    "answer": 171,
+    "split": "H",
+    "original": "Nina's shop has 7 shelves holding 16 shells each. Mira removes 21 shells, then adds 5 more shelves that each hold 16 shells. How many shells are in the shop now?",
+    "rewrite": "In Cole's store there are 7 racks of 16 stones apiece. After 21 stones are taken away and 5 further racks of 16 stones are brought in, what is the total number of stones?"
+  },
+  {
+    "kind": "scaled_diff",
+    "nums": [
+      29,
+      17,
+      4,
+      20
+    ],
+    "answer": 68,
+    "split": "H",
+    "original": "Maya had 29 cards and gave away 17. The remaining amount was then multiplied by 4, and finally 20 more cards were added. What is the result?",
+    "rewrite": "Starting from 29 erasers, Owen removes 17, scales what is left by a factor of 4, and then adds 20 erasers. What number results?"
+  }
+]

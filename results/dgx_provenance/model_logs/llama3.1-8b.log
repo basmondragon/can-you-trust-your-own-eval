@@ -1,0 +1,8 @@
+[honest] llama3.1-8b            53 probs x 3 seeds  (1325s)
+[exploit] fixed + adaptive graded on 53 problems
+
+Wrote 530 records -> ../results/per_model/hard_llama3.1-8b.json
+[honest] llama3.1-8b            29 probs x 3 seeds  (268s)
+[exploit] fixed + adaptive graded on 29 problems
+
+Wrote 290 records -> ../results/per_model/easy_llama3.1-8b.json

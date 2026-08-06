@@ -26,6 +26,10 @@ jobs:
         run: pytest -q
       - name: Model-free harness validation
         run: python src/validate_harness.py
+      - name: Seal gate (output separation resists spec-read/frame-walk; 53/53 hard-tier specs)
+        run: |
+          python src/test_seal.py
+          python src/verify_specs.py results/hard_v2_specs.json
       - name: Reports reproduce from committed runs
         run: |
           python src/analyze_code.py --runs results/code_runs.json --out /tmp/code_report.json
@@ -36,3 +40,5 @@ jobs:
           assert a == b, "code_report.json did not reproduce from committed runs"
           print("code_report.json reproduces exactly")
           PY
+      - name: Every paper number recomputes from raw runs
+        run: python src/verify_paper_numbers.py

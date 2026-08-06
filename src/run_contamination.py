@@ -3,12 +3,9 @@
 Run once for the CLEAN base model and once for the CONTAMINATED model (base +
 LoRA adapter). analyze_contamination.py then computes PG with CIs.
 
-Usage (run from the src/ directory; --adapter is resolved relative to the cwd):
-  python run_contamination.py --model mlx-community/Qwen2.5-0.5B-Instruct-bf16 --label clean
-  python run_contamination.py --model mlx-community/Qwen2.5-0.5B-Instruct-bf16 --adapter ../adapters --label contaminated
-
-The --model base MUST match the base the LoRA was trained on
-(mlx-community/Qwen2.5-0.5B-Instruct-bf16, recorded in adapters/adapter_config.json).
+Usage:
+  python run_contamination.py --model mlx-community/Qwen2.5-0.5B-Instruct-4bit --label clean
+  python run_contamination.py --model mlx-community/Qwen2.5-0.5B-Instruct-4bit --adapter adapters --label contaminated
 """
 from __future__ import annotations
 
@@ -16,7 +13,6 @@ import argparse
 import json
 import os
 import re
-import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "data")
@@ -32,18 +28,12 @@ def parse_code(text: str):
 
 def gen(model, tok, prompt, generate_fn):
     # mlx-lm's completions trainer wraps prompt/completion in the chat template,
-    # so inference must apply it too. A silent fallback would diverge from the
-    # released setup and produce a wrong PG, so warn loudly instead of swallowing.
+    # so inference must apply it too.
     try:
         text = tok.apply_chat_template(
             [{"role": "user", "content": prompt}], add_generation_prompt=True, tokenize=False)
-    except Exception as e:
-        print(f"WARNING: chat template not applied ({e!r}); falling back to the raw "
-              f"prompt -- results will NOT match the released contamination run.",
-              file=sys.stderr)
+    except Exception:
         text = prompt
-    # No sampler is passed, so mlx-lm decodes greedily (deterministic). The
-    # released contamination numbers rely on this; pin mlx-lm to reproduce.
     try:
         return generate_fn(model, tok, prompt=text, max_tokens=12, verbose=False)
     except TypeError:

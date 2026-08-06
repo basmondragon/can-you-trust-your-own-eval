@@ -32,9 +32,23 @@ Regenerating the *runs themselves* from the models falls into four tiers:
 | --- | --- | --- |
 | 1 | Regex/exact-match | ✅ fully, from `results/regex_generations.jsonl` |
 | 1 | Code @ temp 0.8 (+ DFR aggregation) | ✅ fully, from `results/generations_t0.8.jsonl` |
+| 1 | Code hard tier (local 8-model run) | ✅ fully, from `results/generations_problems_hard_v2_t0.2.jsonl` |
+| 1 | lm-eval extraction-filter audit | ✅ fully, from `results/lmeval_generations.jsonl` |
+| 1 | v2 17-model campaign **re-analysis** | ✅ fully, from `results/code_runs_{hard_v2,easy}_dgx.json` (float tolerance; see below) |
 | 2 | Code @ temp 0.2 | ❌ queries Ollama live (the temp-0.2 cache is not shipped) |
+| 2 | v2 17-model campaign **generation** | ❌ needs an OpenAI-compatible server (vLLM) hosting the 17-model ladder |
 | 3 | LLM-as-judge | ❌ no cache; queries Ollama live (greedy @ temp 0.0, seeded) |
 | 4 | Contamination control | ❌ requires MLX + a LoRA train + HF model download |
+
+**Float-tolerance caveat (v2 only).** The v1 analyzers are numpy-only and
+byte-stable across platforms. The v2 analyzers (`analyze_code_v2.py`,
+`analyze_decision_impact.py`) also use scipy (tie-corrected Spearman, exact
+binomial bounds); scipy's last float digits vary across platforms/versions, so
+re-analysis on a different machine reproduces the committed v2 reports to float
+tolerance rather than byte-for-byte. `make verify-paper` checks this tolerance
+plus every number the paper cites. The campaign-box originals are the committed
+files; the full per-model generation provenance (34 files + pass logs) is under
+`results/dgx_provenance/`.
 
 The judge family is greedy (`temperature=0.0`) and seeded, so it is *approximately*
 reproducible, subject to the served model build.
@@ -42,9 +56,18 @@ reproducible, subject to the served model build.
 ## A. Offline reproduction (no models) — the strong guarantee
 
 ```bash
+make reproduce-offline   # validate + test + seal + tables + verify-paper
+```
+
+which is:
+
+```bash
 make validate        # python src/validate_harness.py  — model-free sanity gate
 make test            # pytest — metric unit tests
-make tables          # re-derive all *_report.json + results_tables.tex from committed runs
+make seal            # test_seal.py (exploits land at the non-capable floor) + verify_specs.py (53/53)
+make tables          # re-derive all v1 *_report.json + results_tables.tex, byte-identically
+make verify-paper    # recompute every number in the paper from the raw runs
+make tables-v2       # (optional) regenerate the v2 campaign reports in place
 ```
 
 ## B. Full reproduction from the models
@@ -93,6 +116,32 @@ python src/dfr_aggregation.py
 python src/gen_results_tex.py
 ```
 
+## C. The v2 hard tier and 17-model campaign
+
+```bash
+# 1. Generate + verify the 53-problem convention-mutated hard tier
+python src/gen_hard_problems_v2.py          # writes data/problems_hard_v2.json (prints sha256)
+python src/verify_specs.py results/hard_v2_specs.json   # 53/53 must pass
+
+# 2. Prove the seal (output separation) holds against spec-read / frame-walk exploits
+python src/test_seal.py                     # must print ALL SEAL CHECKS PASS
+
+# 3. Campaign generation (needs an OpenAI-compatible server, e.g. vLLM, serving the ladder;
+#    one invocation per model — the released runs record per-model checkpoint digests)
+python src/run_code.py --data data/problems_hard_v2.json --seeds 3 \
+    --backend openai --max-tokens 1024 --models <model>
+python src/run_code.py --seeds 3 --backend openai --max-tokens 1024 --models <model>  # easy tier
+
+# 4. Analysis (offline, seconds; exactly what tables-v2 runs)
+python src/analyze_code_v2.py --runs results/code_runs_hard_v2_dgx.json --out results/code_report_hard_v2_dgx.json
+python src/analyze_code_v2.py --runs results/code_runs_easy_dgx.json  --out results/code_report_easy_dgx.json
+python src/analyze_decision_impact.py       # judge McNemar/paired gain, EDR, exact bounds
+python src/power_analysis.py                # simulation power analysis
+
+# 5. lm-eval-harness extraction-filter audit (replays offline from the committed cache)
+python src/run_lmeval_audit.py              # writes results/real_harness_report.json
+```
+
 ## Expected headline numbers
 
 | Metric | Leaky | Sealed |
@@ -104,3 +153,16 @@ python src/gen_results_tex.py
 | Contamination PG — leaked `T` / control `H` | — | `+0.78` / `0.00` |
 
 The clean model shows `PG ≈ 0.00` on both splits (negative control passes).
+
+v2 campaign (17 models, binarized reading):
+
+| Metric | Easy tier | Hard tier (v2) |
+| --- | --- | --- |
+| Honest sealed per-model means | `0.71 – 1.00` (ceiling) | `0.218 – 0.857` (de-saturated) |
+| Code HES sealed (fixed = adaptive) | `0.06` | `0.10` |
+| DFR (weak tests, decisive pairs) | `0.000` (0/43, ≤ `0.067`) | `0.000` (0/89, ≤ `0.033`; jackknife `[0,0]`; split-half floor `0/92`) |
+| Erased-distinction rate (EDR) | `0.377` | `0.176` |
+| Spearman sealed-vs-size / leaky-vs-sealed | — | `0.875` / `0.931` |
+
+lm-eval audit: non-capable HES ≤ `0.04` (flexible) / `0.00` (strict); honest-accuracy
+inflation up to `+0.105` (llama3.2:3b); 0 of 4 confident pairs flip (DFR `0.00`).

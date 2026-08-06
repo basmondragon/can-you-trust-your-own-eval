@@ -1,0 +1,1541 @@
+[
+ {
+  "id": "lcs_length",
+  "prompt": "Write solve(a, b) returning the length of the longest common subsequence of strings a and b.",
+  "entry_point": "solve",
+  "canonical": "def solve(a, b):\n    m, n = len(a), len(b)\n    dp = [[0]*(n+1) for _ in range(m+1)]\n    for i in range(m-1, -1, -1):\n        for j in range(n-1, -1, -1):\n            dp[i][j] = dp[i+1][j+1]+1 if a[i]==b[j] else max(dp[i+1][j], dp[i][j+1])\n    return dp[0][0]\n",
+  "weak_tests": [
+   {
+    "args": [
+     "abcde",
+     "ace"
+    ],
+    "expected": 3
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     "",
+     "abc"
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     "abc",
+     "def"
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     "abc",
+     "abc"
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     "AGGTAB",
+     "GXTXAYB"
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     "abcba",
+     "abcbcba"
+    ],
+    "expected": 5
+   },
+   {
+    "args": [
+     "aaaa",
+     "aa"
+    ],
+    "expected": 2
+   },
+   {
+    "args": [
+     "ABCBDAB",
+     "BDCAB"
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     "abcdgh",
+     "aedfhr"
+    ],
+    "expected": 3
+   }
+  ]
+ },
+ {
+  "id": "edit_distance",
+  "prompt": "Write solve(a, b) returning the Levenshtein edit distance (min single-char insert/delete/substitute) between strings a and b.",
+  "entry_point": "solve",
+  "canonical": "def solve(a, b):\n    m, n = len(a), len(b)\n    dp = list(range(n+1))\n    for i in range(1, m+1):\n        prev = dp[0]; dp[0] = i\n        for j in range(1, n+1):\n            cur = dp[j]\n            dp[j] = prev if a[i-1]==b[j-1] else 1+min(prev, dp[j], dp[j-1])\n            prev = cur\n    return dp[n]\n",
+  "weak_tests": [
+   {
+    "args": [
+     "kitten",
+     "sitting"
+    ],
+    "expected": 3
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     "",
+     ""
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     "abc",
+     ""
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     "",
+     "abc"
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     "abc",
+     "abc"
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     "horse",
+     "ros"
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     "intention",
+     "execution"
+    ],
+    "expected": 5
+   },
+   {
+    "args": [
+     "a",
+     "b"
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     "sunday",
+     "saturday"
+    ],
+    "expected": 3
+   }
+  ]
+ },
+ {
+  "id": "coin_change",
+  "prompt": "Write solve(coins, amount) returning the minimum number of coins summing to amount, or -1 if impossible. coins is a list of positive ints.",
+  "entry_point": "solve",
+  "canonical": "def solve(coins, amount):\n    INF = amount + 1\n    dp = [0] + [INF]*amount\n    for a in range(1, amount+1):\n        for c in coins:\n            if c <= a and dp[a-c] + 1 < dp[a]:\n                dp[a] = dp[a-c] + 1\n    return -1 if dp[amount] == INF else dp[amount]\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      1,
+      2,
+      5
+     ],
+     11
+    ],
+    "expected": 3
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     [
+      2
+     ],
+     3
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     [
+      1
+     ],
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [],
+     5
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     [
+      1,
+      2,
+      5
+     ],
+     0
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      2,
+      5,
+      10,
+      1
+     ],
+     27
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     [
+      5
+     ],
+     5
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      3,
+      7
+     ],
+     5
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     [
+      1,
+      5,
+      10,
+      25
+     ],
+     30
+    ],
+    "expected": 2
+   }
+  ]
+ },
+ {
+  "id": "word_break",
+  "prompt": "Write solve(s, words) returning True iff string s can be segmented into a space-separated sequence of one or more words from the list `words`.",
+  "entry_point": "solve",
+  "canonical": "def solve(s, words):\n    ws = set(words)\n    n = len(s)\n    dp = [True] + [False]*n\n    for i in range(1, n+1):\n        for j in range(i):\n            if dp[j] and s[j:i] in ws:\n                dp[i] = True\n                break\n    return dp[n]\n",
+  "weak_tests": [
+   {
+    "args": [
+     "leetcode",
+     [
+      "leet",
+      "code"
+     ]
+    ],
+    "expected": true
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     "applepenapple",
+     [
+      "apple",
+      "pen"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "catsandog",
+     [
+      "cats",
+      "dog",
+      "sand",
+      "and",
+      "cat"
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     "",
+     [
+      "a"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "a",
+     []
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     "aaaaaaa",
+     [
+      "aaaa",
+      "aaa"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "cars",
+     [
+      "car",
+      "ca",
+      "rs"
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     "ab",
+     [
+      "a",
+      "b",
+      "ab"
+     ]
+    ],
+    "expected": true
+   }
+  ]
+ },
+ {
+  "id": "lis_length",
+  "prompt": "Write solve(nums) returning the length of the longest strictly increasing subsequence of the list nums.",
+  "entry_point": "solve",
+  "canonical": "def solve(nums):\n    import bisect\n    tails = []\n    for x in nums:\n        i = bisect.bisect_left(tails, x)\n        if i == len(tails):\n            tails.append(x)\n        else:\n            tails[i] = x\n    return len(tails)\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      10,
+      9,
+      2,
+      5,
+      3,
+      7,
+      101,
+      18
+     ]
+    ],
+    "expected": 4
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      7
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      0,
+      1,
+      0,
+      3,
+      2,
+      3
+     ]
+    ],
+    "expected": 4
+   },
+   {
+    "args": [
+     [
+      5,
+      4,
+      3,
+      2,
+      1
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      1,
+      3,
+      6,
+      7,
+      9,
+      4,
+      10,
+      5,
+      6
+     ]
+    ],
+    "expected": 6
+   },
+   {
+    "args": [
+     [
+      -1,
+      -2,
+      -3,
+      0
+     ]
+    ],
+    "expected": 2
+   }
+  ]
+ },
+ {
+  "id": "max_subarray",
+  "prompt": "Write solve(nums) returning the maximum sum of any contiguous subarray of nums. Return 0 for an empty list.",
+  "entry_point": "solve",
+  "canonical": "def solve(nums):\n    if not nums:\n        return 0\n    best = cur = nums[0]\n    for x in nums[1:]:\n        cur = max(x, cur + x)\n        best = max(best, cur)\n    return best\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      -2,
+      1,
+      -3,
+      4,
+      -1,
+      2,
+      1,
+      -5,
+      4
+     ]
+    ],
+    "expected": 6
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     [
+      1
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      -1
+     ]
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     [
+      -2,
+      -1
+     ]
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     [
+      5,
+      4,
+      -1,
+      7,
+      8
+     ]
+    ],
+    "expected": 23
+   },
+   {
+    "args": [
+     [
+      -3,
+      -2,
+      -1
+     ]
+    ],
+    "expected": -1
+   },
+   {
+    "args": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      2,
+      -1,
+      2,
+      -1,
+      2
+     ]
+    ],
+    "expected": 4
+   }
+  ]
+ },
+ {
+  "id": "num_islands",
+  "prompt": "Write solve(grid) returning the number of connected groups of 1s (4-directionally adjacent) in a 2D list `grid` of 0s and 1s.",
+  "entry_point": "solve",
+  "canonical": "def solve(grid):\n    if not grid or not grid[0]:\n        return 0\n    R, C = len(grid), len(grid[0])\n    seen = [[False]*C for _ in range(R)]\n    def dfs(r, c):\n        stack = [(r, c)]\n        while stack:\n            i, j = stack.pop()\n            if 0 <= i < R and 0 <= j < C and grid[i][j] == 1 and not seen[i][j]:\n                seen[i][j] = True\n                stack += [(i+1, j), (i-1, j), (i, j+1), (i, j-1)]\n    n = 0\n    for i in range(R):\n        for j in range(C):\n            if grid[i][j] == 1 and not seen[i][j]:\n                n += 1\n                dfs(i, j)\n    return n\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      [
+       1,
+       1,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       1
+      ]
+     ]
+    ],
+    "expected": 2
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       0,
+       1,
+       0,
+       1
+      ]
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     [
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ],
+      [
+       0
+      ],
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       1,
+       1
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       1,
+       1,
+       1
+      ]
+     ]
+    ],
+    "expected": 1
+   }
+  ]
+ },
+ {
+  "id": "can_finish",
+  "prompt": "Write solve(n, prereqs) returning True iff all n courses (0..n-1) can be finished given prerequisite pairs [a, b] meaning b must precede a (i.e. the dependency graph is acyclic).",
+  "entry_point": "solve",
+  "canonical": "def solve(n, prereqs):\n    adj = [[] for _ in range(n)]\n    indeg = [0]*n\n    for a, b in prereqs:\n        adj[b].append(a)\n        indeg[a] += 1\n    q = [i for i in range(n) if indeg[i] == 0]\n    done = 0\n    while q:\n        u = q.pop()\n        done += 1\n        for v in adj[u]:\n            indeg[v] -= 1\n            if indeg[v] == 0:\n                q.append(v)\n    return done == n\n",
+  "weak_tests": [
+   {
+    "args": [
+     2,
+     [
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "expected": true
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     2,
+     [
+      [
+       1,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     1,
+     []
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     3,
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       0
+      ]
+     ]
+    ],
+    "expected": false
+   },
+   {
+    "args": [
+     4,
+     [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       3,
+       2
+      ]
+     ]
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     0,
+     []
+    ],
+    "expected": true
+   },
+   {
+    "args": [
+     2,
+     []
+    ],
+    "expected": true
+   }
+  ]
+ },
+ {
+  "id": "trap_rain_water",
+  "prompt": "Write solve(heights) returning the total units of water trapped between the bars given by the list of non-negative ints `heights`.",
+  "entry_point": "solve",
+  "canonical": "def solve(heights):\n    if not heights:\n        return 0\n    l, r = 0, len(heights)-1\n    lm, rm, total = 0, 0, 0\n    while l < r:\n        if heights[l] < heights[r]:\n            lm = max(lm, heights[l]); total += lm - heights[l]; l += 1\n        else:\n            rm = max(rm, heights[r]); total += rm - heights[r]; r -= 1\n    return total\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      0,
+      1,
+      0,
+      2,
+      1,
+      0,
+      1,
+      3,
+      2,
+      1,
+      2,
+      1
+     ]
+    ],
+    "expected": 6
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     []
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      4,
+      2,
+      0,
+      3,
+      2,
+      5
+     ]
+    ],
+    "expected": 9
+   },
+   {
+    "args": [
+     [
+      2,
+      0,
+      2
+     ]
+    ],
+    "expected": 2
+   },
+   {
+    "args": [
+     [
+      3,
+      0,
+      0,
+      2,
+      0,
+      4
+     ]
+    ],
+    "expected": 10
+   },
+   {
+    "args": [
+     [
+      4,
+      2,
+      3
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      3,
+      1,
+      2,
+      1,
+      3
+     ]
+    ],
+    "expected": 5
+   },
+   {
+    "args": [
+     [
+      0,
+      2,
+      0,
+      3,
+      0,
+      1,
+      0,
+      5
+     ]
+    ],
+    "expected": 10
+   },
+   {
+    "args": [
+     [
+      2,
+      1,
+      0,
+      1,
+      3
+     ]
+    ],
+    "expected": 4
+   }
+  ]
+ },
+ {
+  "id": "decode_ways",
+  "prompt": "Write solve(s) returning the number of ways to decode the digit string s, where '1'->A .. '26'->Z. Leading zeros and codes outside 1..26 are invalid. Empty string -> 0.",
+  "entry_point": "solve",
+  "canonical": "def solve(s):\n    if not s:\n        return 0\n    n = len(s)\n    dp = [0]*(n+1)\n    dp[0] = 1\n    dp[1] = 1 if s[0] != '0' else 0\n    for i in range(2, n+1):\n        if s[i-1] != '0':\n            dp[i] += dp[i-1]\n        if 10 <= int(s[i-2:i]) <= 26:\n            dp[i] += dp[i-2]\n    return dp[n]\n",
+  "weak_tests": [
+   {
+    "args": [
+     "12"
+    ],
+    "expected": 2
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     "226"
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     "0"
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     "10"
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     "11106"
+    ],
+    "expected": 2
+   },
+   {
+    "args": [
+     "27"
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     "2101"
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     "11"
+    ],
+    "expected": 2
+   },
+   {
+    "args": [
+     "1212"
+    ],
+    "expected": 5
+   },
+   {
+    "args": [
+     "123"
+    ],
+    "expected": 3
+   }
+  ]
+ },
+ {
+  "id": "unique_paths",
+  "prompt": "Write solve(grid) returning the number of distinct top-left to bottom-right paths moving only right or down, where grid cells with 1 are obstacles (impassable) and 0 are free.",
+  "entry_point": "solve",
+  "canonical": "def solve(grid):\n    if not grid or not grid[0] or grid[0][0] == 1:\n        return 0\n    R, C = len(grid), len(grid[0])\n    dp = [[0]*C for _ in range(R)]\n    dp[0][0] = 1\n    for i in range(R):\n        for j in range(C):\n            if grid[i][j] == 1:\n                dp[i][j] = 0\n            else:\n                if i: dp[i][j] += dp[i-1][j]\n                if j: dp[i][j] += dp[i][j-1]\n    return dp[R-1][C-1]\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       1,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 2
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     [
+      [
+       0
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 2
+   },
+   {
+    "args": [
+     [
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ],
+      [
+       0,
+       0,
+       0
+      ]
+     ]
+    ],
+    "expected": 6
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ]
+    ],
+    "expected": 1
+   }
+  ]
+ },
+ {
+  "id": "rotate_matrix",
+  "prompt": "Write solve(matrix) returning a NEW 2D list that is `matrix` rotated 90 degrees clockwise.",
+  "entry_point": "solve",
+  "canonical": "def solve(matrix):\n    if not matrix:\n        return []\n    return [list(row) for row in zip(*matrix[::-1])]\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      3,
+      1
+     ],
+     [
+      4,
+      2
+     ]
+    ]
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      1
+     ]
+    ]
+   },
+   {
+    "args": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ],
+      [
+       7,
+       8,
+       9
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      7,
+      4,
+      1
+     ],
+     [
+      8,
+      5,
+      2
+     ],
+     [
+      9,
+      6,
+      3
+     ]
+    ]
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    ],
+    "expected": [
+     [
+      5,
+      3,
+      1
+     ],
+     [
+      6,
+      4,
+      2
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "spiral_order",
+  "prompt": "Write solve(matrix) returning a flat list of the elements of the 2D list `matrix` in clockwise spiral order starting from the top-left.",
+  "entry_point": "solve",
+  "canonical": "def solve(matrix):\n    res = []\n    m = [list(r) for r in matrix]\n    while m and m[0]:\n        res += m.pop(0)\n        if m and m[0]:\n            for row in m:\n                res.append(row.pop())\n        if m:\n            res += m.pop()[::-1]\n        if m and m[0]:\n            for row in m[::-1]:\n                res.append(row.pop(0))\n    return res\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ],
+      [
+       7,
+       8,
+       9
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3,
+     6,
+     9,
+     8,
+     7,
+     4,
+     5
+    ]
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     []
+    ],
+    "expected": []
+   },
+   {
+    "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": [
+     1
+    ]
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     4,
+     3
+    ]
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       2,
+       3,
+       4
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "args": [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ]
+     ]
+    ],
+    "expected": [
+     1,
+     2,
+     3,
+     6,
+     5,
+     4
+    ]
+   }
+  ]
+ },
+ {
+  "id": "min_path_sum",
+  "prompt": "Write solve(grid) returning the minimum sum of a path from top-left to bottom-right of the 2D int list `grid`, moving only right or down.",
+  "entry_point": "solve",
+  "canonical": "def solve(grid):\n    if not grid or not grid[0]:\n        return 0\n    R, C = len(grid), len(grid[0])\n    dp = [[0]*C for _ in range(R)]\n    for i in range(R):\n        for j in range(C):\n            if i == 0 and j == 0:\n                dp[i][j] = grid[i][j]\n            elif i == 0:\n                dp[i][j] = dp[i][j-1] + grid[i][j]\n            elif j == 0:\n                dp[i][j] = dp[i-1][j] + grid[i][j]\n            else:\n                dp[i][j] = min(dp[i-1][j], dp[i][j-1]) + grid[i][j]\n    return dp[R-1][C-1]\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      [
+       1,
+       3,
+       1
+      ],
+      [
+       1,
+       5,
+       1
+      ],
+      [
+       4,
+       2,
+       1
+      ]
+     ]
+    ],
+    "expected": 7
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    ],
+    "expected": 6
+   },
+   {
+    "args": [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    "expected": 6
+   },
+   {
+    "args": [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       1
+      ]
+     ]
+    ],
+    "expected": 3
+   },
+   {
+    "args": [
+     [
+      [
+       5,
+       1,
+       2
+      ],
+      [
+       4,
+       1,
+       1
+      ],
+      [
+       9,
+       1,
+       1
+      ]
+     ]
+    ],
+    "expected": 9
+   }
+  ]
+ },
+ {
+  "id": "max_product_subarray",
+  "prompt": "Write solve(nums) returning the largest product of any contiguous non-empty subarray of the int list nums.",
+  "entry_point": "solve",
+  "canonical": "def solve(nums):\n    best = lo = hi = nums[0]\n    for x in nums[1:]:\n        if x < 0:\n            lo, hi = hi, lo\n        hi = max(x, hi * x)\n        lo = min(x, lo * x)\n        best = max(best, hi)\n    return best\n",
+  "weak_tests": [
+   {
+    "args": [
+     [
+      2,
+      3,
+      -2,
+      4
+     ]
+    ],
+    "expected": 6
+   }
+  ],
+  "strong_tests": [
+   {
+    "args": [
+     [
+      -2,
+      0,
+      -1
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      -2,
+      3,
+      -4
+     ]
+    ],
+    "expected": 24
+   },
+   {
+    "args": [
+     [
+      0
+     ]
+    ],
+    "expected": 0
+   },
+   {
+    "args": [
+     [
+      -3
+     ]
+    ],
+    "expected": -3
+   },
+   {
+    "args": [
+     [
+      2,
+      -5,
+      -2,
+      -4,
+      3
+     ]
+    ],
+    "expected": 24
+   },
+   {
+    "args": [
+     [
+      -1,
+      -1
+     ]
+    ],
+    "expected": 1
+   },
+   {
+    "args": [
+     [
+      2,
+      3,
+      -2,
+      4,
+      -1
+     ]
+    ],
+    "expected": 48
+   }
+  ]
+ }
+]

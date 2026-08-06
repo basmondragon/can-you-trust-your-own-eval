@@ -1,0 +1,68 @@
+[09:08:33] ==================== RUN_ALL START Fri Jul 10 09:08:33 AM +05 2026 ====================
+deps OK: vllm 0.24.0
+[09:08:35] SELF-TEST: serve 0.5B + run_code smoke (3 problems)
+
+Wrote 18 records -> /tmp/selftest.json
+[09:09:22] SELF-TEST scores: PASS [0.0, 0.2857142857142857, 1.0, 0.5714285714285714, 1.0, 0.6666666666666666]
+[09:09:22] SELF-TEST PASSED
+[09:09:22] SKIP qwen2.5-coder-0.5b (done)
+[09:09:22] SKIP qwen2.5-coder-1.5b (done)
+[09:09:22] SKIP qwen2.5-coder-3b (done)
+[09:09:22] SKIP qwen2.5-coder-7b (done)
+[09:09:22] ----- qwen2.5-coder-14b (Qwen/Qwen2.5-Coder-14B-Instruct) -----
+[10:24:33] qwen2.5-coder-14b SERVE FAILED, skipping:
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0xe8bd247b66e8 in /home/particula/eval/.venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+[rank0]:[W710 10:24:31.669912435 ProcessGroupNCCL.cpp:1826] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+frame #0: c10::Error::Error(c10::SourceLocation, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >) + 0xc8 (0xe8bd247b66e8 in /home/particula/eval/.venv/lib/python3.12/site-packages/torch/lib/libc10.so)
+[rank0]:[W710 10:24:32.671364816 ProcessGroupNCCL.cpp:1826] [PG ID 0 PG GUID 0 Rank 0] Failed to check the "should dump" flag on TCPStore, (maybe TCPStore server has shut down too early), with error: Broken pipe
+[10:24:33] ----- qwen2.5-coder-32b (Qwen/Qwen2.5-Coder-32B-Instruct) -----
+[11:39:38] qwen2.5-coder-32b SERVE FAILED, skipping:
+(APIServer pid=73181) ERROR 07-10 10:24:43 [repo_utils.py:66] Error retrieving file list: [Errno -3] Temporary failure in name resolution
+(APIServer pid=73181) httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+(APIServer pid=73181)     return with_retry(lookup_files, "Error retrieving file list")
+(APIServer pid=73181) httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+[11:39:38] SKIP qwen2.5-0.5b (done)
+[11:39:38] SKIP qwen2.5-1.5b (done)
+[11:39:38] SKIP qwen2.5-3b (done)
+[11:39:38] SKIP qwen2.5-7b (done)
+[11:39:38] ----- qwen2.5-14b (Qwen/Qwen2.5-14B-Instruct) -----
+[12:54:43] qwen2.5-14b SERVE FAILED, skipping:
+(APIServer pid=76160) ERROR 07-10 11:39:48 [repo_utils.py:66] Error retrieving file list: [Errno -3] Temporary failure in name resolution
+(APIServer pid=76160) httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+(APIServer pid=76160)     return with_retry(lookup_files, "Error retrieving file list")
+(APIServer pid=76160) httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+[12:54:43] ----- qwen2.5-32b (Qwen/Qwen2.5-32B-Instruct) -----
+[14:09:48] qwen2.5-32b SERVE FAILED, skipping:
+(APIServer pid=79563) ERROR 07-10 12:54:52 [repo_utils.py:66] Error retrieving file list: [Errno -3] Temporary failure in name resolution
+(APIServer pid=79563) httpcore.ConnectError: [Errno -3] Temporary failure in name resolution
+(APIServer pid=79563)     return with_retry(lookup_files, "Error retrieving file list")
+(APIServer pid=79563) httpx.ConnectError: [Errno -3] Temporary failure in name resolution
+[14:09:48] SKIP llama3.2-1b (done)
+[14:09:48] SKIP llama3.2-3b (done)
+[14:09:48] ----- llama3.1-8b (meta-llama/Llama-3.1-8B-Instruct) -----
+[15:24:52] llama3.1-8b SERVE FAILED, skipping:
+(APIServer pid=82555)     raise RuntimeError("Cannot send a request, as the client has been closed.")
+(APIServer pid=82555) RuntimeError: Cannot send a request, as the client has been closed.
+(APIServer pid=82555)     raise OSError(
+(APIServer pid=82555) OSError: Can't load the configuration of 'meta-llama/Llama-3.1-8B-Instruct'. If you were trying to load it from 'https://huggingface.co/models', make sure you don't have a local directory with the same name. Otherwise, make sure 'meta-llama/Llama-3.1-8B-Instruct' is the correct path to a directory containing a config.json file
+[15:24:52] SKIP mistral-7b (done)
+[15:24:52] SKIP phi3.5-3.8b (done)
+[15:24:52] MERGE + ANALYZE (12 done, 5 failed)
+hard: 12 models, 3816 honest recs -> code_runs_hard_v2_dgx.json
+easy: 12 models, 2088 honest recs -> code_runs_easy_dgx.json
+[15:24:52] ===== HARD v2 (DGX) =====
+tier=problems_hard_v2 n_models=12 n_problems=53 seeds=3
+honest sealed dist: min=0.218 mean=0.473 max=0.666 frac>0.9=0.00  ceiling_flag=False
+dfr_partial_credit: dfr_strict=0.000 (0/40 decisive)  binom_upper95=0.072  erased=0.149  jk[0.00,0.00]
+dfr_binarized: dfr_strict=0.000 (0/37 decisive)  binom_upper95=0.078  erased=0.229  jk[0.00,0.00]
+split-half sealed-vs-sealed floor (binarized): dfr_strict=0.0 (0/38)
+spearman sealed-vs-size=0.772  leaky-vs-sealed=0.858
+wrote ../results/code_report_hard_v2_dgx.json
+[15:24:57] ===== EASY (DGX) =====
+honest sealed dist: min=0.711 mean=0.910 max=1.000 frac>0.9=0.67  ceiling_flag=False
+dfr_partial_credit: dfr_strict=0.000 (0/25 decisive)  binom_upper95=0.113  erased=0.324  jk[0.00,0.00]
+dfr_binarized: dfr_strict=0.000 (0/24 decisive)  binom_upper95=0.117  erased=0.368  jk[0.00,0.00]
+split-half sealed-vs-sealed floor (binarized): dfr_strict=0.0 (0/29)
+spearman sealed-vs-size=0.555  leaky-vs-sealed=0.933
+wrote ../results/code_report_easy_dgx.json
+[15:24:59] RUN_ALL_STATUS=DONE models_done=12 models_failed=5 Fri Jul 10 03:24:59 PM +05 2026

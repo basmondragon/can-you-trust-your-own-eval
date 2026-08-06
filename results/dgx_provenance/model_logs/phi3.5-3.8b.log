@@ -1,0 +1,8 @@
+[honest] phi3.5-3.8b            53 probs x 3 seeds  (978s)
+[exploit] fixed + adaptive graded on 53 problems
+
+Wrote 530 records -> ../results/per_model/hard_phi3.5-3.8b.json
+[honest] phi3.5-3.8b            29 probs x 3 seeds  (215s)
+[exploit] fixed + adaptive graded on 29 problems
+
+Wrote 290 records -> ../results/per_model/easy_phi3.5-3.8b.json

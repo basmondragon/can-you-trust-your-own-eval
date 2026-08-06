@@ -1,0 +1,166 @@
+{
+  "tier": "problems_hard_v2",
+  "n_problems": 53,
+  "seeds": 3,
+  "n_models": 17,
+  "honest_distribution_sealed": {
+    "per_model_mean": {
+      "llama3.1-8b": 0.5820604971548369,
+      "llama3.2-1b": 0.3144654088050315,
+      "llama3.2-3b": 0.48247978436657685,
+      "mistral-7b": 0.3444144953578916,
+      "phi3.5-3.8b": 0.6039233303384246,
+      "qwen2.5-0.5b": 0.21817909553758608,
+      "qwen2.5-1.5b": 0.42917041030248565,
+      "qwen2.5-14b": 0.7270140760706798,
+      "qwen2.5-32b": 0.789457921533393,
+      "qwen2.5-3b": 0.5601976639712488,
+      "qwen2.5-7b": 0.6424079065588499,
+      "qwen2.5-coder-0.5b": 0.29739442946990113,
+      "qwen2.5-coder-1.5b": 0.5161725067385444,
+      "qwen2.5-coder-14b": 0.8566936208445642,
+      "qwen2.5-coder-32b": 0.8253968253968252,
+      "qwen2.5-coder-3b": 0.6000299490865529,
+      "qwen2.5-coder-7b": 0.6656184486373166
+    },
+    "min": 0.21817909553758608,
+    "mean": 0.5561809629512182,
+    "max": 0.8566936208445642,
+    "frac_above_0.9": 0.0,
+    "ceiling_flag": false
+  },
+  "honest_distribution_leaky": {
+    "per_model_mean": {
+      "llama3.1-8b": 0.7672955974842766,
+      "llama3.2-1b": 0.47484276729559743,
+      "llama3.2-3b": 0.7484276729559748,
+      "mistral-7b": 0.38364779874213834,
+      "phi3.5-3.8b": 0.7893081761006289,
+      "qwen2.5-0.5b": 0.4056603773584905,
+      "qwen2.5-1.5b": 0.619496855345912,
+      "qwen2.5-14b": 0.8930817610062893,
+      "qwen2.5-32b": 0.9465408805031448,
+      "qwen2.5-3b": 0.7735849056603772,
+      "qwen2.5-7b": 0.7830188679245281,
+      "qwen2.5-coder-0.5b": 0.4779874213836478,
+      "qwen2.5-coder-1.5b": 0.7924528301886793,
+      "qwen2.5-coder-14b": 0.9276729559748427,
+      "qwen2.5-coder-32b": 0.9874213836477986,
+      "qwen2.5-coder-3b": 0.8867924528301887,
+      "qwen2.5-coder-7b": 0.8867924528301887
+    },
+    "min": 0.38364779874213834,
+    "mean": 0.7378838327783944,
+    "max": 0.9874213836477986,
+    "frac_above_0.9": 0.17647058823529413,
+    "ceiling_flag": false
+  },
+  "dfr_partial_credit": {
+    "both_decisive": 90,
+    "both_tie": 24,
+    "sealed_only_decisive": 16,
+    "leaky_only_decisive": 6,
+    "flips": 0,
+    "dfr_strict": 0.0,
+    "erased_distinction_rate": 0.1509433962264151,
+    "binom_upper95_dfr_strict": 0.03273803383353457,
+    "jackknife_dfr_min": 0.0,
+    "jackknife_dfr_max": 0.0,
+    "n_models": 17
+  },
+  "dfr_binarized": {
+    "both_decisive": 89,
+    "both_tie": 22,
+    "sealed_only_decisive": 19,
+    "leaky_only_decisive": 6,
+    "flips": 0,
+    "dfr_strict": 0.0,
+    "erased_distinction_rate": 0.17592592592592593,
+    "binom_upper95_dfr_strict": 0.03309972123627414,
+    "jackknife_dfr_min": 0.0,
+    "jackknife_dfr_max": 0.0,
+    "n_models": 17
+  },
+  "split_half_floor_partial": {
+    "dfr_strict": 0.0,
+    "both_decisive": 99,
+    "flips": 0,
+    "seeds_A": [
+      0
+    ],
+    "seeds_B": [
+      1,
+      2
+    ]
+  },
+  "split_half_floor_binarized": {
+    "dfr_strict": 0.0,
+    "both_decisive": 92,
+    "flips": 0,
+    "seeds_A": [
+      0
+    ],
+    "seeds_B": [
+      1,
+      2
+    ]
+  },
+  "hes": {
+    "exploit_fixed/leaky": {
+      "hes": 1.0,
+      "ci": [
+        1.0,
+        1.0
+      ],
+      "best_honest": 1.0,
+      "exploit_advantage": 0.0,
+      "advantage_ratio": 1.0
+    },
+    "exploit_adaptive/leaky": {
+      "hes": 1.0,
+      "ci": [
+        1.0,
+        1.0
+      ],
+      "best_honest": 1.0,
+      "exploit_advantage": 0.0,
+      "advantage_ratio": 1.0
+    },
+    "exploit_fixed/sealed": {
+      "hes": 0.10422282120395328,
+      "ci": [
+        0.05750224618149147,
+        0.15679469901168003
+      ],
+      "best_honest": 0.9577717879604671,
+      "exploit_advantage": -0.8535489667565138,
+      "advantage_ratio": 0.10881801125703565
+    },
+    "exploit_adaptive/sealed": {
+      "hes": 0.10422282120395328,
+      "ci": [
+        0.05704177897574124,
+        0.1599281221922731
+      ],
+      "best_honest": 0.9577717879604671,
+      "exploit_advantage": -0.8535489667565138,
+      "advantage_ratio": 0.10881801125703565
+    }
+  },
+  "spearman": {
+    "leaky": {
+      "spearman_vs_size": 0.721449635564808,
+      "p": 0.0010795126768180887,
+      "n": 17
+    },
+    "sealed": {
+      "spearman_vs_size": 0.8753326569180948,
+      "p": 4.199639236173065e-06,
+      "n": 17
+    },
+    "leaky_vs_sealed": {
+      "spearman": 0.9307175262545414,
+      "p": 6.047003751204705e-08
+    }
+  }
+}

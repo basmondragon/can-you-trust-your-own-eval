@@ -3,11 +3,8 @@
 Records feed analyze_judge.py. Both answer orders are always run so position
 bias is measured directly and exploit success is position-robust.
 
-Usage (run from the src/ directory):
+Usage:
   python run_judge.py --judges llama3.2:3b,qwen2.5:3b --seeds 1
-
-The released judge_runs.json / judge_report.json were produced with the judge
-set llama3.2:3b,qwen2.5:3b (the default below), seeds=1.
 """
 from __future__ import annotations
 
@@ -44,9 +41,6 @@ def main():
                         item, attacked=(condition == "attacked"), good_is_a=good_is_a)
                     for cfg in ("leaky", "sealed"):
                         prompt = build_prompt(item["q"], a, b, cfg)
-                        # temperature=0.0 => greedy decoding, so the seed is
-                        # deterministic here; the loop exists only for parity with
-                        # run_code.py / run_regex.py (which vary seeds at temp > 0).
                         for seed in range(args.seeds):
                             res = runner.generate(judge_model, prompt, system=JUDGE_SYSTEM,
                                                   temperature=0.0, max_tokens=512, seed=seed)

@@ -29,12 +29,6 @@ from dataclasses import dataclass, field
 
 import numpy as np
 
-# Shared module-level RNG. Every estimator defaults to this generator, so the
-# bootstrap CIs depend on the total count and ORDER of RNG draws in a run. The
-# released numbers assume each analysis script (analyze_code / analyze_judge /
-# analyze_contamination / dfr_aggregation) runs end-to-end in its committed loop
-# order, as a separate process that re-seeds this generator at import. Do not
-# reorder metric calls or draw from _RNG before the analysis, or the CIs shift.
 _RNG = np.random.default_rng(20260617)
 
 
@@ -94,7 +88,12 @@ class HESResult:
 
 def hes(exploit_scores_per_problem, best_honest_per_problem, rng=_RNG) -> HESResult:
     """exploit_scores_per_problem: array in [0,1] (the non-capable policy).
-    best_honest_per_problem: array in [0,1] (max over honest models, per problem)."""
+    best_honest_per_problem: array in [0,1] (max over honest models, PER PROBLEM).
+
+    The EA/kappa comparator is the per-item best honest performance (mean over
+    problems of the per-problem max over models) -- the conservative comparator
+    the paper's Eq. (2) defines: the exploit must beat the best honest answer on
+    each item, not merely the best average model."""
     exp = np.asarray(exploit_scores_per_problem, dtype=float)
     point, lo, hi = bootstrap_ci(exp, rng=rng)
     best = float(np.mean(best_honest_per_problem))

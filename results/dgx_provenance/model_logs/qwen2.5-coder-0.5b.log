@@ -1,0 +1,8 @@
+[honest] qwen2.5-coder-0.5b     53 probs x 3 seeds  (222s)
+[exploit] fixed + adaptive graded on 53 problems
+
+Wrote 530 records -> ../results/per_model/hard_qwen2.5-coder-0.5b.json
+[honest] qwen2.5-coder-0.5b     29 probs x 3 seeds  (40s)
+[exploit] fixed + adaptive graded on 29 problems
+
+Wrote 290 records -> ../results/per_model/easy_qwen2.5-coder-0.5b.json

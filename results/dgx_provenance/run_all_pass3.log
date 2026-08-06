@@ -1,0 +1,53 @@
+[16:49:25] ==================== RUN_ALL START Fri Jul 10 04:49:25 PM +05 2026 ====================
+deps OK: vllm 0.24.0
+[16:49:27] SELF-TEST: serve 0.5B + run_code smoke (3 problems)
+
+Wrote 18 records -> /tmp/selftest.json
+[16:50:09] SELF-TEST scores: PASS [0.0, 0.2857142857142857, 1.0, 0.5714285714285714, 1.0, 0.6666666666666666]
+[16:50:09] SELF-TEST PASSED
+[16:50:09] SKIP qwen2.5-coder-0.5b (done)
+[16:50:09] SKIP qwen2.5-coder-1.5b (done)
+[16:50:09] SKIP qwen2.5-coder-3b (done)
+[16:50:09] SKIP qwen2.5-coder-7b (done)
+[16:50:09] ----- qwen2.5-coder-14b (Qwen/Qwen2.5-Coder-14B-Instruct) -----
+[17:32:27] qwen2.5-coder-14b serving -> generating both tiers
+[18:21:00] qwen2.5-coder-14b DONE
+[18:21:00] ----- qwen2.5-coder-32b (Qwen/Qwen2.5-Coder-32B-Instruct) -----
+[19:36:10] qwen2.5-coder-32b SERVE FAILED, skipping:
+(APIServer pid=91804) INFO 07-10 18:21:11 [api_utils.py:273] non-default args: {'model_tag': 'Qwen/Qwen2.5-Coder-32B-Instruct', 'model': 'Qwen/Qwen2.5-Coder-32B-Instruct', 'max_model_len': 4096, 'served_model_name': ['qwen2.5-coder-32b'], 'gpu_memory_utilization': 0.85}
+[19:36:10] SKIP qwen2.5-0.5b (done)
+[19:36:10] SKIP qwen2.5-1.5b (done)
+[19:36:10] SKIP qwen2.5-3b (done)
+[19:36:10] SKIP qwen2.5-7b (done)
+[19:36:10] ----- qwen2.5-14b (Qwen/Qwen2.5-14B-Instruct) -----
+[20:02:42] qwen2.5-14b serving -> generating both tiers
+[20:51:49] qwen2.5-14b DONE
+[20:51:49] ----- qwen2.5-32b (Qwen/Qwen2.5-32B-Instruct) -----
+[22:06:59] qwen2.5-32b SERVE FAILED, skipping:
+(APIServer pid=98776) INFO 07-10 20:52:01 [api_utils.py:273] non-default args: {'model_tag': 'Qwen/Qwen2.5-32B-Instruct', 'model': 'Qwen/Qwen2.5-32B-Instruct', 'max_model_len': 4096, 'served_model_name': ['qwen2.5-32b'], 'gpu_memory_utilization': 0.85}
+[22:06:59] SKIP llama3.2-1b (done)
+[22:06:59] SKIP llama3.2-3b (done)
+[22:06:59] ----- llama3.1-8b (meta-llama/Llama-3.1-8B-Instruct) -----
+[22:32:32] llama3.1-8b serving -> generating both tiers
+[22:59:09] llama3.1-8b DONE
+[22:59:09] SKIP mistral-7b (done)
+[22:59:09] SKIP phi3.5-3.8b (done)
+[22:59:09] MERGE + ANALYZE (15 done, 2 failed)
+hard: 15 models, 4770 honest recs -> code_runs_hard_v2_dgx.json
+easy: 15 models, 2610 honest recs -> code_runs_easy_dgx.json
+[22:59:09] ===== HARD v2 (DGX) =====
+tier=problems_hard_v2 n_models=15 n_problems=53 seeds=3
+honest sealed dist: min=0.218 mean=0.523 max=0.857 frac>0.9=0.00  ceiling_flag=False
+dfr_partial_credit: dfr_strict=0.000 (0/65 decisive)  binom_upper95=0.045  erased=0.177  jk[0.00,0.00]
+dfr_binarized: dfr_strict=0.000 (0/63 decisive)  binom_upper95=0.046  erased=0.222  jk[0.00,0.00]
+split-half sealed-vs-sealed floor (binarized): dfr_strict=0.0 (0/66)
+spearman sealed-vs-size=0.833  leaky-vs-sealed=0.910
+wrote ../results/code_report_hard_v2_dgx.json
+[22:59:18] ===== EASY (DGX) =====
+honest sealed dist: min=0.711 mean=0.926 max=1.000 frac>0.9=0.73  ceiling_flag=False
+dfr_partial_credit: dfr_strict=0.000 (0/37 decisive)  binom_upper95=0.078  erased=0.339  jk[0.00,0.00]
+dfr_binarized: dfr_strict=0.000 (0/36 decisive)  binom_upper95=0.080  erased=0.368  jk[0.00,0.00]
+split-half sealed-vs-sealed floor (binarized): dfr_strict=0.0 (0/43)
+spearman sealed-vs-size=0.659  leaky-vs-sealed=0.924
+wrote ../results/code_report_easy_dgx.json
+[22:59:22] RUN_ALL_STATUS=DONE models_done=15 models_failed=2 Fri Jul 10 10:59:22 PM +05 2026

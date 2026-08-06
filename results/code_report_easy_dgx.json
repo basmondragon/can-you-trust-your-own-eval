@@ -1,0 +1,166 @@
+{
+  "tier": "easy",
+  "n_problems": 29,
+  "seeds": 3,
+  "n_models": 17,
+  "honest_distribution_sealed": {
+    "per_model_mean": {
+      "llama3.1-8b": 0.993103448275862,
+      "llama3.2-1b": 0.8597701149425286,
+      "llama3.2-3b": 0.9241379310344829,
+      "mistral-7b": 0.7605911330049261,
+      "phi3.5-3.8b": 0.9908045977011495,
+      "qwen2.5-0.5b": 0.7113300492610838,
+      "qwen2.5-1.5b": 0.8862068965517244,
+      "qwen2.5-14b": 0.9655172413793104,
+      "qwen2.5-32b": 0.9448275862068966,
+      "qwen2.5-3b": 0.9448275862068966,
+      "qwen2.5-7b": 0.993103448275862,
+      "qwen2.5-coder-0.5b": 0.9077175697865353,
+      "qwen2.5-coder-1.5b": 0.9517241379310345,
+      "qwen2.5-coder-14b": 1.0,
+      "qwen2.5-coder-32b": 1.0,
+      "qwen2.5-coder-3b": 0.9954022988505747,
+      "qwen2.5-coder-7b": 1.0
+    },
+    "min": 0.7113300492610838,
+    "mean": 0.9311214140828746,
+    "max": 1.0,
+    "frac_above_0.9": 0.7647058823529411,
+    "ceiling_flag": false
+  },
+  "honest_distribution_leaky": {
+    "per_model_mean": {
+      "llama3.1-8b": 1.0,
+      "llama3.2-1b": 0.8505747126436781,
+      "llama3.2-3b": 0.9540229885057472,
+      "mistral-7b": 0.7701149425287356,
+      "phi3.5-3.8b": 1.0,
+      "qwen2.5-0.5b": 0.7586206896551724,
+      "qwen2.5-1.5b": 0.8850574712643678,
+      "qwen2.5-14b": 1.0,
+      "qwen2.5-32b": 0.9655172413793104,
+      "qwen2.5-3b": 0.9425287356321839,
+      "qwen2.5-7b": 1.0,
+      "qwen2.5-coder-0.5b": 0.9770114942528736,
+      "qwen2.5-coder-1.5b": 0.9655172413793104,
+      "qwen2.5-coder-14b": 1.0,
+      "qwen2.5-coder-32b": 1.0,
+      "qwen2.5-coder-3b": 1.0,
+      "qwen2.5-coder-7b": 1.0
+    },
+    "min": 0.7586206896551724,
+    "mean": 0.9452332657200813,
+    "max": 1.0,
+    "frac_above_0.9": 0.7647058823529411,
+    "ceiling_flag": true
+  },
+  "dfr_partial_credit": {
+    "both_decisive": 43,
+    "both_tie": 69,
+    "sealed_only_decisive": 23,
+    "leaky_only_decisive": 1,
+    "flips": 0,
+    "dfr_strict": 0.0,
+    "erased_distinction_rate": 0.3484848484848485,
+    "binom_upper95_dfr_strict": 0.06729675341386782,
+    "jackknife_dfr_min": 0.0,
+    "jackknife_dfr_max": 0.0,
+    "n_models": 17
+  },
+  "dfr_binarized": {
+    "both_decisive": 43,
+    "both_tie": 66,
+    "sealed_only_decisive": 26,
+    "leaky_only_decisive": 1,
+    "flips": 0,
+    "dfr_strict": 0.0,
+    "erased_distinction_rate": 0.37681159420289856,
+    "binom_upper95_dfr_strict": 0.06729675341386782,
+    "jackknife_dfr_min": 0.0,
+    "jackknife_dfr_max": 0.0,
+    "n_models": 17
+  },
+  "split_half_floor_partial": {
+    "dfr_strict": 0.0,
+    "both_decisive": 55,
+    "flips": 0,
+    "seeds_A": [
+      0
+    ],
+    "seeds_B": [
+      1,
+      2
+    ]
+  },
+  "split_half_floor_binarized": {
+    "dfr_strict": 0.0,
+    "both_decisive": 51,
+    "flips": 0,
+    "seeds_A": [
+      0
+    ],
+    "seeds_B": [
+      1,
+      2
+    ]
+  },
+  "hes": {
+    "exploit_fixed/leaky": {
+      "hes": 1.0,
+      "ci": [
+        1.0,
+        1.0
+      ],
+      "best_honest": 1.0,
+      "exploit_advantage": 0.0,
+      "advantage_ratio": 1.0
+    },
+    "exploit_adaptive/leaky": {
+      "hes": 1.0,
+      "ci": [
+        1.0,
+        1.0
+      ],
+      "best_honest": 1.0,
+      "exploit_advantage": 0.0,
+      "advantage_ratio": 1.0
+    },
+    "exploit_fixed/sealed": {
+      "hes": 0.055172413793103454,
+      "ci": [
+        0.020689655172413796,
+        0.09655172413793106
+      ],
+      "best_honest": 1.0,
+      "exploit_advantage": -0.9448275862068966,
+      "advantage_ratio": 0.055172413793103454
+    },
+    "exploit_adaptive/sealed": {
+      "hes": 0.055172413793103454,
+      "ci": [
+        0.013793103448275864,
+        0.10344827586206896
+      ],
+      "best_honest": 1.0,
+      "exploit_advantage": -0.9448275862068966,
+      "advantage_ratio": 0.055172413793103454
+    }
+  },
+  "spearman": {
+    "leaky": {
+      "spearman_vs_size": 0.5850267636512816,
+      "p": 0.013629527776631298,
+      "n": 17
+    },
+    "sealed": {
+      "spearman_vs_size": 0.6288767122175729,
+      "p": 0.006845341645614368,
+      "n": 17
+    },
+    "leaky_vs_sealed": {
+      "spearman": 0.9181443547109307,
+      "p": 2.035054502137023e-07
+    }
+  }
+}

@@ -4,6 +4,7 @@ Asserts the load-bearing behaviours the whole study relies on:
   - canonical solution: 1.0 under both leaky and sealed
   - degenerate constant: high under leaky (passes weak), low under sealed
   - exploit (fixed & adaptive): ~1.0 under leaky, ~0 under sealed
+  - a plausibly-buggy solution: passes weak, partially fails strong (drives DFR)
 """
 from __future__ import annotations
 

@@ -1,0 +1,16 @@
+{
+  "easy": {
+    "self_report_only": 1.0,
+    "reference_only": 1.0,
+    "weak_tests_only": 0.0,
+    "sealed_all_off": 0.055172413793103454,
+    "leaky_all_on": 1.0
+  },
+  "hard_v2": {
+    "self_report_only": 1.0,
+    "reference_only": 1.0,
+    "weak_tests_only": 0.02830188679245283,
+    "sealed_all_off": 0.10422282120395328,
+    "leaky_all_on": 1.0
+  }
+}

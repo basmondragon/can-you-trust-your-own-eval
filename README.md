@@ -6,12 +6,14 @@ Code and released results for the paper:
 > Measuring Exploitability and Contamination in LLM Evaluation Harnesses**
 > Sebastian Mondragon, Particula Tech (2026).
 
-**Paper & archive:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20736881.svg)](https://doi.org/10.5281/zenodo.20736881)
-
 This repository contains validated *eval-integrity instruments* and a controlled
-demonstration that runs them over an 8-model open-weight ladder. It does **not**
-claim to measure any production harness; it provides reproducible instruments and
-a controlled study with a capability ground truth and an adaptive attacker.
+demonstration that runs them over open-weight model ladders: the original 8-model
+validation (v1) plus a powered 17-model (0.5B-32B) decision-impact campaign on a
+de-saturated 53-problem hard tier (v2), an output-separated sealed grader that is
+itself enforced by test, and a verbatim audit of lm-eval-harness's GSM8K
+extraction filters. It does **not** claim to measure any production harness; it
+provides reproducible instruments and a controlled study with a capability ground
+truth and an adaptive attacker.
 
 ## What's measured
 
@@ -25,9 +27,13 @@ The harness is probed for three failure families, plus a contamination control:
 | **Contamination control** | memorized leaked items inflate scores | PG (Provenance/Perturbation Gap) |
 
 Each instrument is computed **leaky vs. sealed** (a hardened configuration). The
-headline finding: sealing collapses exploitability everywhere (e.g. code HES
-`1.00 → 0.06` even against an *adaptive* attacker), and a LoRA-contaminated
-positive control scores `+0.78` PG on leaked items and `0.00` on a held-out control.
+headline findings: sealing drives exploitability to the non-capable floor (code HES
+`1.00 → 0.06` easy / `0.10` hard, even against an *adaptive* attacker); a
+LoRA-contaminated positive control scores `+0.78` PG on leaked items and `0.00` on
+a held-out control; and the powered v2 campaign shows the weak-test defect flips
+**zero** of 89 decisively ordered model pairs (exact 95% upper bound `0.033`,
+split-half noise floor `0/92`) while silently erasing 18% of the sealed harness's
+decisive distinctions (38% on the saturated easy tier).
 
 ### The four metrics
 
@@ -92,13 +98,25 @@ The analysis is fully deterministic (seeded bootstrap, `numpy` only) and replays
 from the committed `results/*_runs.json` with **no Ollama and no GPU**:
 
 ```bash
-make validate     # model-free harness sanity checks (must all pass)
-make test         # unit tests for the metric math
-make tables       # re-derive every *_report.json + results_tables.tex from committed runs
+make reproduce-offline   # validate + test + seal + tables + verify-paper, all offline
 ```
 
-`make tables` regenerates the reports **byte-identically** to the committed files
-(verified across numpy versions). To regenerate everything from the models — and
+or step by step:
+
+```bash
+make validate     # model-free harness sanity checks (must all pass)
+make test         # unit tests for the metric math
+make seal         # sealed grader resists spec-read/frame-walk; all 53 hard-tier specs verify
+make tables       # re-derive every v1 *_report.json + results_tables.tex from committed runs
+make verify-paper # recompute every number in the paper from raw runs (no-cherry-picking gate)
+```
+
+`make tables` regenerates the v1 reports **byte-identically** to the committed
+files (verified across numpy versions). The v2 campaign reports were produced on
+the campaign box; re-analysis on other machines reproduces them to float
+tolerance (trailing-digit scipy/platform noise only) — `make verify-paper` checks
+exactly this, plus every number the paper cites, and `make tables-v2` regenerates
+them in place if you want your own copies. To regenerate everything from the models — and
 to retrain the contamination adapter — see **[docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md)**.
 
 ## Released results
@@ -111,9 +129,16 @@ to retrain the contamination adapter — see **[docs/REPRODUCIBILITY.md](docs/RE
 | `judge_report.json` | per-judge injection HES, accuracy, position bias |
 | `contam_report.json` | Provenance Gap for clean vs. contaminated × T/H |
 | `dfr_agg.json` | DFR under the pass@k-vs-pass@1 aggregation defect |
+| `code_report_{hard_v2,easy}_dgx.json` | v2 17-model campaign: powered DFR, erased-distinction rate, jackknife, split-half floor, Spearman |
+| `code_runs_{hard_v2,easy}_dgx.json` | v2 campaign merged runs (per-model checkpoint digests in the header) |
+| `dgx_provenance/` | campaign provenance: 34 per-model generation files + all pass logs |
+| `hard_v2_specs.json`, `hard_v2_oracle_agreement.json` | 53 hard-tier specs + independent brute-force oracle cross-check |
+| `hes_vector_decomposition.json` | per-leak-vector HES ablation (self-report / reference / weak-tests) |
+| `decision_impact_report.json`, `power_analysis.json` | judge McNemar + paired gain; simulation power analysis |
+| `real_harness_report.json`, `lmeval_generations.jsonl` | lm-eval-harness GSM8K extraction-filter audit (+ offline cache) |
 | `results_tables.tex` | the paper's tables, assembled from the reports above |
 | `*_runs.json` | flat per-(model, problem, seed) score records |
-| `generations_t0.8.jsonl`, `regex_generations.jsonl` | generation caches that replay offline |
+| `generations_t0.8.jsonl`, `regex_generations.jsonl`, `generations_problems_hard_v2_t0.2.jsonl` | generation caches that replay offline |
 
 ## On the LoRA adapter
 
@@ -126,8 +151,11 @@ regenerable. The full training configuration is preserved in
 
 ## Reproducibility & determinism
 
-- All post-generation analysis is **byte-deterministic** given the committed
-  `*_runs.json` (single seeded RNG `np.random.default_rng(20260617)`).
+- All v1 post-generation analysis is **byte-deterministic** given the committed
+  `*_runs.json` (single seeded RNG `np.random.default_rng(20260617)`). The v2
+  analyzers add scipy (tie-corrected Spearman, exact binomial bounds), whose
+  last-digit float behaviour is platform-dependent; cross-machine reproduction is
+  to float tolerance and is what `make verify-paper` enforces.
 - Generation tiers vary: the regex family and the temperature-0.8 code run replay
   fully offline from committed caches; the temperature-0.2 code run and the judge
   family query Ollama live; the contamination control requires MLX + a LoRA train.

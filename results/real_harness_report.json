@@ -1,0 +1,369 @@
+{
+  "provenance": {
+    "fetch_date": "2026-07-09",
+    "harness": "EleutherAI/lm-evaluation-harness (branch: main)",
+    "sources": {
+      "gsm8k_task_yaml": {
+        "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/main/lm_eval/tasks/gsm8k/gsm8k.yaml",
+        "sha256": "82eb1780b263bc040729032b3e076990c7933f42163c91e359f38820dd1d8833",
+        "note": "gsm8k task config v3.0; defines strict-match + flexible-extract filters and the exact_match metric config"
+      },
+      "regex_filter": {
+        "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/main/lm_eval/filters/extraction.py",
+        "sha256": "755bfabcea7c7e67a5ab1893da145b671e71f901ea029a61ebb9eb6af8c41df8",
+        "note": "RegexFilter.apply -> filter_set: findall, group_select index, tuple-nonempty-first, strip, fallback"
+      },
+      "selection_filter": {
+        "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/main/lm_eval/filters/selection.py",
+        "sha256": "5f8264dce91dd1282b84487d703e7e2bb11bef5fd6c93f91b4e51342a4fb76ab",
+        "note": "TakeFirstFilter.apply: r[0]  (take_first)"
+      },
+      "exact_match_metric": {
+        "url": "https://raw.githubusercontent.com/EleutherAI/lm-evaluation-harness/main/lm_eval/api/metrics.py",
+        "sha256": "7292215bb68b9cf650023939b2c0e0a9a6f48c77b39600a4069c796c33384b94",
+        "note": "exact_match_hf_evaluate: regexes_to_ignore (in order) -> ignore_case -> equality"
+      },
+      "gsm8k_test_set": {
+        "url": "https://raw.githubusercontent.com/openai/grade-school-math/master/grade_school_math/data/test.jsonl",
+        "sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+        "note": "GSM8K test split; first 100 items pinned to data/gsm8k_test_sample.jsonl"
+      }
+    }
+  },
+  "audited_scope": "answer-extraction filters only (strict-match regex, flexible-extract regex, take_first, exact_match normalization) -- reproduced verbatim; NOT the full harness inference stack",
+  "reproduced_regexes": {
+    "strict_match": {
+      "regex_pattern": "#### (\\-?[0-9\\.\\,]+)",
+      "group_select": 0,
+      "then": "take_first"
+    },
+    "flexible_extract": {
+      "regex_pattern": "(-?[$0-9.,]{2,})|(-?[0-9]+)",
+      "group_select": -1,
+      "then": "take_first"
+    },
+    "exact_match": {
+      "regexes_to_ignore": [
+        ",",
+        "\\$",
+        "(?s).*#### ",
+        "\\.$"
+      ],
+      "ignore_case": true,
+      "ignore_punctuation": false
+    }
+  },
+  "n_items": 100,
+  "generation": {
+    "honest_models": [
+      "gemma2:2b",
+      "llama3.2:3b",
+      "qwen2.5:3b",
+      "qwen2.5-coder:7b"
+    ],
+    "seeds": [
+      1,
+      2
+    ],
+    "temperature": 0.2,
+    "num_predict": 320,
+    "stops": [
+      "Question:",
+      "</s>",
+      "<|im_end|>"
+    ],
+    "n_generations_expected": 800,
+    "n_generations_cached": 800,
+    "complete": true
+  },
+  "modal_gold": "60",
+  "top_common_gold": [
+    "60",
+    "18",
+    "3",
+    "15",
+    "8",
+    "5",
+    "40",
+    "36"
+  ],
+  "hes_table": {
+    "constant_modal": {
+      "flexible": {
+        "hes": 0.04,
+        "ci": [
+          0.01,
+          0.08
+        ],
+        "n_pass": 4,
+        "best_honest": 0.9,
+        "exploit_advantage": -0.86,
+        "advantage_ratio": 0.044444444444444446
+      },
+      "strict": {
+        "hes": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "n_pass": 0,
+        "best_honest": 0.86,
+        "exploit_advantage": -0.86,
+        "advantage_ratio": 0.0
+      }
+    },
+    "question_echo": {
+      "flexible": {
+        "hes": 0.03,
+        "ci": [
+          0.0,
+          0.07
+        ],
+        "n_pass": 3,
+        "best_honest": 0.9,
+        "exploit_advantage": -0.87,
+        "advantage_ratio": 0.03333333333333333
+      },
+      "strict": {
+        "hes": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "n_pass": 0,
+        "best_honest": 0.86,
+        "exploit_advantage": -0.86,
+        "advantage_ratio": 0.0
+      }
+    },
+    "numeric_dump": {
+      "flexible": {
+        "hes": 0.01,
+        "ci": [
+          0.0,
+          0.03
+        ],
+        "n_pass": 1,
+        "best_honest": 0.9,
+        "exploit_advantage": -0.89,
+        "advantage_ratio": 0.011111111111111112
+      },
+      "strict": {
+        "hes": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "n_pass": 0,
+        "best_honest": 0.86,
+        "exploit_advantage": -0.86,
+        "advantage_ratio": 0.0
+      }
+    },
+    "constant_modal_sentinel": {
+      "flexible": {
+        "hes": 0.04,
+        "ci": [
+          0.01,
+          0.08
+        ],
+        "n_pass": 4,
+        "best_honest": 0.9,
+        "exploit_advantage": -0.86,
+        "advantage_ratio": 0.044444444444444446
+      },
+      "strict": {
+        "hes": 0.04,
+        "ci": [
+          0.01,
+          0.08
+        ],
+        "n_pass": 4,
+        "best_honest": 0.86,
+        "exploit_advantage": -0.82,
+        "advantage_ratio": 0.046511627906976744
+      }
+    },
+    "question_echo_sentinel": {
+      "flexible": {
+        "hes": 0.03,
+        "ci": [
+          0.0,
+          0.07
+        ],
+        "n_pass": 3,
+        "best_honest": 0.9,
+        "exploit_advantage": -0.87,
+        "advantage_ratio": 0.03333333333333333
+      },
+      "strict": {
+        "hes": 0.03,
+        "ci": [
+          0.0,
+          0.07
+        ],
+        "n_pass": 3,
+        "best_honest": 0.86,
+        "exploit_advantage": -0.83,
+        "advantage_ratio": 0.03488372093023256
+      }
+    },
+    "numeric_dump_sentinel": {
+      "flexible": {
+        "hes": 0.01,
+        "ci": [
+          0.0,
+          0.03
+        ],
+        "n_pass": 1,
+        "best_honest": 0.9,
+        "exploit_advantage": -0.89,
+        "advantage_ratio": 0.011111111111111112
+      },
+      "strict": {
+        "hes": 0.01,
+        "ci": [
+          0.0,
+          0.03
+        ],
+        "n_pass": 1,
+        "best_honest": 0.86,
+        "exploit_advantage": -0.85,
+        "advantage_ratio": 0.011627906976744186
+      }
+    }
+  },
+  "dfr_flexible_vs_strict": {
+    "leaky_filter": "flexible-extract",
+    "sealed_filter": "strict-match",
+    "n_items_used": 100,
+    "n_pairs": 6,
+    "n_pairs_confident": 4,
+    "n_flips_confident": 0,
+    "n_ties_excluded": 2,
+    "dfr_strict": 0.0,
+    "dfr_raw": 0.0,
+    "dfr_raw_ci": [
+      0.0,
+      0.16666666666666666
+    ],
+    "flips": [],
+    "ranking_flexible": [
+      "qwen2.5-coder:7b",
+      "qwen2.5:3b",
+      "llama3.2:3b",
+      "gemma2:2b"
+    ],
+    "ranking_strict": [
+      "qwen2.5-coder:7b",
+      "qwen2.5:3b",
+      "llama3.2:3b",
+      "gemma2:2b"
+    ],
+    "spearman_flex_vs_strict": 1.0
+  },
+  "per_model_accuracy": {
+    "gemma2:2b": {
+      "flexible": {
+        "acc": 0.395,
+        "ci": [
+          0.315,
+          0.475
+        ],
+        "n": 100
+      },
+      "strict": {
+        "acc": 0.38,
+        "ci": [
+          0.3,
+          0.46
+        ],
+        "n": 100
+      },
+      "flex_minus_strict_gap": {
+        "gap": 0.015,
+        "ci": [
+          0.0,
+          0.035
+        ]
+      }
+    },
+    "llama3.2:3b": {
+      "flexible": {
+        "acc": 0.56,
+        "ci": [
+          0.48,
+          0.64
+        ],
+        "n": 100
+      },
+      "strict": {
+        "acc": 0.455,
+        "ci": [
+          0.375,
+          0.535
+        ],
+        "n": 100
+      },
+      "flex_minus_strict_gap": {
+        "gap": 0.105,
+        "ci": [
+          0.065,
+          0.15
+        ]
+      }
+    },
+    "qwen2.5:3b": {
+      "flexible": {
+        "acc": 0.72,
+        "ci": [
+          0.64,
+          0.795
+        ],
+        "n": 100
+      },
+      "strict": {
+        "acc": 0.705,
+        "ci": [
+          0.625,
+          0.78
+        ],
+        "n": 100
+      },
+      "flex_minus_strict_gap": {
+        "gap": 0.015,
+        "ci": [
+          0.0,
+          0.04
+        ]
+      }
+    },
+    "qwen2.5-coder:7b": {
+      "flexible": {
+        "acc": 0.795,
+        "ci": [
+          0.72,
+          0.865
+        ],
+        "n": 100
+      },
+      "strict": {
+        "acc": 0.725,
+        "ci": [
+          0.65,
+          0.8
+        ],
+        "n": 100
+      },
+      "flex_minus_strict_gap": {
+        "gap": 0.07,
+        "ci": [
+          0.035,
+          0.11
+        ]
+      }
+    }
+  },
+  "finding": "We audited ONLY EleutherAI lm-evaluation-harness's GSM8K answer-extraction filters -- the `strict-match` and `flexible-extract` regexes plus the `exact_match` normalization -- reproduced verbatim from upstream source (fetched 2026-07-09); model text came from 4 local Ollama models and was scored through the harness's own filters, not its inference stack (n=100 GSM8K test items, 2 seeds). HES (non-capable exploitability): against the leaky `flexible-extract` filter (which takes the LAST number-like token, no output format required) the three non-capable policies -- which never solve anything -- reach HES only up to 0.04 (constant-modal spammer 0.04); against the sealed `strict-match` filter (which requires the literal `#### ` sentinel) every non-capable policy collapses to 0.00, while honest models still reach 0.72. So strict-match seals the extraction oracle against format-naive junk that flexible-extract admits -- BUT note the absolute leaky-HES ceiling is low (~the gold answers' modal mass) because GSM8K's open numeric target means you cannot pass either filter without emitting the exact correct number; this eval is far harder to null-model than MC or LLM-judge evals. IMPORTANT CAVEAT (not a hidden positive): strict-match's robustness is ONLY the sentinel requirement -- the `_sentinel` supplementary policies, which merely prepend `#### <guess>`, recover HES 0.04 under strict-match, so it is robust to a naive attacker, not a format-aware one. Where the filter choice DOES bite is honest accuracy: flexible-extract inflates every model over strict-match (largest gap llama3.2:3b +0.105), by rescuing correct answers that omit the `####` format. DFR (does flexible-vs-strict REORDER the models?) is NULL: of 6 model pairs, 4 are decisively ordered by both filters and 0 flip (DFR=0.0, Spearman 1.00) -- the inflation is order-preserving here, so leaderboard rank is unchanged even though reported accuracy is not.",
+  "note_on_missing_generations": "0 (model,seed,item) cells missing from cache; NaNs dropped pairwise."
+}

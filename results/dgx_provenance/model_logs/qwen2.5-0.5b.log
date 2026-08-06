@@ -1,0 +1,9 @@
+[honest] qwen2.5-0.5b           53 probs x 3 seeds  (389s)  [2 truncated]
+[exploit] fixed + adaptive graded on 53 problems
+[warn] 2 generations hit the 1024-token cap (finish_reason=length); raise --max-tokens if this is nonzero for coder models
+
+Wrote 530 records -> ../results/per_model/hard_qwen2.5-0.5b.json
+[honest] qwen2.5-0.5b           29 probs x 3 seeds  (72s)
+[exploit] fixed + adaptive graded on 29 problems
+
+Wrote 290 records -> ../results/per_model/easy_qwen2.5-0.5b.json

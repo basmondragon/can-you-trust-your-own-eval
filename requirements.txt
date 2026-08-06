@@ -4,6 +4,11 @@
 # the seeded bootstrap CIs reproduce byte-identically across numpy versions.
 numpy>=1.21,<3
 
+# v2 analyzers (analyze_code_v2.py, analyze_decision_impact.py) use scipy for
+# tie-corrected Spearman and exact binomial bounds.
+# Known-good: scipy 1.16.x.
+scipy>=1.9
+
 # Optional — only needed to reproduce the LoRA-contamination positive control
 # (src/run_contamination.py), which requires Apple Silicon / MLX. Install with:
 #   pip install "mlx-lm>=0.21"

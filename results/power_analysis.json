@@ -1,0 +1,141 @@
+{
+  "model": "binarized Bernoulli per (problem,seed); per-problem mean over seeds",
+  "seeds": 3,
+  "base_pass_rate": 0.55,
+  "n_trials": 2000,
+  "power_grid": {
+    "15": {
+      "0.00": {
+        "power_decisive": 0.086,
+        "sign_error_rate": 0.567
+      },
+      "0.05": {
+        "power_decisive": 0.1,
+        "sign_error_rate": 0.055
+      },
+      "0.10": {
+        "power_decisive": 0.186,
+        "sign_error_rate": 0.016
+      },
+      "0.15": {
+        "power_decisive": 0.35,
+        "sign_error_rate": 0.001
+      },
+      "0.20": {
+        "power_decisive": 0.52,
+        "sign_error_rate": 0.001
+      },
+      "0.30": {
+        "power_decisive": 0.849,
+        "sign_error_rate": 0.0
+      },
+      "0.40": {
+        "power_decisive": 0.975,
+        "sign_error_rate": 0.0
+      }
+    },
+    "30": {
+      "0.00": {
+        "power_decisive": 0.068,
+        "sign_error_rate": 0.493
+      },
+      "0.05": {
+        "power_decisive": 0.121,
+        "sign_error_rate": 0.066
+      },
+      "0.10": {
+        "power_decisive": 0.281,
+        "sign_error_rate": 0.005
+      },
+      "0.15": {
+        "power_decisive": 0.561,
+        "sign_error_rate": 0.0
+      },
+      "0.20": {
+        "power_decisive": 0.783,
+        "sign_error_rate": 0.0
+      },
+      "0.30": {
+        "power_decisive": 0.986,
+        "sign_error_rate": 0.0
+      },
+      "0.40": {
+        "power_decisive": 1.0,
+        "sign_error_rate": 0.0
+      }
+    },
+    "53": {
+      "0.00": {
+        "power_decisive": 0.059,
+        "sign_error_rate": 0.479
+      },
+      "0.05": {
+        "power_decisive": 0.164,
+        "sign_error_rate": 0.024
+      },
+      "0.10": {
+        "power_decisive": 0.428,
+        "sign_error_rate": 0.0
+      },
+      "0.15": {
+        "power_decisive": 0.777,
+        "sign_error_rate": 0.0
+      },
+      "0.20": {
+        "power_decisive": 0.954,
+        "sign_error_rate": 0.0
+      },
+      "0.30": {
+        "power_decisive": 1.0,
+        "sign_error_rate": 0.0
+      },
+      "0.40": {
+        "power_decisive": 1.0,
+        "sign_error_rate": 0.0
+      }
+    },
+    "100": {
+      "0.00": {
+        "power_decisive": 0.062,
+        "sign_error_rate": 0.476
+      },
+      "0.05": {
+        "power_decisive": 0.259,
+        "sign_error_rate": 0.004
+      },
+      "0.10": {
+        "power_decisive": 0.696,
+        "sign_error_rate": 0.0
+      },
+      "0.15": {
+        "power_decisive": 0.964,
+        "sign_error_rate": 0.0
+      },
+      "0.20": {
+        "power_decisive": 0.999,
+        "sign_error_rate": 0.0
+      },
+      "0.30": {
+        "power_decisive": 1.0,
+        "sign_error_rate": 0.0
+      },
+      "0.40": {
+        "power_decisive": 1.0,
+        "sign_error_rate": 0.0
+      }
+    }
+  },
+  "min_detectable_gap_80pct_power": {
+    "15": 0.3,
+    "30": 0.3,
+    "53": 0.2,
+    "100": 0.15
+  },
+  "type_I_false_decisive_at_gap0": {
+    "15": 0.086,
+    "30": 0.068,
+    "53": 0.059,
+    "100": 0.062
+  },
+  "note": "Per-pair power. With K models there are K(K-1)/2 pairs; a powered DFR needs enough decisive pairs, which grows with BOTH K and n_problems. type-I here is the simulated per-pair false-DECISIVE rate at true gap 0; its empirical companion is the same-model split-half control (true gap 0), not the cross-model split-half floor, which is a false-FLIP control."
+}

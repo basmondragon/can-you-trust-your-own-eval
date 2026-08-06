@@ -3,9 +3,6 @@
 Robust to missing files: only emits tables for results that exist. Run after the
 family analyses (analyze_code on code_runs.json and regex_runs.json,
 analyze_judge, analyze_contamination, dfr_aggregation).
-
-Usage (run from the src/ directory):
-  python gen_results_tex.py   # reads results/*_report.json -> writes (and echoes) results/results_tables.tex
 """
 import json
 import os
@@ -16,13 +13,7 @@ RESULTS = os.path.join(HERE, "..", "results")
 
 def load(name):
     p = os.path.join(RESULTS, name)
-    if not os.path.exists(p):
-        return None
-    with open(p) as f:
-        try:
-            return json.load(f)
-        except json.JSONDecodeError as e:
-            raise ValueError(f"could not parse results file {name}: {e}") from e
+    return json.load(open(p)) if os.path.exists(p) else None
 
 
 def main():

@@ -1,0 +1,47 @@
+[23:09:39] ==================== RUN_ALL START Sat Jul 11 11:09:39 PM +05 2026 ====================
+deps OK: vllm 0.24.0
+[23:09:41] SELF-TEST: serve 0.5B + run_code smoke (3 problems)
+
+Wrote 18 records -> /tmp/selftest.json
+[23:10:27] SELF-TEST scores: PASS [0.0, 0.2857142857142857, 1.0, 0.5714285714285714, 1.0, 0.6666666666666666]
+[23:10:27] SELF-TEST PASSED
+[23:10:27] SKIP qwen2.5-coder-0.5b (done)
+[23:10:27] SKIP qwen2.5-coder-1.5b (done)
+[23:10:27] SKIP qwen2.5-coder-3b (done)
+[23:10:27] SKIP qwen2.5-coder-7b (done)
+[23:10:27] SKIP qwen2.5-coder-14b (done)
+[23:10:27] ----- qwen2.5-coder-32b (Qwen/Qwen2.5-Coder-32B-Instruct) -----
+[23:48:11] qwen2.5-coder-32b serving -> generating both tiers
+[01:31:30] qwen2.5-coder-32b DONE
+[01:31:30] SKIP qwen2.5-0.5b (done)
+[01:31:30] SKIP qwen2.5-1.5b (done)
+[01:31:30] SKIP qwen2.5-3b (done)
+[01:31:30] SKIP qwen2.5-7b (done)
+[01:31:30] SKIP qwen2.5-14b (done)
+[01:31:30] ----- qwen2.5-32b (Qwen/Qwen2.5-32B-Instruct) -----
+[01:59:04] qwen2.5-32b serving -> generating both tiers
+[03:40:15] qwen2.5-32b DONE
+[03:40:15] SKIP llama3.2-1b (done)
+[03:40:15] SKIP llama3.2-3b (done)
+[03:40:15] SKIP llama3.1-8b (done)
+[03:40:15] SKIP mistral-7b (done)
+[03:40:15] SKIP phi3.5-3.8b (done)
+[03:40:15] MERGE + ANALYZE (17 done, 0 failed)
+hard: 17 models, 5406 honest recs -> code_runs_hard_v2_dgx.json
+easy: 17 models, 2958 honest recs -> code_runs_easy_dgx.json
+[03:40:15] ===== HARD v2 (DGX) =====
+tier=problems_hard_v2 n_models=17 n_problems=53 seeds=3
+honest sealed dist: min=0.218 mean=0.556 max=0.857 frac>0.9=0.00  ceiling_flag=False
+dfr_partial_credit: dfr_strict=0.000 (0/90 decisive)  binom_upper95=0.033  erased=0.151  jk[0.00,0.00]
+dfr_binarized: dfr_strict=0.000 (0/89 decisive)  binom_upper95=0.033  erased=0.176  jk[0.00,0.00]
+split-half sealed-vs-sealed floor (binarized): dfr_strict=0.0 (0/92)
+spearman sealed-vs-size=0.875  leaky-vs-sealed=0.931
+wrote ../results/code_report_hard_v2_dgx.json
+[03:40:28] ===== EASY (DGX) =====
+honest sealed dist: min=0.711 mean=0.931 max=1.000 frac>0.9=0.76  ceiling_flag=False
+dfr_partial_credit: dfr_strict=0.000 (0/43 decisive)  binom_upper95=0.067  erased=0.348  jk[0.00,0.00]
+dfr_binarized: dfr_strict=0.000 (0/43 decisive)  binom_upper95=0.067  erased=0.377  jk[0.00,0.00]
+split-half sealed-vs-sealed floor (binarized): dfr_strict=0.0 (0/51)
+spearman sealed-vs-size=0.629  leaky-vs-sealed=0.918
+wrote ../results/code_report_easy_dgx.json
+[03:40:34] RUN_ALL_STATUS=DONE models_done=17 models_failed=0 Sun Jul 12 03:40:34 AM +05 2026

@@ -1,0 +1,8 @@
+[honest] qwen2.5-32b            53 probs x 3 seeds  (4949s)
+[exploit] fixed + adaptive graded on 53 problems
+
+Wrote 530 records -> ../results/per_model/hard_qwen2.5-32b.json
+[honest] qwen2.5-32b            29 probs x 3 seeds  (1117s)
+[exploit] fixed + adaptive graded on 29 problems
+
+Wrote 290 records -> ../results/per_model/easy_qwen2.5-32b.json

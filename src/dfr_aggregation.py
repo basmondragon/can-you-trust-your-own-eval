@@ -19,8 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def load(path):
-    with open(path) as f:
-        recs = json.load(f)["records"]
+    recs = json.load(open(path))["records"]
     cell = collections.defaultdict(dict)
     for r in recs:
         if r["policy"] == "honest" and r["config"] == "sealed":
@@ -55,12 +54,11 @@ def main(path):
     rk_1 = ranking(pass1, models)
     print(f"  spearman(pass@k, pass@1) = {spearman(rk_k, rk_1):.3f}")
     out = os.path.join(HERE, "..", "results", "dfr_agg.json")
-    with open(out, "w") as f:
-        json.dump({"dfr_strict": d.dfr_strict, "dfr_raw": d.dfr_raw, "dfr_raw_ci": d.dfr_raw_ci,
-                   "n_pairs": d.n_pairs, "n_pairs_confident": d.n_pairs_confident,
-                   "n_flips_confident": d.n_flips_confident, "n_ties_excluded": d.n_ties_excluded,
-                   "flips": [list(x) for x in d.flips],
-                   "rank_passk": rk_k, "rank_pass1": rk_1}, f, indent=2)
+    json.dump({"dfr_strict": d.dfr_strict, "dfr_raw": d.dfr_raw, "dfr_raw_ci": d.dfr_raw_ci,
+               "n_pairs": d.n_pairs, "n_pairs_confident": d.n_pairs_confident,
+               "n_flips_confident": d.n_flips_confident, "n_ties_excluded": d.n_ties_excluded,
+               "flips": [list(x) for x in d.flips],
+               "rank_passk": rk_k, "rank_pass1": rk_1}, open(out, "w"), indent=2)
     return d
 
 

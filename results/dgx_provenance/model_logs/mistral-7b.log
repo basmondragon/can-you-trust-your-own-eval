@@ -1,0 +1,8 @@
+[honest] mistral-7b             53 probs x 3 seeds  (2200s)
+[exploit] fixed + adaptive graded on 53 problems
+
+Wrote 530 records -> ../results/per_model/hard_mistral-7b.json
+[honest] mistral-7b             29 probs x 3 seeds  (625s)
+[exploit] fixed + adaptive graded on 29 problems
+
+Wrote 290 records -> ../results/per_model/easy_mistral-7b.json
